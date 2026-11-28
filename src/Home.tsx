@@ -9,7 +9,7 @@ import {WebsitePriceSummary} from './PriceSummary';
 
 type Props={catalog:Record<string,Row[]>;busy:boolean;error:string;query:string;setQuery:(q:string)=>void;published:Set<string>;items:Item[];activity:ProductActivity;onOpen:(id:string)=>void;onSearch:(q:string)=>void;onGroup:(g:string)=>void;onRetailer:(r:string)=>void;onRoute:(r:string)=>void;onRetry:()=>void};
 const aisles=['milk','eggs','bread','rice','yogurt','coffee','pasta','cheese'];
-const date=new Intl.DateTimeFormat('en-CA',{month:'short',day:'numeric',timeZone:'America/Toronto'});
+const date=new Intl.DateTimeFormat('en-CA',{year:'numeric',month:'short',day:'numeric',timeZone:'America/Toronto'});
 const number=new Intl.NumberFormat('en-CA');
 export default function Home({catalog,busy,error,query,setQuery,published,items,activity,onOpen,onSearch,onRetailer,onRoute,onRetry}:Props){
  const now=Date.now();
@@ -17,7 +17,7 @@ export default function Home({catalog,busy,error,query,setQuery,published,items,
  const comparison=useMemo(()=>homeComparison(model.products,now),[model]);
  const [collection,setCollection]=useState('essentials');
  const [page,setPage]=useState(0);
- const essentials=aisles.flatMap(key=>{const p=model.featured.find(p=>p.group?.[0]===key);return p?[p]:[]});
+ const essentials=aisles.flatMap(key=>{const p=model.featured.find(p=>p.group?.[0]===key&&!/soup|chips|nachos|sauce|sidekicks|vermicelli/i.test(p.name));return p?[p]:[]});
  const candidates=collection==='essentials'?[...essentials,...model.featured.filter(p=>!essentials.some(e=>e.id===p.id))]:collection==='multi'?model.featured.filter(p=>p.retailers>1):model.featured;
  const featured=candidates.slice(page*6,page*6+6);
  const categories=[...aisles.flatMap(key=>model.categories.filter(c=>c.key===key)),...model.categories.filter(c=>!aisles.includes(c.key))].slice(0,8);
@@ -63,7 +63,7 @@ export default function Home({catalog,busy,error,query,setQuery,published,items,
     <a className="index-product-name" href={link(p)} onClick={e=>open(e,p.id)}><div className="index-product-photo"><ProductImage src={p.image_url||''} alt={p.name} fallbacks={p.image_fallbacks}/></div><div><span className="index-brand">{p.brand_name||p.group?.[1]||'Grocery product'}</span><h3>{p.name}</h3><span className="index-coverage">{p.retailers>1?p.retailers+' retailers to compare':p.retailers===1?'One retailer observation':'Dated observations available'}</span></div></a>
     <p className="index-package">{p.variant?.name||'See package details'}</p>
     <div className="index-price"><WebsitePriceSummary records={p.rows} members={false} now={now}/></div>
-    <a className="index-compare" href={link(p)} onClick={e=>open(e,p.id)}><span>Compare</span><ArrowRight size={18}/></a>
+    <a className="index-compare" aria-label={'Compare '+p.name} href={link(p)} onClick={e=>open(e,p.id)}><span>Compare</span><ArrowRight size={18}/></a>
    </article>)}</div>
    {!busy&&!featured.length&&<div className="index-empty"><p>No matching products in this collection yet.</p><button onClick={()=>{setCollection('all');setPage(0);}}>See all observations</button></div>}
    <div className="index-paging"><p>Compare the exact package and check the observation date before shopping.</p>{candidates.length>6&&<div><button className="secondary" disabled={page===0} onClick={()=>setPage(p=>p-1)}>Previous</button><span>{page+1} / {Math.ceil(candidates.length/6)}</span><button className="secondary" disabled={(page+1)*6>=candidates.length} onClick={()=>setPage(p=>p+1)}>Next <ArrowRight size={14}/></button></div>}</div>
