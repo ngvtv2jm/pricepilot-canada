@@ -16,3 +16,23 @@ export function homeCatalog(catalog:Record<string,Row[]>,now=Date.now()){
  const retailers=[...new Set((catalog.retail_price_observations||[]).map(r=>r.retailer))].filter(Boolean).sort();
  return {products,featured,categories:[...categories.values()].sort((a,b)=>b.count-a.count),retailers,comparable:products.filter(p=>p.retailers>1).length};
 }
+
+// Choose a real, exact-package example. Never merge different package sizes or
+// membership prices, and keep only the latest verified observation per retailer.
+export function homeComparison(products:Row[],now=Date.now()){
+ const examples=products.flatMap(product=>{
+  const packages=new Map<string,Map<string,Row>>();
+  for(const row of product.rows||[]){
+   const size=String(row.package_size||'').trim().toLowerCase().replace(/\s+/g,' ');
+   const time=Date.parse(row.observed_at);
+   if(!size||!/\d/.test(size)||row.currency!=='CAD'||row.check_status!=='verified'||!row.retailer||!row.product_url||!Number.isFinite(time)||time>now)continue;
+   if(!websiteOffers([row],false,now).some(o=>!o.memberOnly))continue;
+   const retailers=packages.get(size)||new Map<string,Row>();
+   const old=retailers.get(row.retailer);
+   if(!old||Date.parse(old.observed_at)<time)retailers.set(row.retailer,row);
+   packages.set(size,retailers);
+  }
+  return [...packages].filter(([,rows])=>rows.size>=2).map(([size,rows])=>({product,package:size,offers:websiteOffers([...rows.values()],false,now).filter(o=>!o.memberOnly)}));
+ });
+ return examples.sort((a,b)=>Number(b.offers.every(o=>o.state==='current'))-Number(a.offers.every(o=>o.state==='current'))||Number(['milk','eggs','bread','rice','yogurt','coffee'].includes(b.product.group?.[0]))-Number(['milk','eggs','bread','rice','yogurt','coffee'].includes(a.product.group?.[0]))||b.offers.length-a.offers.length||a.product.name.localeCompare(b.product.name))[0]||null;
+}

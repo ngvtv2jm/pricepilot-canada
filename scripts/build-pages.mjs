@@ -5,6 +5,7 @@ import fs from 'node:fs';
 import {socialImageFor,socialImageMarkup} from './social-cards.mjs';
 import {loadEnv} from 'vite';
 import {verificationMarkup,adsTxt} from './site-verification.mjs';
+fs.copyFileSync('src/siteDesign.css','public/site-design.css');
 const siteEnv={...loadEnv('production',process.cwd(),''),...process.env};
 const base=(siteEnv.VITE_SITE_URL||trust.seo.siteUrl).replace(/\/$/,'');
 if(!/^https:\/\/[a-z0-9.-]+(?::\d+)?$/i.test(base))throw Error('VITE_SITE_URL must be an HTTPS origin');
