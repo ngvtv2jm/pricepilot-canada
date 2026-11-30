@@ -27,11 +27,13 @@ export async function buildProductPages(base){
  const env={...loadEnv('production',process.cwd(),'VITE_'),...process.env};
  let catalog=JSON.parse(fs.readFileSync('public/catalog-snapshot.json','utf8'));
  if(env.VITE_SUPABASE_URL&&env.VITE_SUPABASE_ANON_KEY){
-  const db=createClient(env.VITE_SUPABASE_URL,env.VITE_SUPABASE_ANON_KEY,{auth:{persistSession:false,autoRefreshToken:false}});
+  try{
+  const db=createClient(env.VITE_SUPABASE_URL,env.VITE_SUPABASE_ANON_KEY,{auth:{persistSession:false,autoRefreshToken:false},global:{fetch:(url,options)=>fetch(url,{...options,signal:AbortSignal.timeout(12000)})}});
   async function read(table){const out=[];for(let offset=0;offset<50000;offset+=500){const {data,error}=await db.from(table).select('*').order('id').range(offset,offset+499);if(error)throw Error('Product page build: '+table+': '+error.message);out.push(...data);if(data.length<500)return out}throw Error('Product snapshot exceeds build limit')}
   catalog=Object.fromEntries(await Promise.all(['products','product_variants','product_images','brands'].map(async t=>[t,await read(t)])));
   // Only public catalog tables; never export account or operational records.
   fs.writeFileSync('public/catalog-snapshot.json',JSON.stringify(catalog));
+  }catch{console.warn('Product snapshots: live catalog unavailable; using saved public catalog.');}
  }else console.log('Product snapshots: using saved public catalog; database unavailable.');
  const descriptions=fs.existsSync('public/product-descriptions.json')?JSON.parse(fs.readFileSync('public/product-descriptions.json','utf8')):{entries:{}};
  const readJson=name=>JSON.parse(fs.readFileSync('public/'+name,'utf8'));
