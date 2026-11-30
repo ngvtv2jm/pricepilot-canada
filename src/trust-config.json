@@ -1,6 +1,6 @@
 {
-  "version": 2,
-  "updatedAt": "2026-11-24",
+  "version": 3,
+  "updatedAt": "2026-11-29",
   "business": {
     "tradingName": "PricePine Canada",
     "legalName": "Altergy Network Solutions Corp.",
@@ -71,8 +71,8 @@
     "privacy": {
       "title": "Privacy notice",
       "description": "Understand PricePine account data, browser storage, service providers and access or deletion requests.",
-      "version": 2,
-      "updatedAt": "2026-11-24",
+      "version": 3,
+      "updatedAt": "2026-11-29",
       "sections": [
         {
           "heading": "What we collect and why",
@@ -100,7 +100,7 @@
         },
         {
           "heading": "Optional processing and your choices",
-          "text": "No marketing analytics, advertising trackers or marketing subscriptions are enabled in this release. No optional tracking consent is requested for features that do not exist. Any future optional tracking or marketing will need an appropriate notice and consent mechanism before activation. Account data is used to provide the features you request."
+          "text": "PricePine loads Google Tag Manager container GTM-TNHFPF6D to support website tracking. The tags configured in that container determine the analytics and other measurements collected. Google and configured measurement providers may receive page URLs, device and browser information, and events sent by those tags. Account data is used to provide the features you request."
         },
         {
           "heading": "Contact and changes",
@@ -139,20 +139,20 @@
     "cookies": {
       "title": "Cookies & device storage",
       "description": "See what PricePine stores in your browser and how to remove it.",
-      "version": 2,
-      "updatedAt": "2026-11-24",
+      "version": 3,
+      "updatedAt": "2026-11-29",
       "sections": [
         {
           "heading": "Current storage",
-          "text": "PricePine uses local storage for your guest shopping list, saved postal area, authentication session and on-device product viewing history. Viewing history powers your most-viewed and recently-viewed lists and is not sent to an analytics service. Necessary security storage may be used by hosting and authentication providers. Optional analytics and advertising trackers are not enabled."
+          "text": "PricePine uses local storage for your guest shopping list, saved postal area, authentication session and on-device product viewing history. This viewing history stays on your device. Google Tag Manager container GTM-TNHFPF6D also loads on public pages; its configured tags may use cookies or other browser storage for measurement. Necessary security storage may be used by hosting and authentication providers."
         },
         {
           "heading": "Your controls",
           "text": "Open Device storage controls to clear the guest list, postal code and product viewing history. Sign out to end your account session on this browser. Browser settings can remove all site storage, which may sign you out and remove unsaved device lists. This does not delete account records."
         },
         {
-          "heading": "Future optional tracking",
-          "text": "If optional analytics, advertising or marketing tools are introduced, the operator must assess consent requirements and provide appropriate controls before those tools run. Continued browsing is not treated as consent."
+          "heading": "Website tracking",
+          "text": "Google Tag Manager loads tracking tags configured by the site operator. Your browser privacy settings or a content blocker can limit tracking requests. Device storage controls remove PricePine guest data; they do not remove cookies set by external measurement providers. Use your browser site-data settings to remove those cookies."
         }
       ]
     },

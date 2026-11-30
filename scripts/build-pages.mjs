@@ -1,3 +1,4 @@
+import {withTracking} from './site-tracking.mjs';
 import './hydrate-catalog.mjs';
 import {buildProductPages} from './product-pages.mjs';
 import {buildTrustPages,trust,renderPage,escapeHtml} from './trust-pages.mjs';
@@ -27,7 +28,7 @@ const verificationEnv=base===trust.seo.siteUrl
  : siteEnv;
 index=index.replace(/<meta (?:property="og:image(?::[^"]+)?"|name="twitter:image(?::[^"]+)?")[^>]*>/g,'');
 index=index.replace('</head>',socialImageMarkup(socialImageFor(base,'index.html',trust.seo.socialImage),escapeHtml)+verificationMarkup(verificationEnv)+'</head>');
-fs.writeFileSync('index.html',index);
+fs.writeFileSync('index.html',withTracking(index));
 // The approved PricePine seller record is independent of ad script delivery.
 const sellerEnv=base===trust.seo.siteUrl&&trust.seo.adsensePublishSellerRecord
  ? {...siteEnv,ADSENSE_PUBLISHER_ID:trust.seo.adsenseVerificationAccount}
