@@ -1,10 +1,10 @@
 {
-  "started_at": "2026-12-02T10:51:14.876672+00:00",
-  "completed_at": "2026-12-02T10:51:30.717779+00:00",
+  "started_at": "2026-12-03T15:03:14.975291+00:00",
+  "completed_at": "2026-12-03T15:03:50.072816+00:00",
   "total": 1800,
-  "verified": 0,
-  "changed": 0,
-  "unverified": 1800,
+  "verified": 291,
+  "changed": 66,
+  "unverified": 1509,
   "unverified_products": [
     {
       "name": "Original Cereal",
@@ -1761,350 +1761,336 @@
       "retailer": "Loblaws",
       "retailer_sku": "21606928_EA",
       "observed_at": "2026-11-17T20:54:55.324209+00:00",
-      "check_status": "source_unavailable"
+      "check_status": "needs_review"
     },
     {
       "name": "Puff Pastry",
       "retailer": "Loblaws",
       "retailer_sku": "21606988_EA",
       "observed_at": "2026-11-17T20:54:55.324209+00:00",
-      "check_status": "source_unavailable"
+      "check_status": "needs_review"
     },
     {
       "name": "Buttery Taste Margarine",
       "retailer": "Loblaws",
       "retailer_sku": "21279362_EA",
       "observed_at": "2026-11-17T20:54:55.324209+00:00",
-      "check_status": "source_unavailable"
+      "check_status": "needs_review"
     },
     {
       "name": "Calorie-Reduced Margarine Light",
       "retailer": "Loblaws",
       "retailer_sku": "21747681_EA",
       "observed_at": "2026-11-17T20:54:55.324209+00:00",
-      "check_status": "source_unavailable"
+      "check_status": "needs_review"
     },
     {
       "name": "Chef's Signature with 8% Clarified Butter, Salted",
       "retailer": "Loblaws",
       "retailer_sku": "21747634_EA",
       "observed_at": "2026-11-17T20:54:55.324209+00:00",
-      "check_status": "source_unavailable"
+      "check_status": "needs_review"
     },
     {
       "name": "Chef's Signature with 8% Clarified Butter, Unsalted",
       "retailer": "Loblaws",
       "retailer_sku": "21747584_EA",
       "observed_at": "2026-11-17T20:54:55.324209+00:00",
-      "check_status": "source_unavailable"
+      "check_status": "needs_review"
     },
     {
       "name": "Margarine Original",
       "retailer": "Loblaws",
       "retailer_sku": "21747694_EA",
       "observed_at": "2026-11-17T20:54:55.324209+00:00",
-      "check_status": "source_unavailable"
+      "check_status": "needs_review"
     },
     {
       "name": "Margarine Original",
       "retailer": "Loblaws",
       "retailer_sku": "21747653_EA",
       "observed_at": "2026-11-17T20:54:55.324209+00:00",
-      "check_status": "source_unavailable"
+      "check_status": "needs_review"
     },
     {
       "name": "Margarine Original",
       "retailer": "Loblaws",
       "retailer_sku": "21747692_EA",
       "observed_at": "2026-11-15T18:50:55.013133+00:00",
-      "check_status": "source_unavailable"
+      "check_status": "needs_review"
     },
     {
       "name": "Margarine Salt Free",
       "retailer": "Loblaws",
       "retailer_sku": "21747498_EA",
       "observed_at": "2026-11-17T20:54:55.324209+00:00",
-      "check_status": "source_unavailable"
+      "check_status": "needs_review"
     },
     {
       "name": "Margarine Vegan",
       "retailer": "Loblaws",
       "retailer_sku": "21747712_EA",
       "observed_at": "2026-11-17T20:54:55.324209+00:00",
-      "check_status": "source_unavailable"
+      "check_status": "needs_review"
     },
     {
       "name": "Margarine With Avocado Oil",
       "retailer": "Loblaws",
       "retailer_sku": "21747671_EA",
       "observed_at": "2026-11-17T20:54:55.324209+00:00",
-      "check_status": "source_unavailable"
+      "check_status": "needs_review"
     },
     {
       "name": "Margarine With Olive Oil",
       "retailer": "Loblaws",
       "retailer_sku": "21747703_EA",
       "observed_at": "2026-11-17T20:54:55.324209+00:00",
-      "check_status": "source_unavailable"
+      "check_status": "needs_review"
     },
     {
       "name": "Margarine With Olive Oil",
       "retailer": "Loblaws",
       "retailer_sku": "21747558_EA",
       "observed_at": "2026-11-17T20:54:55.324209+00:00",
-      "check_status": "source_unavailable"
+      "check_status": "needs_review"
     },
     {
       "name": "Salted Plant Butter Sticks",
       "retailer": "Loblaws",
       "retailer_sku": "21088919_EA",
       "observed_at": "2026-11-17T20:54:55.324209+00:00",
-      "check_status": "source_unavailable"
+      "check_status": "needs_review"
     },
     {
       "name": "Unsalted Plant Butter Sticks",
       "retailer": "Loblaws",
       "retailer_sku": "21088940_EA",
       "observed_at": "2026-11-17T20:54:55.324209+00:00",
-      "check_status": "source_unavailable"
+      "check_status": "needs_review"
     },
     {
       "name": "Peach Chunks",
       "retailer": "Loblaws",
       "retailer_sku": "21664435_EA",
       "observed_at": "2026-11-17T20:54:55.324209+00:00",
-      "check_status": "source_unavailable"
+      "check_status": "needs_review"
     },
     {
       "name": "Salted Butter",
       "retailer": "Loblaws",
       "retailer_sku": "20559408_EA",
       "observed_at": "2026-11-17T20:54:55.324209+00:00",
-      "check_status": "source_unavailable"
+      "check_status": "needs_review"
     },
     {
       "name": "Spreadables Butter With Canola Oil",
       "retailer": "Loblaws",
       "retailer_sku": "20119926002_EA",
       "observed_at": "2026-11-17T20:54:55.324209+00:00",
-      "check_status": "source_unavailable"
+      "check_status": "needs_review"
     },
     {
       "name": "Unsalted Butter",
       "retailer": "Loblaws",
       "retailer_sku": "20559466_EA",
       "observed_at": "2026-11-17T20:54:55.324209+00:00",
-      "check_status": "source_unavailable"
+      "check_status": "needs_review"
     },
     {
       "name": "55% Vegetable Oil Margarine Original",
       "retailer": "Loblaws",
       "retailer_sku": "21747598_EA",
       "observed_at": "2026-11-17T20:54:55.324209+00:00",
-      "check_status": "source_unavailable"
+      "check_status": "needs_review"
     },
     {
       "name": "Vegetable Oil Margarine Original",
       "retailer": "Loblaws",
       "retailer_sku": "21747538_EA",
       "observed_at": "2026-11-17T20:54:55.324209+00:00",
-      "check_status": "source_unavailable"
+      "check_status": "needs_review"
     },
     {
       "name": "50% Vegetable Oil Margarine Non Hydrogenated",
       "retailer": "Loblaws",
       "retailer_sku": "21747537_EA",
       "observed_at": "2026-11-17T20:54:55.324209+00:00",
-      "check_status": "source_unavailable"
+      "check_status": "needs_review"
     },
     {
       "name": "55% Vegetable Oil Margarine Non Hydrogenated",
       "retailer": "Loblaws",
       "retailer_sku": "21747189_EA",
       "observed_at": "2026-11-17T20:54:55.324209+00:00",
-      "check_status": "source_unavailable"
+      "check_status": "needs_review"
     },
     {
       "name": "55% Vegetable Oil Margarine Non Hydrogenated",
       "retailer": "Loblaws",
       "retailer_sku": "21747711_EA",
       "observed_at": "2026-11-17T20:54:55.324209+00:00",
-      "check_status": "source_unavailable"
+      "check_status": "needs_review"
     },
     {
       "name": "Margarine Quarters Value Size",
       "retailer": "Loblaws",
       "retailer_sku": "20164195_EA",
       "observed_at": "2026-11-17T20:54:55.324209+00:00",
-      "check_status": "source_unavailable"
+      "check_status": "needs_review"
     },
     {
       "name": "Garlic & Provencal Herb Butter",
       "retailer": "Loblaws",
       "retailer_sku": "20106744_EA",
       "observed_at": "2026-11-17T20:54:55.324209+00:00",
-      "check_status": "source_unavailable"
+      "check_status": "needs_review"
     },
     {
       "name": "Lactose Free Butter Salted",
       "retailer": "Loblaws",
       "retailer_sku": "21601669_EA",
       "observed_at": "2026-11-17T20:54:55.324209+00:00",
-      "check_status": "source_unavailable"
+      "check_status": "needs_review"
     },
     {
       "name": "Lactose Free Butter Unsalted",
       "retailer": "Loblaws",
       "retailer_sku": "21601712_EA",
       "observed_at": "2026-11-17T20:54:55.324209+00:00",
-      "check_status": "source_unavailable"
+      "check_status": "needs_review"
     },
     {
       "name": "Salted Butter",
       "retailer": "Loblaws",
       "retailer_sku": "20639926_EA",
       "observed_at": "2026-11-17T20:54:55.324209+00:00",
-      "check_status": "source_unavailable"
+      "check_status": "needs_review"
     },
     {
       "name": "Unsalted Butter",
       "retailer": "Loblaws",
       "retailer_sku": "20296112005_EA",
       "observed_at": "2026-11-17T20:54:55.324209+00:00",
-      "check_status": "source_unavailable"
+      "check_status": "needs_review"
     },
     {
       "name": "Mirage Margarine",
       "retailer": "Loblaws",
       "retailer_sku": "20074944_EA",
       "observed_at": "2026-11-17T20:54:55.324209+00:00",
-      "check_status": "source_unavailable"
+      "check_status": "needs_review"
     },
     {
       "name": "Protein Overnight Oats, Apple Pie",
       "retailer": "Loblaws",
       "retailer_sku": "21732660_EA",
       "observed_at": "2026-11-17T20:54:55.324209+00:00",
-      "check_status": "source_unavailable"
+      "check_status": "needs_review"
     },
     {
       "name": "Protein Overnight Oats, Chocolatey Brownie",
       "retailer": "Loblaws",
       "retailer_sku": "21732824_EA",
       "observed_at": "2026-11-17T20:54:55.324209+00:00",
-      "check_status": "source_unavailable"
+      "check_status": "needs_review"
     },
     {
       "name": "Protein Overnight Oats, French Vanilla",
       "retailer": "Loblaws",
       "retailer_sku": "21732873_EA",
       "observed_at": "2026-11-17T20:54:55.324209+00:00",
-      "check_status": "source_unavailable"
+      "check_status": "needs_review"
     },
     {
       "name": "Deep Dish Pie Shells",
       "retailer": "Loblaws",
       "retailer_sku": "20671251_EA",
       "observed_at": "2026-11-17T20:54:55.324209+00:00",
-      "check_status": "source_unavailable"
+      "check_status": "needs_review"
     },
     {
       "name": "Margarine",
       "retailer": "Loblaws",
       "retailer_sku": "20073675_EA",
       "observed_at": "2026-11-17T20:54:55.324209+00:00",
-      "check_status": "source_unavailable"
+      "check_status": "needs_review"
     },
     {
       "name": "Pie Shells",
       "retailer": "Loblaws",
       "retailer_sku": "20153259_EA",
       "observed_at": "2026-11-17T20:54:55.324209+00:00",
-      "check_status": "source_unavailable"
+      "check_status": "needs_review"
     },
     {
       "name": "Ready-to-Bake Tart Shells",
       "retailer": "Loblaws",
       "retailer_sku": "20296118001_EA",
       "observed_at": "2026-11-17T20:54:55.324209+00:00",
-      "check_status": "source_unavailable"
+      "check_status": "needs_review"
     },
     {
       "name": "Unsalted Butter",
       "retailer": "Loblaws",
       "retailer_sku": "20316543002_EA",
       "observed_at": "2026-11-17T20:54:55.324209+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Margarine with Olive Oil",
-      "retailer": "Loblaws",
-      "retailer_sku": "20604430_EA",
-      "observed_at": "2026-11-29T20:30:42.388669+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Original Margarine",
-      "retailer": "Loblaws",
-      "retailer_sku": "20604565_EA",
-      "observed_at": "2026-11-29T20:30:42.388669+00:00",
-      "check_status": "source_unavailable"
+      "check_status": "needs_review"
     },
     {
       "name": "Chocolatey Chip Cookie Dough, Ready to Bake",
       "retailer": "Loblaws",
       "retailer_sku": "20318034001_EA",
       "observed_at": "2026-11-17T20:54:55.324209+00:00",
-      "check_status": "source_unavailable"
+      "check_status": "needs_review"
     },
     {
       "name": "Chub Chocolatey Chunk Cookie",
       "retailer": "Loblaws",
       "retailer_sku": "20318034002_EA",
       "observed_at": "2026-11-17T20:54:55.324209+00:00",
-      "check_status": "source_unavailable"
+      "check_status": "needs_review"
     },
     {
       "name": "Cinnamon Rolls with Icing, Ready to Bake 8 ct",
       "retailer": "Loblaws",
       "retailer_sku": "20320962002_EA",
       "observed_at": "2026-11-17T20:54:55.324209+00:00",
-      "check_status": "source_unavailable"
+      "check_status": "needs_review"
     },
     {
       "name": "Cookies Confetti",
       "retailer": "Loblaws",
       "retailer_sku": "21096450_EA",
       "observed_at": "2026-11-17T20:54:55.324209+00:00",
-      "check_status": "source_unavailable"
+      "check_status": "needs_review"
     },
     {
       "name": "Crescents - Reduced Fat",
       "retailer": "Loblaws",
       "retailer_sku": "20305424001_EA",
       "observed_at": "2026-11-17T20:54:55.324209+00:00",
-      "check_status": "source_unavailable"
+      "check_status": "needs_review"
     },
     {
       "name": "Crescents Country Biscuits, Ready to Bake Dough, 10 ct",
       "retailer": "Loblaws",
       "retailer_sku": "20317832003_EA",
       "observed_at": "2026-11-17T20:54:55.324209+00:00",
-      "check_status": "source_unavailable"
+      "check_status": "needs_review"
     },
     {
       "name": "Crescents Original Dough, 8 Pieces",
       "retailer": "Loblaws",
       "retailer_sku": "21505340_EA",
       "observed_at": "2026-11-17T20:54:55.324209+00:00",
-      "check_status": "source_unavailable"
+      "check_status": "needs_review"
     },
     {
       "name": "Crescents Pizza Crust, Refrigerated Pre-Made Dough, 1 ct",
       "retailer": "Loblaws",
       "retailer_sku": "20317832002_EA",
       "observed_at": "2026-11-17T20:54:55.324209+00:00",
-      "check_status": "source_unavailable"
+      "check_status": "needs_review"
     },
     {
       "name": "All-Butter Brioche Buns",
@@ -2636,259 +2622,91 @@
       "retailer": "Loblaws",
       "retailer_sku": "21094319_EA",
       "observed_at": "2026-11-19T20:36:33.682849+00:00",
-      "check_status": "source_unavailable"
+      "check_status": "needs_review"
     },
     {
       "name": "All-Butter Brioche Hot Dog Buns",
       "retailer": "Loblaws",
       "retailer_sku": "21431172_EA",
       "observed_at": "2026-11-19T20:36:33.682849+00:00",
-      "check_status": "source_unavailable"
+      "check_status": "needs_review"
     },
     {
       "name": "All-Butter Brioche Loaf",
       "retailer": "Loblaws",
       "retailer_sku": "21050280_EA",
       "observed_at": "2026-11-29T20:30:46.367329+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "All-Butter Chocolate Chip Brioche Loaf",
-      "retailer": "Loblaws",
-      "retailer_sku": "21607172_EA",
-      "observed_at": "2026-11-29T20:30:46.367329+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "All-Butter Chocolate-Filled Croissants",
-      "retailer": "Loblaws",
-      "retailer_sku": "21545086_EA",
-      "observed_at": "2026-11-29T20:30:46.367329+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "All-Butter Croissants",
-      "retailer": "Loblaws",
-      "retailer_sku": "21545111_EA",
-      "observed_at": "2026-11-29T20:30:46.367329+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "All-Butter Raspberry-Filled Croissants",
-      "retailer": "Loblaws",
-      "retailer_sku": "21545122_EA",
-      "observed_at": "2026-11-29T20:30:46.367329+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Banana Chocolate Chip Protein Muffins",
-      "retailer": "Loblaws",
-      "retailer_sku": "21739396_EA",
-      "observed_at": "2026-11-29T20:30:46.367329+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Basque Northern Spanish-Style Cheesecake",
-      "retailer": "Loblaws",
-      "retailer_sku": "21609491_EA",
-      "observed_at": "2026-11-29T20:30:46.367329+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Blueberry Protein Muffins",
-      "retailer": "Loblaws",
-      "retailer_sku": "21739320_EA",
-      "observed_at": "2026-11-29T20:30:46.367329+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Brioche Mini Rolls",
-      "retailer": "Loblaws",
-      "retailer_sku": "21410779_EA",
-      "observed_at": "2026-11-29T20:30:46.367329+00:00",
-      "check_status": "source_unavailable"
+      "check_status": "needs_review"
     },
     {
       "name": "Brioche Sesame Buns",
       "retailer": "Loblaws",
       "retailer_sku": "21576538_EA",
       "observed_at": "2026-11-19T20:36:33.682849+00:00",
-      "check_status": "source_unavailable"
+      "check_status": "needs_review"
     },
     {
       "name": "Burrito Tortillas",
       "retailer": "Loblaws",
       "retailer_sku": "21687355_EA",
       "observed_at": "2026-11-19T20:36:33.682849+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Cherry-Topped New York-Style Cheesecake",
-      "retailer": "Loblaws",
-      "retailer_sku": "20147627_EA",
-      "observed_at": "2026-11-29T20:30:46.367329+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Chocolate Northern Spanish-Style Basque Cheesecake",
-      "retailer": "Loblaws",
-      "retailer_sku": "21687935_EA",
-      "observed_at": "2026-11-29T20:30:46.367329+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Ciabatta Sourdough Baguette",
-      "retailer": "Loblaws",
-      "retailer_sku": "21752789_EA",
-      "observed_at": "2026-11-29T20:30:46.367329+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Ciabatta Sourdough Pull-Aparts",
-      "retailer": "Loblaws",
-      "retailer_sku": "21753026_EA",
-      "observed_at": "2026-11-29T20:30:46.367329+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Double Decker New York-Style Cheesecake",
-      "retailer": "Loblaws",
-      "retailer_sku": "20287738_EA",
-      "observed_at": "2026-11-29T20:30:46.367329+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Garlic Parmesan Sourdough Pull-Aparts",
-      "retailer": "Loblaws",
-      "retailer_sku": "21753071_EA",
-      "observed_at": "2026-11-29T20:30:46.367329+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Green Olive Sourdough Focaccia",
-      "retailer": "Loblaws",
-      "retailer_sku": "21753048_EA",
-      "observed_at": "2026-11-29T20:30:46.367329+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Meringue Nests",
-      "retailer": "Loblaws",
-      "retailer_sku": "21572454_EA",
-      "observed_at": "2026-11-29T20:30:46.367329+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Original New York-Style Cheesecake",
-      "retailer": "Loblaws",
-      "retailer_sku": "20318102_EA",
-      "observed_at": "2026-11-29T20:30:46.367329+00:00",
-      "check_status": "source_unavailable"
+      "check_status": "needs_review"
     },
     {
       "name": "Original Tortillas",
       "retailer": "Loblaws",
       "retailer_sku": "20182857_EA",
       "observed_at": "2026-11-07T17:45:53.898445+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Our Ultimate Butter-Tart Pie with Canadian Cranberries",
-      "retailer": "Loblaws",
-      "retailer_sku": "21747382_EA",
-      "observed_at": "2026-11-29T20:30:46.367329+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Parmesan and Caramelized Onion Sourdough Focaccia",
-      "retailer": "Loblaws",
-      "retailer_sku": "21753067_EA",
-      "observed_at": "2026-11-29T20:30:46.367329+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Portuguese Custard Tarts",
-      "retailer": "Loblaws",
-      "retailer_sku": "21686419_EA",
-      "observed_at": "2026-11-29T20:30:46.367329+00:00",
-      "check_status": "source_unavailable"
+      "check_status": "needs_review"
     },
     {
       "name": "Protein Tortillas",
       "retailer": "Loblaws",
       "retailer_sku": "21447518_EA",
       "observed_at": "2026-11-07T17:45:53.898445+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Rosemary Sea Salt Sourdough Focaccia",
-      "retailer": "Loblaws",
-      "retailer_sku": "21752897_EA",
-      "observed_at": "2026-11-29T20:30:46.367329+00:00",
-      "check_status": "source_unavailable"
+      "check_status": "needs_review"
     },
     {
       "name": "Spinach Tortillas",
       "retailer": "Loblaws",
       "retailer_sku": "21686978_EA",
       "observed_at": "2026-11-19T20:36:33.682849+00:00",
-      "check_status": "source_unavailable"
+      "check_status": "needs_review"
     },
     {
       "name": "Sticky Toffee Pudding",
       "retailer": "Loblaws",
       "retailer_sku": "21714939_EA",
       "observed_at": "2026-11-19T20:36:33.682849+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "The Decadent® Chocolate Chip Muffins",
-      "retailer": "Loblaws",
-      "retailer_sku": "21717326_EA",
-      "observed_at": "2026-11-25T21:41:10.990564+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "The Decadent® Double Chocolate Muffins",
-      "retailer": "Loblaws",
-      "retailer_sku": "21717562_EA",
-      "observed_at": "2026-11-25T21:41:10.990564+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Traditional Naan Dippers Flatbreads Club Pack",
-      "retailer": "Loblaws",
-      "retailer_sku": "20999700_EA",
-      "observed_at": "2026-11-29T20:30:46.367329+00:00",
-      "check_status": "source_unavailable"
+      "check_status": "needs_review"
     },
     {
       "name": "Wild Blueberry-Topped New York-Style Cheesecake",
       "retailer": "Loblaws",
       "retailer_sku": "20305400_EA",
       "observed_at": "2026-11-19T20:36:33.682849+00:00",
-      "check_status": "source_unavailable"
+      "check_status": "needs_review"
     },
     {
       "name": "Yorkshire Pudding",
       "retailer": "Loblaws",
       "retailer_sku": "20025468_EA",
       "observed_at": "2026-11-19T20:36:33.682849+00:00",
-      "check_status": "source_unavailable"
+      "check_status": "needs_review"
     },
     {
       "name": "Naan Garlic",
       "retailer": "Loblaws",
       "retailer_sku": "21671463_EA",
       "observed_at": "2026-11-07T17:45:53.898445+00:00",
-      "check_status": "source_unavailable"
+      "check_status": "needs_review"
     },
     {
       "name": "Santosh Naan Plain, 5-Pack",
       "retailer": "Loblaws",
       "retailer_sku": "21671462_EA",
       "observed_at": "2026-11-07T17:45:53.898445+00:00",
-      "check_status": "source_unavailable"
+      "check_status": "needs_review"
     },
     {
       "name": "Baking Soda",
@@ -3563,340 +3381,18 @@
       "check_status": "source_unavailable"
     },
     {
-      "name": "Baking Soda",
-      "retailer": "Loblaws",
-      "retailer_sku": "20063491001_EA",
-      "observed_at": "2026-11-29T20:30:49.361524+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Creamy Deluxe Frosting, Chocolate",
-      "retailer": "Loblaws",
-      "retailer_sku": "20562641002_EA",
-      "observed_at": "2026-11-29T20:30:49.361524+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Super Moist Cake Mix Chocolate Fudge",
-      "retailer": "Loblaws",
-      "retailer_sku": "21547846_EA",
-      "observed_at": "2026-11-29T20:30:49.361524+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Super Moist Cake Mix Devil's Food",
-      "retailer": "Loblaws",
-      "retailer_sku": "21547838_EA",
-      "observed_at": "2026-11-29T20:30:49.361524+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Super Moist Cake Mix French Vanilla",
-      "retailer": "Loblaws",
-      "retailer_sku": "21547834_EA",
-      "observed_at": "2026-11-29T20:30:49.361524+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Super Moist Cake Mix Rainbow Bits",
-      "retailer": "Loblaws",
-      "retailer_sku": "21547837_EA",
-      "observed_at": "2026-11-29T20:30:49.361524+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Whipped Frosting, Cream Cheese, Gluten Free",
-      "retailer": "Loblaws",
-      "retailer_sku": "20562641007_EA",
-      "observed_at": "2026-11-29T20:30:49.361524+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Desi Style Durum Flour",
-      "retailer": "Loblaws",
-      "retailer_sku": "20657367_EA",
-      "observed_at": "2026-11-29T20:30:49.361524+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Artificial Vanilla Extract",
-      "retailer": "Loblaws",
-      "retailer_sku": "20010752_EA",
-      "observed_at": "2026-11-29T20:30:49.361524+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
       "name": "Artificial Vanilla Extract",
       "retailer": "Loblaws",
       "retailer_sku": "20188513_EA",
       "observed_at": "2026-11-29T20:30:49.361524+00:00",
-      "check_status": "source_unavailable"
+      "check_status": "needs_review"
     },
     {
       "name": "French Vanilla Ext Imitatn",
       "retailer": "Loblaws",
       "retailer_sku": "20811296001_EA",
       "observed_at": "2026-11-29T20:30:49.361524+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "All Vegetables Shortening",
-      "retailer": "Loblaws",
-      "retailer_sku": "21475300_EA",
-      "observed_at": "2026-11-29T20:30:49.361524+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Pure Pumpkin",
-      "retailer": "Loblaws",
-      "retailer_sku": "20022361_EA",
-      "observed_at": "2026-11-29T20:30:49.361524+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "White All Purpose Flour",
-      "retailer": "Loblaws",
-      "retailer_sku": "20148914001_EA",
-      "observed_at": "2026-11-29T20:30:49.361524+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Gluten-Free Corn Starch",
-      "retailer": "Loblaws",
-      "retailer_sku": "20006692_EA",
-      "observed_at": "2026-11-29T20:30:49.361524+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Quick Rise Yeast",
-      "retailer": "Loblaws",
-      "retailer_sku": "20102920001_EA",
-      "observed_at": "2026-11-29T20:30:49.361524+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Chipits Milk Chocolate Chips",
-      "retailer": "Loblaws",
-      "retailer_sku": "21452844_EA",
-      "observed_at": "2026-11-29T20:30:49.361524+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Chipits Milk Chocolate Chips",
-      "retailer": "Loblaws",
-      "retailer_sku": "21452942_EA",
-      "observed_at": "2026-11-29T20:30:49.361524+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Chipits Pure Semi-Sweet Chocolate Chips",
-      "retailer": "Loblaws",
-      "retailer_sku": "21452924_EA",
-      "observed_at": "2026-11-29T20:30:49.361524+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Chipits Pure Semi-Sweet Chocolate Chips",
-      "retailer": "Loblaws",
-      "retailer_sku": "21452943_EA",
-      "observed_at": "2026-11-29T20:30:49.361524+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Chipits White Creme Baking Chips",
-      "retailer": "Loblaws",
-      "retailer_sku": "21452927_EA",
-      "observed_at": "2026-11-29T20:30:49.361524+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Chipits White Creme Baking Chips",
-      "retailer": "Loblaws",
-      "retailer_sku": "21429102_EA",
-      "observed_at": "2026-11-29T20:30:49.361524+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Pitted Dates",
-      "retailer": "Loblaws",
-      "retailer_sku": "20126861_EA",
-      "observed_at": "2026-11-29T20:30:49.361524+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Orange Jelly Powder Mix",
-      "retailer": "Loblaws",
-      "retailer_sku": "20320059_EA",
-      "observed_at": "2026-11-29T20:30:49.361524+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Vanilla Instant Pudding Mix",
-      "retailer": "Loblaws",
-      "retailer_sku": "20307001001_EA",
-      "observed_at": "2026-11-29T20:30:49.361524+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Brilliant Yellow Sugar",
-      "retailer": "Loblaws",
-      "retailer_sku": "20016320_EA",
-      "observed_at": "2026-11-29T20:30:49.361524+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Granulated Sugar",
-      "retailer": "Loblaws",
-      "retailer_sku": "20145033_EA",
-      "observed_at": "2026-11-29T20:30:49.361524+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Icing Sugar",
-      "retailer": "Loblaws",
-      "retailer_sku": "20097340_EA",
-      "observed_at": "2026-11-29T20:30:49.361524+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Natural Dark Brown Sugar",
-      "retailer": "Loblaws",
-      "retailer_sku": "20169394_EA",
-      "observed_at": "2026-11-29T20:30:49.361524+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Baking Powder",
-      "retailer": "Loblaws",
-      "retailer_sku": "20124984_EA",
-      "observed_at": "2026-11-29T20:30:49.361524+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "100% Pure Corn Starch",
-      "retailer": "Loblaws",
-      "retailer_sku": "21020366_EA",
-      "observed_at": "2026-11-29T20:30:49.361524+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "100% Pure Pumpkin",
-      "retailer": "Loblaws",
-      "retailer_sku": "21667990_EA",
-      "observed_at": "2026-11-29T20:30:49.361524+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "All-Purpose Flour",
-      "retailer": "Loblaws",
-      "retailer_sku": "20013256_EA",
-      "observed_at": "2026-11-29T20:30:49.361524+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Baking Powder",
-      "retailer": "Loblaws",
-      "retailer_sku": "20163323_EA",
-      "observed_at": "2026-11-29T20:30:49.361524+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Cocoa Powder",
-      "retailer": "Loblaws",
-      "retailer_sku": "21467906_EA",
-      "observed_at": "2026-11-29T20:30:49.361524+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Large Marshmallows",
-      "retailer": "Loblaws",
-      "retailer_sku": "20304672001_EA",
-      "observed_at": "2026-11-29T20:30:49.361524+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Maraschino Cherries",
-      "retailer": "Loblaws",
-      "retailer_sku": "20050959_EA",
-      "observed_at": "2026-11-29T20:30:49.361524+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Mini Marshmallows",
-      "retailer": "Loblaws",
-      "retailer_sku": "20304672002_EA",
-      "observed_at": "2026-11-29T20:30:49.361524+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Multi-Coloured Mini Marshmallows",
-      "retailer": "Loblaws",
-      "retailer_sku": "20311578001_EA",
-      "observed_at": "2026-11-29T20:30:49.361524+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Pecan Pieces",
-      "retailer": "Loblaws",
-      "retailer_sku": "20171622_EA",
-      "observed_at": "2026-11-29T20:30:49.361524+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Semi-Sweet Chocolate Chips",
-      "retailer": "Loblaws",
-      "retailer_sku": "21743791_EA",
-      "observed_at": "2026-11-29T20:30:49.361524+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Unbleached All-Purpose Flour",
-      "retailer": "Loblaws",
-      "retailer_sku": "21030802_EA",
-      "observed_at": "2026-11-29T20:30:49.361524+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "The Decadent Semi-Sweet Chocolate Chips",
-      "retailer": "Loblaws",
-      "retailer_sku": "20011473_EA",
-      "observed_at": "2026-11-29T20:30:49.361524+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "The Decadent Semi-Sweet Mini Chocolate Chips",
-      "retailer": "Loblaws",
-      "retailer_sku": "21069789_EA",
-      "observed_at": "2026-11-29T20:30:49.361524+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "The Decadent® Dark Chocolate Chips",
-      "retailer": "Loblaws",
-      "retailer_sku": "21575106_EA",
-      "observed_at": "2026-11-29T20:30:49.361524+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "The Decadent® Milk Chocolate Chips",
-      "retailer": "Loblaws",
-      "retailer_sku": "20430272_EA",
-      "observed_at": "2026-11-29T20:30:49.361524+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Original All Purpose Flour",
-      "retailer": "Loblaws",
-      "retailer_sku": "20134743_EA",
-      "observed_at": "2026-11-29T20:30:49.361524+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Original All Purpose Flour",
-      "retailer": "Loblaws",
-      "retailer_sku": "20039497001_EA",
-      "observed_at": "2026-11-29T20:30:49.361524+00:00",
-      "check_status": "source_unavailable"
+      "check_status": "needs_review"
     },
     {
       "name": "Original Cheddar Cheese Slices",
@@ -4207,620 +3703,25 @@
       "check_status": "source_unavailable"
     },
     {
-      "name": "Original Cheddar Cheese Slices",
-      "retailer": "No Frills",
-      "retailer_sku": "21252564_EA",
-      "observed_at": "2026-11-29T20:30:53.344977+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Original Thick Cheddar Slices",
-      "retailer": "No Frills",
-      "retailer_sku": "21278710_EA",
-      "observed_at": "2026-11-29T20:30:53.344977+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Malai Paneer 20% M.F.",
-      "retailer": "No Frills",
-      "retailer_sku": "20283164_EA",
-      "observed_at": "2026-11-29T20:30:53.344977+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Marble Cheese Slices",
-      "retailer": "No Frills",
-      "retailer_sku": "21290705_EA",
-      "observed_at": "2026-11-29T20:30:53.344977+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Medium Cheddar Cheese Slices",
-      "retailer": "No Frills",
-      "retailer_sku": "21290684_EA",
-      "observed_at": "2026-11-29T20:30:53.344977+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Tex Mex Shredded Cheese",
-      "retailer": "No Frills",
-      "retailer_sku": "21290616_EA",
-      "observed_at": "2026-11-29T20:30:53.344977+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Nordica Cottage Cheese, 2%",
-      "retailer": "No Frills",
-      "retailer_sku": "20319458001_EA",
-      "observed_at": "2026-11-29T20:30:53.344977+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Nordica Cottage Cheese, Creamed 4%",
-      "retailer": "No Frills",
-      "retailer_sku": "20319458002_EA",
-      "observed_at": "2026-11-29T20:30:53.344977+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Grated Parmesan Cheese",
-      "retailer": "No Frills",
-      "retailer_sku": "21528135_EA",
-      "observed_at": "2026-11-29T20:30:53.344977+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Original Slices",
-      "retailer": "No Frills",
-      "retailer_sku": "21188654_EA",
-      "observed_at": "2026-11-29T20:30:53.344977+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Original Thick Slices",
-      "retailer": "No Frills",
-      "retailer_sku": "21189807_EA",
-      "observed_at": "2026-11-29T20:30:53.344977+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Paneer",
-      "retailer": "No Frills",
-      "retailer_sku": "21286158_EA",
-      "observed_at": "2026-11-29T20:30:53.344977+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "1% M.F. Light Cottage Cheese",
-      "retailer": "No Frills",
-      "retailer_sku": "20183991001_EA",
-      "observed_at": "2026-11-29T20:30:53.344977+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "2% M.F. Cottage Cheese ",
-      "retailer": "No Frills",
-      "retailer_sku": "20823988_EA",
-      "observed_at": "2026-11-29T20:30:53.344977+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Cottage Cheese",
-      "retailer": "No Frills",
-      "retailer_sku": "20183991002_EA",
-      "observed_at": "2026-11-29T20:30:53.344977+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
       "name": "Cream Cheese Spread",
       "retailer": "No Frills",
       "retailer_sku": "21036106_EA",
       "observed_at": "2026-11-29T20:30:53.344977+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Marble Cheddar Cheese Slices",
-      "retailer": "No Frills",
-      "retailer_sku": "21614277_EA",
-      "observed_at": "2026-11-29T20:30:53.344977+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Marble Farmer's Cheese",
-      "retailer": "No Frills",
-      "retailer_sku": "21289745_EA",
-      "observed_at": "2026-11-29T20:30:53.344977+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Marble Farmer's Cheese",
-      "retailer": "No Frills",
-      "retailer_sku": "20975773_EA",
-      "observed_at": "2026-11-29T20:30:53.344977+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Nacho Shredded Cheese Blend",
-      "retailer": "No Frills",
-      "retailer_sku": "21082795_EA",
-      "observed_at": "2026-11-29T20:30:53.344977+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Old Cheddar Cheese",
-      "retailer": "No Frills",
-      "retailer_sku": "21289751_EA",
-      "observed_at": "2026-11-29T20:30:53.344977+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Old Cheddar Cheese",
-      "retailer": "No Frills",
-      "retailer_sku": "20975873_EA",
-      "observed_at": "2026-11-29T20:30:53.344977+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Pasteurized Cream Cheese",
-      "retailer": "No Frills",
-      "retailer_sku": "20308105001_EA",
-      "observed_at": "2026-11-29T20:30:53.344977+00:00",
-      "check_status": "source_unavailable"
+      "check_status": "needs_review"
     },
     {
       "name": "Pasteurized Light Cream Cheese Spread",
       "retailer": "No Frills",
       "retailer_sku": "20308105002_EA",
       "observed_at": "2026-11-29T20:30:53.344977+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Pizza Mozzarella Cheese",
-      "retailer": "No Frills",
-      "retailer_sku": "21289761_EA",
-      "observed_at": "2026-11-29T20:30:53.344977+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Pizza Mozzarella Cheese",
-      "retailer": "No Frills",
-      "retailer_sku": "20975887_EA",
-      "observed_at": "2026-11-29T20:30:53.344977+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Shredded Farmer's Marble Cheese",
-      "retailer": "No Frills",
-      "retailer_sku": "21200684_EA",
-      "observed_at": "2026-11-29T20:30:53.344977+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Shredded Mozzarella",
-      "retailer": "No Frills",
-      "retailer_sku": "21082491_EA",
-      "observed_at": "2026-11-29T20:30:53.344977+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Herb & Garlic Cream Cheese Product",
-      "retailer": "No Frills",
-      "retailer_sku": "20866924007_EA",
-      "observed_at": "2026-11-29T20:30:53.344977+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Herb & Garlic Cream Cheese Product",
-      "retailer": "No Frills",
-      "retailer_sku": "20866929001_EA",
-      "observed_at": "2026-11-29T20:30:53.344977+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Light Cream Cheese Product",
-      "retailer": "No Frills",
-      "retailer_sku": "20866924005_EA",
-      "observed_at": "2026-11-29T20:30:53.344977+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Original Brick Cream Cheese",
-      "retailer": "No Frills",
-      "retailer_sku": "20641267_EA",
-      "observed_at": "2026-11-29T20:30:53.344977+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Original Cream Cheese Product",
-      "retailer": "No Frills",
-      "retailer_sku": "20866924010_EA",
-      "observed_at": "2026-11-29T20:30:53.344977+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Original Cream Cheese Product",
-      "retailer": "No Frills",
-      "retailer_sku": "20866929002_EA",
-      "observed_at": "2026-11-29T20:30:53.344977+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Whipped Chives Cream Cheese Product",
-      "retailer": "No Frills",
-      "retailer_sku": "20866816001_EA",
-      "observed_at": "2026-11-29T20:30:53.344977+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Whipped Original Cream Cheese Product",
-      "retailer": "No Frills",
-      "retailer_sku": "20866816002_EA",
-      "observed_at": "2026-11-29T20:30:53.344977+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Extra Old White Cheddar",
-      "retailer": "No Frills",
-      "retailer_sku": "21289689_EA",
-      "observed_at": "2026-11-29T20:30:53.344977+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Lactose Free Marble Cheddar ",
-      "retailer": "No Frills",
-      "retailer_sku": "21289664_EA",
-      "observed_at": "2026-11-29T20:30:53.344977+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Parmesan Shredded Cheese",
-      "retailer": "No Frills",
-      "retailer_sku": "21203933_EA",
-      "observed_at": "2026-11-29T20:30:53.344977+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Pizza Mozzarella Shredded Cheese",
-      "retailer": "No Frills",
-      "retailer_sku": "21060201_EA",
-      "observed_at": "2026-11-29T20:30:53.344977+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Tex Mex Shredded Cheese Blend",
-      "retailer": "No Frills",
-      "retailer_sku": "21060207_EA",
-      "observed_at": "2026-11-29T20:30:53.344977+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Triple Cheddar Shredded Cheese Blend",
-      "retailer": "No Frills",
-      "retailer_sku": "21060183_EA",
-      "observed_at": "2026-11-29T20:30:53.344977+00:00",
-      "check_status": "source_unavailable"
+      "check_status": "needs_review"
     },
     {
       "name": "Chef Collection Mozzarellissima Pizza Mozzarella Cheese",
       "retailer": "No Frills",
       "retailer_sku": "21023058_EA",
       "observed_at": "2026-11-29T20:30:53.344977+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Mozzarellissima Pizza Mozzarella Cheese",
-      "retailer": "No Frills",
-      "retailer_sku": "20759241002_EA",
-      "observed_at": "2026-11-29T20:30:53.344977+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Original Cheddar Cheese Slices",
-      "retailer": "Loblaws",
-      "retailer_sku": "21252564_EA",
-      "observed_at": "2026-11-29T20:30:55.866779+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Original Thick Cheddar Slices",
-      "retailer": "Loblaws",
-      "retailer_sku": "21278710_EA",
-      "observed_at": "2026-11-29T20:30:55.866779+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Malai Paneer 20% M.F.",
-      "retailer": "Loblaws",
-      "retailer_sku": "20283164_EA",
-      "observed_at": "2026-11-29T20:30:55.866779+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Marble Cheese Slices",
-      "retailer": "Loblaws",
-      "retailer_sku": "21290705_EA",
-      "observed_at": "2026-11-29T20:30:55.866779+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Medium Cheddar Cheese Slices",
-      "retailer": "Loblaws",
-      "retailer_sku": "21290684_EA",
-      "observed_at": "2026-11-29T20:30:55.866779+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Tex Mex Shredded Cheese",
-      "retailer": "Loblaws",
-      "retailer_sku": "21290616_EA",
-      "observed_at": "2026-11-29T20:30:55.866779+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Nordica Cottage Cheese, 2%",
-      "retailer": "Loblaws",
-      "retailer_sku": "20319458001_EA",
-      "observed_at": "2026-11-29T20:30:55.866779+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Nordica Cottage Cheese, Creamed 4%",
-      "retailer": "Loblaws",
-      "retailer_sku": "20319458002_EA",
-      "observed_at": "2026-11-29T20:30:55.866779+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Grated Parmesan Cheese",
-      "retailer": "Loblaws",
-      "retailer_sku": "21528135_EA",
-      "observed_at": "2026-11-29T20:30:55.866779+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Original Slices",
-      "retailer": "Loblaws",
-      "retailer_sku": "21188654_EA",
-      "observed_at": "2026-11-29T20:30:55.866779+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Original Thick Slices",
-      "retailer": "Loblaws",
-      "retailer_sku": "21189807_EA",
-      "observed_at": "2026-11-29T20:30:55.866779+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Paneer",
-      "retailer": "Loblaws",
-      "retailer_sku": "21286158_EA",
-      "observed_at": "2026-11-29T20:30:55.866779+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "1% M.F. Light Cottage Cheese",
-      "retailer": "Loblaws",
-      "retailer_sku": "20183991001_EA",
-      "observed_at": "2026-11-29T20:30:55.866779+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "2% M.F. Cottage Cheese ",
-      "retailer": "Loblaws",
-      "retailer_sku": "20823988_EA",
-      "observed_at": "2026-11-29T20:30:55.866779+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Cottage Cheese",
-      "retailer": "Loblaws",
-      "retailer_sku": "20183991002_EA",
-      "observed_at": "2026-11-29T20:30:55.866779+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Cream Cheese Spread",
-      "retailer": "Loblaws",
-      "retailer_sku": "21036106_EA",
-      "observed_at": "2026-11-29T20:30:55.866779+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Marble Cheddar Cheese Slices",
-      "retailer": "Loblaws",
-      "retailer_sku": "21614277_EA",
-      "observed_at": "2026-11-29T20:30:55.866779+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Marble Farmer's Cheese",
-      "retailer": "Loblaws",
-      "retailer_sku": "21289745_EA",
-      "observed_at": "2026-11-29T20:30:55.866779+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Marble Farmer's Cheese",
-      "retailer": "Loblaws",
-      "retailer_sku": "20975773_EA",
-      "observed_at": "2026-11-29T20:30:55.866779+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Nacho Shredded Cheese Blend",
-      "retailer": "Loblaws",
-      "retailer_sku": "21082795_EA",
-      "observed_at": "2026-11-29T20:30:55.866779+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Old Cheddar Cheese",
-      "retailer": "Loblaws",
-      "retailer_sku": "21289751_EA",
-      "observed_at": "2026-11-29T20:30:55.866779+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Old Cheddar Cheese",
-      "retailer": "Loblaws",
-      "retailer_sku": "20975873_EA",
-      "observed_at": "2026-11-29T20:30:55.866779+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Pasteurized Cream Cheese",
-      "retailer": "Loblaws",
-      "retailer_sku": "20308105001_EA",
-      "observed_at": "2026-11-29T20:30:55.866779+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Pasteurized Light Cream Cheese Spread",
-      "retailer": "Loblaws",
-      "retailer_sku": "20308105002_EA",
-      "observed_at": "2026-11-29T20:30:55.866779+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Pizza Mozzarella Cheese",
-      "retailer": "Loblaws",
-      "retailer_sku": "21289761_EA",
-      "observed_at": "2026-11-29T20:30:55.866779+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Pizza Mozzarella Cheese",
-      "retailer": "Loblaws",
-      "retailer_sku": "20975887_EA",
-      "observed_at": "2026-11-29T20:30:55.866779+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Shredded Farmer's Marble Cheese",
-      "retailer": "Loblaws",
-      "retailer_sku": "21200684_EA",
-      "observed_at": "2026-11-29T20:30:55.866779+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Shredded Mozzarella",
-      "retailer": "Loblaws",
-      "retailer_sku": "21082491_EA",
-      "observed_at": "2026-11-29T20:30:55.866779+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Herb & Garlic Cream Cheese Product",
-      "retailer": "Loblaws",
-      "retailer_sku": "20866924007_EA",
-      "observed_at": "2026-11-29T20:30:55.866779+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Herb & Garlic Cream Cheese Product",
-      "retailer": "Loblaws",
-      "retailer_sku": "20866929001_EA",
-      "observed_at": "2026-11-29T20:30:55.866779+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Light Cream Cheese Product",
-      "retailer": "Loblaws",
-      "retailer_sku": "20866924005_EA",
-      "observed_at": "2026-11-29T20:30:55.866779+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Original Brick Cream Cheese",
-      "retailer": "Loblaws",
-      "retailer_sku": "20641267_EA",
-      "observed_at": "2026-11-29T20:30:55.866779+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Original Cream Cheese Product",
-      "retailer": "Loblaws",
-      "retailer_sku": "20866924010_EA",
-      "observed_at": "2026-11-29T20:30:55.866779+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Original Cream Cheese Product",
-      "retailer": "Loblaws",
-      "retailer_sku": "20866929002_EA",
-      "observed_at": "2026-11-29T20:30:55.866779+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Whipped Chives Cream Cheese Product",
-      "retailer": "Loblaws",
-      "retailer_sku": "20866816001_EA",
-      "observed_at": "2026-11-29T20:30:55.866779+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Whipped Original Cream Cheese Product",
-      "retailer": "Loblaws",
-      "retailer_sku": "20866816002_EA",
-      "observed_at": "2026-11-29T20:30:55.866779+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Extra Old White Cheddar",
-      "retailer": "Loblaws",
-      "retailer_sku": "21289689_EA",
-      "observed_at": "2026-11-29T20:30:55.866779+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Lactose Free Marble Cheddar ",
-      "retailer": "Loblaws",
-      "retailer_sku": "21289664_EA",
-      "observed_at": "2026-11-29T20:30:55.866779+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Parmesan Shredded Cheese",
-      "retailer": "Loblaws",
-      "retailer_sku": "21203933_EA",
-      "observed_at": "2026-11-29T20:30:55.866779+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Pizza Mozzarella Shredded Cheese",
-      "retailer": "Loblaws",
-      "retailer_sku": "21060201_EA",
-      "observed_at": "2026-11-29T20:30:55.866779+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Tex Mex Shredded Cheese Blend",
-      "retailer": "Loblaws",
-      "retailer_sku": "21060207_EA",
-      "observed_at": "2026-11-29T20:30:55.866779+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Triple Cheddar Shredded Cheese Blend",
-      "retailer": "Loblaws",
-      "retailer_sku": "21060183_EA",
-      "observed_at": "2026-11-29T20:30:55.866779+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Chef Collection Mozzarellissima Pizza Mozzarella Cheese",
-      "retailer": "Loblaws",
-      "retailer_sku": "21023058_EA",
-      "observed_at": "2026-11-29T20:30:55.866779+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Mozzarellissima Pizza Mozzarella Cheese",
-      "retailer": "Loblaws",
-      "retailer_sku": "20759241002_EA",
-      "observed_at": "2026-11-29T20:30:55.866779+00:00",
-      "check_status": "source_unavailable"
+      "check_status": "needs_review"
     },
     {
       "name": "Bold Original BBQ Sauce",
@@ -7501,329 +6402,77 @@
       "retailer": "Loblaws",
       "retailer_sku": "20307968001_EA",
       "observed_at": "2026-11-06T19:25:17.417752+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Cranberry Cocktail",
-      "retailer": "Loblaws",
-      "retailer_sku": "21222633_EA",
-      "observed_at": "2026-11-29T20:31:25.502133+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Fruit punch cocktail",
-      "retailer": "Loblaws",
-      "retailer_sku": "20307424002_EA",
-      "observed_at": "2026-11-29T20:31:25.502133+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Lemonade",
-      "retailer": "Loblaws",
-      "retailer_sku": "21433566_EA",
-      "observed_at": "2026-11-29T20:31:25.502133+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Peach Cocktail",
-      "retailer": "Loblaws",
-      "retailer_sku": "20307424003_EA",
-      "observed_at": "2026-11-29T20:31:25.502133+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Pure Apple Juice Low Acid",
-      "retailer": "Loblaws",
-      "retailer_sku": "20307424001_EA",
-      "observed_at": "2026-11-29T20:31:25.502133+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "100% Natural Raspberry Iced Tea",
-      "retailer": "Loblaws",
-      "retailer_sku": "21220750_EA",
-      "observed_at": "2026-11-29T20:31:25.502133+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Low-Calorie Green Tea with Ginseng and Honey",
-      "retailer": "Loblaws",
-      "retailer_sku": "21220749_EA",
-      "observed_at": "2026-11-29T20:31:25.502133+00:00",
-      "check_status": "source_unavailable"
+      "check_status": "needs_review"
     },
     {
       "name": "Lemon Iced Tea",
       "retailer": "Loblaws",
       "retailer_sku": "20326699001_EA",
       "observed_at": "2026-11-29T20:31:25.502133+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Ginger Ale, Bottle",
-      "retailer": "Loblaws",
-      "retailer_sku": "20311362001_EA",
-      "observed_at": "2026-11-29T20:31:25.502133+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Cola Bottle",
-      "retailer": "Loblaws",
-      "retailer_sku": "20299050_EA",
-      "observed_at": "2026-11-29T20:31:25.502133+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Cola Bottle",
-      "retailer": "Loblaws",
-      "retailer_sku": "20316026002_EA",
-      "observed_at": "2026-11-29T20:31:25.502133+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Cola Bottle",
-      "retailer": "Loblaws",
-      "retailer_sku": "20827293_EA",
-      "observed_at": "2026-11-29T20:31:25.502133+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Cola Zero Sugar Bottle",
-      "retailer": "Loblaws",
-      "retailer_sku": "20316026005_EA",
-      "observed_at": "2026-11-29T20:31:25.502133+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Cola Zero Sugar Bottle",
-      "retailer": "Loblaws",
-      "retailer_sku": "20827604_EA",
-      "observed_at": "2026-11-29T20:31:25.502133+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Diet Cola Bottle",
-      "retailer": "Loblaws",
-      "retailer_sku": "20316026001_EA",
-      "observed_at": "2026-11-29T20:31:25.502133+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Diet Cola Bottle",
-      "retailer": "Loblaws",
-      "retailer_sku": "20827666_EA",
-      "observed_at": "2026-11-29T20:31:25.502133+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Guava Nectar",
-      "retailer": "Loblaws",
-      "retailer_sku": "20894117003_EA",
-      "observed_at": "2026-11-29T20:31:25.502133+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Mango Nectar",
-      "retailer": "Loblaws",
-      "retailer_sku": "20894117004_EA",
-      "observed_at": "2026-11-29T20:31:25.502133+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Morning Sunshine Juice Blend",
-      "retailer": "Loblaws",
-      "retailer_sku": "21595736_EA",
-      "observed_at": "2026-11-27T21:17:33.387245+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Pineapple Nectar",
-      "retailer": "Loblaws",
-      "retailer_sku": "21009822_EA",
-      "observed_at": "2026-11-29T20:31:25.502133+00:00",
-      "check_status": "source_unavailable"
+      "check_status": "needs_review"
     },
     {
       "name": "Soda Orange Bottles",
       "retailer": "Loblaws",
       "retailer_sku": "21531921_EA",
       "observed_at": "2026-11-25T21:41:52.002051+00:00",
-      "check_status": "source_unavailable"
+      "check_status": "needs_review"
     },
     {
       "name": "Punch Drink",
       "retailer": "Loblaws",
       "retailer_sku": "20109062_EA",
       "observed_at": "2026-11-19T20:37:15.463688+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Fruit Juice Strawberry Passion Awareness Gable top",
-      "retailer": "Loblaws",
-      "retailer_sku": "20347440001_EA",
-      "observed_at": "2026-11-29T20:31:25.502133+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Tomato Juice",
-      "retailer": "Loblaws",
-      "retailer_sku": "20025557_EA",
-      "observed_at": "2026-11-29T20:31:25.502133+00:00",
-      "check_status": "source_unavailable"
+      "check_status": "needs_review"
     },
     {
       "name": "Zero Sugar Fruit Punch Bottle",
       "retailer": "Loblaws",
       "retailer_sku": "21434122_EA",
       "observed_at": "2026-11-27T21:17:33.387245+00:00",
-      "check_status": "source_unavailable"
+      "check_status": "needs_review"
     },
     {
       "name": "Zero Sugar Lemonade Bottle",
       "retailer": "Loblaws",
       "retailer_sku": "21434119_EA",
       "observed_at": "2026-11-27T21:17:33.387245+00:00",
-      "check_status": "source_unavailable"
+      "check_status": "needs_review"
     },
     {
       "name": "Zero Sugar Mango Passion Bottle",
       "retailer": "Loblaws",
       "retailer_sku": "21434100_EA",
       "observed_at": "2026-11-27T21:17:33.387245+00:00",
-      "check_status": "source_unavailable"
+      "check_status": "needs_review"
     },
     {
       "name": "Zero Sugar Strawberry Lemonade Bottle",
       "retailer": "Loblaws",
       "retailer_sku": "21592037_EA",
       "observed_at": "2026-11-27T21:17:33.387245+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Clamato, Original",
-      "retailer": "Loblaws",
-      "retailer_sku": "20318955002_EA",
-      "observed_at": "2026-11-29T20:31:25.502133+00:00",
-      "check_status": "source_unavailable"
+      "check_status": "needs_review"
     },
     {
       "name": "Apple Beverage",
       "retailer": "Loblaws",
       "retailer_sku": "21622813_EA",
       "observed_at": "2026-11-07T17:46:28.832609+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Apple Beverage",
-      "retailer": "Loblaws",
-      "retailer_sku": "20320439006_EA",
-      "observed_at": "2026-11-29T20:31:25.502133+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Peach Beverage",
-      "retailer": "Loblaws",
-      "retailer_sku": "20320439005_EA",
-      "observed_at": "2026-11-29T20:31:25.502133+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Pulp Free 100% Orange Juice Blend",
-      "retailer": "Loblaws",
-      "retailer_sku": "21671461_EA",
-      "observed_at": "2026-11-29T20:31:25.502133+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Apple Juice",
-      "retailer": "Loblaws",
-      "retailer_sku": "20336722001_EA",
-      "observed_at": "2026-11-29T20:31:25.502133+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Exotic Mango Fruit Juice",
-      "retailer": "Loblaws",
-      "retailer_sku": "20336722010_EA",
-      "observed_at": "2026-11-29T20:31:25.502133+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "HydraFruit Fruit Fusion Fruit Juice",
-      "retailer": "Loblaws",
-      "retailer_sku": "21004477_EA",
-      "observed_at": "2026-11-29T20:31:25.502133+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Orange Pure Breakfast Juice",
-      "retailer": "Loblaws",
-      "retailer_sku": "20336722005_EA",
-      "observed_at": "2026-11-29T20:31:25.502133+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Pineapple Juice",
-      "retailer": "Loblaws",
-      "retailer_sku": "20336722008_EA",
-      "observed_at": "2026-11-29T20:31:25.502133+00:00",
-      "check_status": "source_unavailable"
+      "check_status": "needs_review"
     },
     {
       "name": "Smoothie Green Activ",
       "retailer": "Loblaws",
       "retailer_sku": "21529938_EA",
       "observed_at": "2026-11-05T15:42:22.167348+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Smoothie Strawberry Banana",
-      "retailer": "Loblaws",
-      "retailer_sku": "21529910_EA",
-      "observed_at": "2026-11-29T20:31:25.502133+00:00",
-      "check_status": "source_unavailable"
+      "check_status": "needs_review"
     },
     {
       "name": "Smoothie Tropical Mango",
       "retailer": "Loblaws",
       "retailer_sku": "21529907_EA",
       "observed_at": "2026-11-05T15:42:22.167348+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Tropical Passion Fruit Juice",
-      "retailer": "Loblaws",
-      "retailer_sku": "20336722014_EA",
-      "observed_at": "2026-11-29T20:31:25.502133+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Cranberry Cocktail",
-      "retailer": "Loblaws",
-      "retailer_sku": "20300006008_EA",
-      "observed_at": "2026-11-29T20:31:25.502133+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Diet Cranberry Juice",
-      "retailer": "Loblaws",
-      "retailer_sku": "20300006003_EA",
-      "observed_at": "2026-11-29T20:31:25.502133+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Cola",
-      "retailer": "Loblaws",
-      "retailer_sku": "20040201001_EA",
-      "observed_at": "2026-11-29T20:31:25.502133+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Cola",
-      "retailer": "Loblaws",
-      "retailer_sku": "20296926002_EA",
-      "observed_at": "2026-11-29T20:31:25.502133+00:00",
-      "check_status": "source_unavailable"
+      "check_status": "needs_review"
     },
     {
       "name": "Thin Crust Cheese Pizza",
@@ -8173,181 +6822,6 @@
       "retailer": "No Frills",
       "retailer_sku": "21540352_EA",
       "observed_at": "2026-11-29T20:31:28.335458+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Thin Crust Cheese Pizza",
-      "retailer": "Loblaws",
-      "retailer_sku": "21541429_EA",
-      "observed_at": "2026-11-29T20:31:29.056291+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Thin Crust Pepperoni Pizza",
-      "retailer": "Loblaws",
-      "retailer_sku": "21541441_EA",
-      "observed_at": "2026-11-29T20:31:29.056291+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Eggnog Ice Cream",
-      "retailer": "Loblaws",
-      "retailer_sku": "21734458_EA",
-      "observed_at": "2026-11-29T20:31:29.056291+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Hand-Tossed Made-in-Italy Margherita Pizza",
-      "retailer": "Loblaws",
-      "retailer_sku": "21531415_EA",
-      "observed_at": "2026-11-29T20:31:29.056291+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Hand-Tossed Made-in-Italy Pepperoni Pizza",
-      "retailer": "Loblaws",
-      "retailer_sku": "21615467_EA",
-      "observed_at": "2026-11-29T20:31:29.056291+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Pepperoni Pinsa",
-      "retailer": "Loblaws",
-      "retailer_sku": "21741726_EA",
-      "observed_at": "2026-11-29T20:31:29.056291+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Stracciatella E Speck Pinsa",
-      "retailer": "Loblaws",
-      "retailer_sku": "21741683_EA",
-      "observed_at": "2026-11-29T20:31:29.056291+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Meat Lasagna",
-      "retailer": "Loblaws",
-      "retailer_sku": "20530286_EA",
-      "observed_at": "2026-11-29T20:31:29.056291+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Bacon and Onion Focaccia ",
-      "retailer": "Loblaws",
-      "retailer_sku": "21471809_EA",
-      "observed_at": "2026-11-29T20:31:29.056291+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Basil and Spinach Pesto Focaccia",
-      "retailer": "Loblaws",
-      "retailer_sku": "21471855_EA",
-      "observed_at": "2026-11-29T20:31:29.056291+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Broccoli Florets",
-      "retailer": "Loblaws",
-      "retailer_sku": "20318915_EA",
-      "observed_at": "2026-11-29T20:31:29.056291+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Butter Chicken",
-      "retailer": "Loblaws",
-      "retailer_sku": "21359210_EA",
-      "observed_at": "2026-11-29T20:31:29.056291+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Butter Puff Pastry",
-      "retailer": "Loblaws",
-      "retailer_sku": "21288850_EA",
-      "observed_at": "2026-11-29T20:31:29.056291+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Cherry Tomato and Arugula Flatbread",
-      "retailer": "Loblaws",
-      "retailer_sku": "21013450_EA",
-      "observed_at": "2026-11-29T20:31:29.056291+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Chicken Broccoli Cheddar Bake",
-      "retailer": "Loblaws",
-      "retailer_sku": "21364308_EA",
-      "observed_at": "2026-11-29T20:31:29.056291+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Chicken, Bacon, and Caramelized Onion Flatbread",
-      "retailer": "Loblaws",
-      "retailer_sku": "21013452_EA",
-      "observed_at": "2026-11-29T20:31:29.056291+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Loaded Pierogi Bake",
-      "retailer": "Loblaws",
-      "retailer_sku": "21686110_EA",
-      "observed_at": "2026-11-29T20:31:29.056291+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Orange Chicken",
-      "retailer": "Loblaws",
-      "retailer_sku": "21735868_EA",
-      "observed_at": "2026-11-29T20:31:29.056291+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Scoop Shop Santa's Milk and Cookies Ice Cream",
-      "retailer": "Loblaws",
-      "retailer_sku": "21688217_EA",
-      "observed_at": "2026-11-29T20:31:29.056291+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Sous-Chef Sides Butter and Thyme Baby Potatoes",
-      "retailer": "Loblaws",
-      "retailer_sku": "21753671_EA",
-      "observed_at": "2026-11-29T20:31:29.056291+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Sous-Chef Sides Crispy Wedges",
-      "retailer": "Loblaws",
-      "retailer_sku": "21753478_EA",
-      "observed_at": "2026-11-29T20:31:29.056291+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Sous-Chef Sides Miso Glazed Carrots",
-      "retailer": "Loblaws",
-      "retailer_sku": "21753589_EA",
-      "observed_at": "2026-11-29T20:31:29.056291+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Sous-Chef Sides Rustic Garden Greens with Garlic Basil Sauce",
-      "retailer": "Loblaws",
-      "retailer_sku": "21753672_EA",
-      "observed_at": "2026-11-29T20:31:29.056291+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Sweet with Heat Pepperoni Flatbread",
-      "retailer": "Loblaws",
-      "retailer_sku": "21305188_EA",
-      "observed_at": "2026-11-29T20:31:29.056291+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Wood Fired Pepperoni Pizza ",
-      "retailer": "Loblaws",
-      "retailer_sku": "21540352_EA",
-      "observed_at": "2026-11-29T20:31:29.056291+00:00",
       "check_status": "source_unavailable"
     },
     {
@@ -10934,305 +9408,18 @@
       "check_status": "source_unavailable"
     },
     {
-      "name": "Butter and Herb Potatoes",
-      "retailer": "Loblaws",
-      "retailer_sku": "21574295_EA",
-      "observed_at": "2026-11-29T20:31:42.113449+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Scalloped Potatoes, Au Gratin",
-      "retailer": "Loblaws",
-      "retailer_sku": "20296518002_EA",
-      "observed_at": "2026-11-29T20:31:42.113449+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Pasta Kit Beef Noodle",
-      "retailer": "Loblaws",
-      "retailer_sku": "21591094_EA",
-      "observed_at": "2026-11-29T20:31:42.113449+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Mi Goreng Barbeque Chicken Flavour Instant Noodles",
-      "retailer": "Loblaws",
-      "retailer_sku": "21246480_EA",
-      "observed_at": "2026-11-29T20:31:42.113449+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Bouillon Cubes, Chicken",
-      "retailer": "Loblaws",
-      "retailer_sku": "20935924_EA",
-      "observed_at": "2026-11-29T20:31:42.113449+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Chicken Bouillon",
-      "retailer": "Loblaws",
-      "retailer_sku": "20154074_EA",
-      "observed_at": "2026-11-29T20:31:42.113449+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Sidekicks Pasta Side Dish Creamy Bacon Carbonara",
-      "retailer": "Loblaws",
-      "retailer_sku": "20321430011_EA",
-      "observed_at": "2026-11-29T20:31:42.113449+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Sidekicks Pasta Side Dish Fettuccine Alfredo ",
-      "retailer": "Loblaws",
-      "retailer_sku": "20321430001_EA",
-      "observed_at": "2026-11-29T20:31:42.113449+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Soup Mix Onion ",
-      "retailer": "Loblaws",
-      "retailer_sku": "20308188007_EA",
-      "observed_at": "2026-11-29T20:31:42.113449+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Soup Mix Great Onion ",
-      "retailer": "Loblaws",
-      "retailer_sku": "20315085003_EA",
-      "observed_at": "2026-11-29T20:31:42.113449+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Cheesy Ramen bowl with Mild Heat",
-      "retailer": "Loblaws",
-      "retailer_sku": "21751982_EA",
-      "observed_at": "2026-11-29T20:31:42.113449+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Extra Creamy Macaroni And Cheese Dinner",
-      "retailer": "Loblaws",
-      "retailer_sku": "21549590_EA",
-      "observed_at": "2026-11-29T20:31:42.113449+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Kd Macaroni & Cheese Spirals",
-      "retailer": "Loblaws",
-      "retailer_sku": "20740396_EA",
-      "observed_at": "2026-11-29T20:31:42.113449+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Macaroni & Cheese Shapes",
-      "retailer": "Loblaws",
-      "retailer_sku": "21393426_EA",
-      "observed_at": "2026-11-29T20:31:42.113449+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Original Macaroni & Cheese",
-      "retailer": "Loblaws",
-      "retailer_sku": "21740440_EA",
-      "observed_at": "2026-11-29T20:31:42.113449+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Original Macaroni & Cheese Snack Cups",
-      "retailer": "Loblaws",
-      "retailer_sku": "21565025_EA",
-      "observed_at": "2026-11-29T20:31:42.113449+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Original Macaroni & Cheese Snack Cups",
-      "retailer": "Loblaws",
-      "retailer_sku": "20298547001_EA",
-      "observed_at": "2026-11-29T20:31:42.113449+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Pasta Salad",
-      "retailer": "Loblaws",
-      "retailer_sku": "20976367_EA",
-      "observed_at": "2026-11-29T20:31:42.113449+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Protein+ High Fibre Mac & Cheese",
-      "retailer": "Loblaws",
-      "retailer_sku": "21759876_EA",
-      "observed_at": "2026-11-29T20:31:42.113449+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Sharp Cheddar",
-      "retailer": "Loblaws",
-      "retailer_sku": "21549588_EA",
-      "observed_at": "2026-11-29T20:31:42.113449+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Super Mario Power-Up Pasta Shapes Macaroni and Cheese",
-      "retailer": "Loblaws",
-      "retailer_sku": "21614152_EA",
-      "observed_at": "2026-11-29T20:31:42.113449+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Three Cheese Macaroni And Cheese Dinner",
-      "retailer": "Loblaws",
-      "retailer_sku": "21549589_EA",
-      "observed_at": "2026-11-29T20:31:42.113449+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "White Cheddar Macaroni & Cheese",
-      "retailer": "Loblaws",
-      "retailer_sku": "21549555_EA",
-      "observed_at": "2026-11-29T20:31:42.113449+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Dry Soup Mix Chicken Noodle, 25% Less Salt",
-      "retailer": "Loblaws",
-      "retailer_sku": "20315085001_EA",
-      "observed_at": "2026-11-29T20:31:42.113449+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Noodles Masala",
-      "retailer": "Loblaws",
-      "retailer_sku": "20870359_EA",
-      "observed_at": "2026-11-29T20:31:42.113449+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Noodles, Masala",
-      "retailer": "Loblaws",
-      "retailer_sku": "20802664_EA",
-      "observed_at": "2026-11-29T20:31:42.113449+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Noodles in a Bowl, Chicken",
-      "retailer": "Loblaws",
-      "retailer_sku": "20346960001_EA",
-      "observed_at": "2026-11-29T20:31:42.113449+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Noodles in a Cup, Beef",
-      "retailer": "Loblaws",
-      "retailer_sku": "20296506001_EA",
-      "observed_at": "2026-11-29T20:31:42.113449+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Noodles in a Cup, Chicken",
-      "retailer": "Loblaws",
-      "retailer_sku": "20296506002_EA",
-      "observed_at": "2026-11-29T20:31:42.113449+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Noodles in a Cup, Spicy Chicken",
-      "retailer": "Loblaws",
-      "retailer_sku": "20296506003_EA",
-      "observed_at": "2026-11-29T20:31:42.113449+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Chicken Flavour Instant Noodle Soup Cup",
-      "retailer": "Loblaws",
-      "retailer_sku": "20301246002_EA",
-      "observed_at": "2026-11-29T20:31:42.113449+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
       "name": "Onion Mix for Soup & Recipe 4 x 28g",
       "retailer": "Loblaws",
       "retailer_sku": "21099682_EA",
       "observed_at": "2026-11-07T17:46:49.738120+00:00",
-      "check_status": "source_unavailable"
+      "check_status": "needs_review"
     },
     {
       "name": "Onion Recipe and Soup Mix",
       "retailer": "Loblaws",
       "retailer_sku": "21099689_EA",
       "observed_at": "2026-11-07T17:46:49.738120+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Shin Big Bowl, Spicy",
-      "retailer": "Loblaws",
-      "retailer_sku": "20139898001_EA",
-      "observed_at": "2026-11-29T20:31:42.113449+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Shin Brand Cup Noodle, Oolongmen Shin",
-      "retailer": "Loblaws",
-      "retailer_sku": "20032441005_EA",
-      "observed_at": "2026-11-29T20:31:42.113449+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Shin Noodle Soup Ramyun Noodles With Soup Mix Gourmet Spicy",
-      "retailer": "Loblaws",
-      "retailer_sku": "21504161_EA",
-      "observed_at": "2026-11-29T20:31:42.113449+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Deluxe Cheddar Macaroni and Cheese Dinner",
-      "retailer": "Loblaws",
-      "retailer_sku": "21529716_EA",
-      "observed_at": "2026-11-29T20:31:42.113449+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "White Cheddar Deluxe Macaroni and Cheese Dinner",
-      "retailer": "Loblaws",
-      "retailer_sku": "21529753_EA",
-      "observed_at": "2026-11-29T20:31:42.113449+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Buldak Stir-Fried Noodle Cream Carbonara Hot Chicken Flavor Ramen",
-      "retailer": "Loblaws",
-      "retailer_sku": "21610436_EA",
-      "observed_at": "2026-11-29T20:31:42.113449+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Stir-Fried Noodle Hot Chicken Ramen, Carbo",
-      "retailer": "Loblaws",
-      "retailer_sku": "21450283_EA",
-      "observed_at": "2026-11-29T20:31:42.113449+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Chicken Stuffing Mix",
-      "retailer": "Loblaws",
-      "retailer_sku": "20009598001_EA",
-      "observed_at": "2026-11-29T20:31:42.113449+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Turkey Stuffing Mix",
-      "retailer": "Loblaws",
-      "retailer_sku": "20310507001_EA",
-      "observed_at": "2026-11-29T20:31:42.113449+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Ready to Heat Jasmine Rice",
-      "retailer": "Loblaws",
-      "retailer_sku": "21561756_EA",
-      "observed_at": "2026-11-29T20:31:42.113449+00:00",
-      "check_status": "source_unavailable"
+      "check_status": "needs_review"
     },
     {
       "name": "Whole Wheat Lebanese-Style Pita Bread",
@@ -11456,230 +9643,6 @@
       "retailer": "Real Canadian Superstore",
       "retailer_sku": "21649831_EA",
       "observed_at": "2026-11-29T20:31:49.958589+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Whole Wheat Lebanese-Style Pita Bread",
-      "retailer": "Loblaws",
-      "retailer_sku": "21509333_EA",
-      "observed_at": "2026-11-29T20:31:52.322735+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "100% Pure Maple Syrup (Amber)",
-      "retailer": "Loblaws",
-      "retailer_sku": "20049221_EA",
-      "observed_at": "2026-11-29T20:31:52.322735+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Barbecue Flavour Kettle Cooked Potato Chips",
-      "retailer": "Loblaws",
-      "retailer_sku": "21425138_EA",
-      "observed_at": "2026-11-29T20:31:52.322735+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Caramelized Onion and Balsamic Vinegar Flavour Kettle Cooked Chips",
-      "retailer": "Loblaws",
-      "retailer_sku": "21425136_EA",
-      "observed_at": "2026-11-29T20:31:52.322735+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Dark Chocolate Bar",
-      "retailer": "Loblaws",
-      "retailer_sku": "21689840_EA",
-      "observed_at": "2026-11-29T20:31:52.322735+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Dark Chocolate Covered Almonds",
-      "retailer": "Loblaws",
-      "retailer_sku": "20311287_EA",
-      "observed_at": "2026-11-29T20:31:52.322735+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Dark Chocolate Cranberries",
-      "retailer": "Loblaws",
-      "retailer_sku": "21126662_EA",
-      "observed_at": "2026-11-29T20:31:52.322735+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Dark Chocolate with Almonds Chocolate Bar",
-      "retailer": "Loblaws",
-      "retailer_sku": "21689943_EA",
-      "observed_at": "2026-11-29T20:31:52.322735+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Honey Dijon Flavour Kettle Cooked Potato Chips",
-      "retailer": "Loblaws",
-      "retailer_sku": "21430725_EA",
-      "observed_at": "2026-11-29T20:31:52.322735+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Jalapeno Flavour Kettle Cooked Potato Chips",
-      "retailer": "Loblaws",
-      "retailer_sku": "21425141_EA",
-      "observed_at": "2026-11-29T20:31:52.322735+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Kettle Cooked Sea Salt and Malt Vinegar Flavour Chips Club Size",
-      "retailer": "Loblaws",
-      "retailer_sku": "21549793_EA",
-      "observed_at": "2026-11-29T20:31:52.322735+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Loads Of All Dressed Rippled Potato Chips",
-      "retailer": "Loblaws",
-      "retailer_sku": "20840911004_EA",
-      "observed_at": "2026-11-29T20:31:52.322735+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Loads Of Barbecue Rippled Potato Chips",
-      "retailer": "Loblaws",
-      "retailer_sku": "20840911006_EA",
-      "observed_at": "2026-11-29T20:31:52.322735+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Loads Of Ketchup Flavour Rippled Potato Chips",
-      "retailer": "Loblaws",
-      "retailer_sku": "20840911001_EA",
-      "observed_at": "2026-11-29T20:31:52.322735+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Loads of Sour Cream & Onion Rippled Potato Chips",
-      "retailer": "Loblaws",
-      "retailer_sku": "20840911002_EA",
-      "observed_at": "2026-11-29T20:31:52.322735+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Milk Chocolate Bar",
-      "retailer": "Loblaws",
-      "retailer_sku": "21689854_EA",
-      "observed_at": "2026-11-29T20:31:52.322735+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Milk Chocolate Covered Almonds",
-      "retailer": "Loblaws",
-      "retailer_sku": "20000356_EA",
-      "observed_at": "2026-11-29T20:31:52.322735+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Milk Chocolate Covered Almonds",
-      "retailer": "Loblaws",
-      "retailer_sku": "21735107_EA",
-      "observed_at": "2026-11-29T20:31:52.322735+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Milk Chocolate Covered Raisins",
-      "retailer": "Loblaws",
-      "retailer_sku": "20325728_EA",
-      "observed_at": "2026-11-29T20:31:52.322735+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Milk Chocolate Fruit and Nut Bar",
-      "retailer": "Loblaws",
-      "retailer_sku": "21679968_EA",
-      "observed_at": "2026-11-29T20:31:52.322735+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Milk Chocolate with Hazelnuts Bar",
-      "retailer": "Loblaws",
-      "retailer_sku": "21689897_EA",
-      "observed_at": "2026-11-29T20:31:52.322735+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Original Flavour Kettle Cooked Potato Chips",
-      "retailer": "Loblaws",
-      "retailer_sku": "21422931_EA",
-      "observed_at": "2026-11-29T20:31:52.322735+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Original Kettle Cooked Chips Club Size",
-      "retailer": "Loblaws",
-      "retailer_sku": "21426018_EA",
-      "observed_at": "2026-11-29T20:31:52.322735+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Rippled Kettle Cooked Sour Cream & Chive Flavour Potato Chips",
-      "retailer": "Loblaws",
-      "retailer_sku": "21687125_EA",
-      "observed_at": "2026-11-29T20:31:52.322735+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Sea Salt and Cracked Pepper Flavour Kettle Cooked Potato Chips",
-      "retailer": "Loblaws",
-      "retailer_sku": "21422910_EA",
-      "observed_at": "2026-11-29T20:31:52.322735+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Sea Salt and Malt Vinegar Flavour Kettle Cooked Potato Chips",
-      "retailer": "Loblaws",
-      "retailer_sku": "21549769_EA",
-      "observed_at": "2026-11-29T20:31:52.322735+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Spicy Dill Pickle Flavour Kettle Cooked Potato Chips",
-      "retailer": "Loblaws",
-      "retailer_sku": "21576249_EA",
-      "observed_at": "2026-11-29T20:31:52.322735+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Spicy Ketchup Flavour Kettle Cooked Potato Chips",
-      "retailer": "Loblaws",
-      "retailer_sku": "21576175_EA",
-      "observed_at": "2026-11-29T20:31:52.322735+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Suisse Milk Chocolate Bar With Honey Almond Nougat",
-      "retailer": "Loblaws",
-      "retailer_sku": "20097883_EA",
-      "observed_at": "2026-11-29T20:31:52.322735+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "Truffle Flavour Kettle Cooked Potato Chips",
-      "retailer": "Loblaws",
-      "retailer_sku": "21576276_EA",
-      "observed_at": "2026-11-29T20:31:52.322735+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "World of Flavours Beef Taco Flavour Rippled Potato Chips",
-      "retailer": "Loblaws",
-      "retailer_sku": "21387574_EA",
-      "observed_at": "2026-11-29T20:31:52.322735+00:00",
-      "check_status": "source_unavailable"
-    },
-    {
-      "name": "World of Flavours Korma Flavour Rippled Potato Chips",
-      "retailer": "Loblaws",
-      "retailer_sku": "21649831_EA",
-      "observed_at": "2026-11-29T20:31:52.322735+00:00",
       "check_status": "source_unavailable"
     },
     {
