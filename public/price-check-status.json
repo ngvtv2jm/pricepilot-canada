@@ -1,9 +1,9 @@
 {
-  "started_at": "2026-12-05T20:28:35.336450+00:00",
-  "completed_at": "2026-12-05T20:31:38.811431+00:00",
+  "started_at": "2026-12-06T20:29:45.334053+00:00",
+  "completed_at": "2026-12-06T20:31:51.815212+00:00",
   "total": 1800,
   "verified": 1507,
-  "changed": 466,
+  "changed": 0,
   "unverified": 293,
   "unverified_products": [
     {
@@ -1234,13 +1234,6 @@
     {
       "name": "Artificial Vanilla Extract",
       "retailer": "Real Canadian Superstore",
-      "retailer_sku": "20010752_EA",
-      "observed_at": "2026-11-29T20:30:46.859888+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Artificial Vanilla Extract",
-      "retailer": "Real Canadian Superstore",
       "retailer_sku": "20188513_EA",
       "observed_at": "2026-11-29T20:30:46.859888+00:00",
       "check_status": "needs_review"
@@ -1523,6 +1516,13 @@
       "retailer": "No Frills",
       "retailer_sku": "21529907_EA",
       "observed_at": "2026-11-05T15:42:15.306571+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Cola",
+      "retailer": "No Frills",
+      "retailer_sku": "20296926002_EA",
+      "observed_at": "2026-12-05T20:29:50.914144+00:00",
       "check_status": "needs_review"
     },
     {
