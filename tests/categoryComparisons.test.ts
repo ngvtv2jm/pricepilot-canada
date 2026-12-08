@@ -38,3 +38,12 @@ test('lead staples distinguish ingredients from meals, snacks and condiments',()
  assert.equal(stapleMatch('pasta','Pasta Sauce Mix Carbonara'),false);
  assert.equal(stapleMatch('bread','Tortilla Chips'),false);
 });
+
+test('milk chocolate cookies and bread-flavoured chips belong in snack aisles',()=>{
+ const cookie='Leclerc Celebration Butter Cookies Milk Chocolate';
+ assert.equal(stapleMatch('milk',cookie),false);
+ assert.equal(productGroup({name:cookie})?.[0],'cookies');
+ assert.equal(stapleMatch('bread','Bread Chips'),false);
+ assert.equal(productGroup({name:'Bread Chips'})?.[0],'chips');
+ assert.equal(stapleMatch('milk','Neilson 2% Microfiltered Milk'),true);
+});
