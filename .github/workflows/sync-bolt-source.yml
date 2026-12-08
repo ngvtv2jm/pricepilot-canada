@@ -5,6 +5,8 @@ on:
     branches: [main]
     paths:
       - src/**
+      - content/guides/**
+      - public/grocery-guides.css
       - scripts/**
       - package.json
       - package-lock.json
