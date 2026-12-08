@@ -76,13 +76,13 @@ function archivedObservations(){
 }
 
 const pagesFor=g=>'/guides/'+g.slug;
-export function buildGuides(base){
+export function buildGuides(base,output='public'){
  const entries=readGuides();
- fs.mkdirSync('public/guides',{recursive:true});
+ fs.mkdirSync(path.join(output,'guides'),{recursive:true});
  const org={'@type':'Organization',name:trust.business.tradingName,url:base+'/'};
  const stylesheet='<link rel="stylesheet" href="/grocery-guides.css">';
  function write(path,title,description,body,image,schema){
-  fs.writeFileSync('public/'+path,renderPage({base,path,title,description,body,image,schema}).replace('</head>',stylesheet+'</head>'));
+  fs.writeFileSync(output+'/'+path,renderPage({base,path,title,description,body,image,schema}).replace('</head>',stylesheet+'</head>'));
   return path;
  }
  const commonImage=base+trust.seo.socialImage;
