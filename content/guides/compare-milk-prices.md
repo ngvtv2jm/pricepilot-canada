@@ -12,7 +12,7 @@ For an exact comparison across stores, check the brand and the description as we
 
 ## What one PricePine check found
 
-On November 29, 2026, Eastern time, PricePine recorded Neilson 2% Microfiltered Milk in a 1 L carton at C$3.94 on the Loblaws, No Frills and Real Canadian Superstore websites. The 1 L carton of Neilson 2% Lactose Free Milk was C$4.69 on Loblaws and C$4.59 on the other two sites. Those were dated website observations, not a check of branch prices or stock. You can use the [PricePine Milk aisle](/categories/milk) to see how product names, sizes, dates and retailer links are shown.
+On November 29, 2026, Eastern time, PricePine recorded Neilson 2% Microfiltered Milk in a 1 L carton at C$3.94 on the Loblaws, No Frills and Real Canadian Superstore websites. The 1 L carton of Neilson 2% Lactose Free Milk was C$4.69 on Loblaws and C$4.59 on the other two sites. Those were dated website observations, not a check of branch prices or stock. You can use the [PricePine Milk aisle](/categories/milk) to see how product names, sizes, dates and retailer links are shown. See the [archived prices and retailer links](/guides#price-observations-2026-11-29).
 
 The comparison gives two different shopping decisions. For the microfiltered carton, that particular check showed no price reason to change retailers. For the lactose-free carton, the difference between the highest and lowest website prices was ten cents. Whether that’s worth acting on depends on the rest of the basket and whether you’re already going to the other store. The observations don’t tell us that one banner is generally cheaper, or what the price will be next week.
 

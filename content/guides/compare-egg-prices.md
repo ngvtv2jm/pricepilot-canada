@@ -24,7 +24,7 @@ A sale can change more than the price. Check whether it applies only to a partic
 
 ## What the PricePine snapshot did and didn’t show
 
-On November 29, 2026, Eastern time, PricePine recorded the same 12-count No Name Large Size Eggs carton at C$3.93 on the Loblaws, No Frills and Real Canadian Superstore websites. That works out to 32.75 cents per egg. At that time and for that exact package, the three listed website prices tied. The [PricePine Eggs aisle](/categories/eggs) shows how the dozen comparison links grocery prices back to the product and date when observations are available.
+On November 29, 2026, Eastern time, PricePine recorded the same 12-count No Name Large Size Eggs carton at C$3.93 on the Loblaws, No Frills and Real Canadian Superstore websites. That works out to 32.75 cents per egg. At that time and for that exact package, the three listed website prices tied. The [PricePine Eggs aisle](/categories/eggs) shows how the dozen comparison links grocery prices back to the product and date when observations are available. See the [archived prices and retailer links](/guides#price-observations-2026-11-29).
 
 A tie in that sample doesn’t mean the three retailers always charge the same price, that every location had stock, or that larger or specialty cartons would also tie. These were website observations, not cash register receipts or branch checks. If a listing you open now shows a different figure, use its current checkout details for your actual decision. Keep the old figure only as a dated reference, not as a promise you can claim in store.
 

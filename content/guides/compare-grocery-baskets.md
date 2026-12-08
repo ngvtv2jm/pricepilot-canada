@@ -18,7 +18,7 @@ For the basket total, multiply price per package by the number of whole packages
 
 ## See what makes the basket cheaper
 
-In PricePine's November 29, 2026 online observations, the 675 g Dempster's 100% Whole Wheat loaf was C$3.00 at No Frills (a promotion was shown), C$3.99 at Real Canadian Superstore and C$4.29 at Loblaws. The same 12-count No Name large eggs were C$3.93 on all three websites. That made the two-item totals C$6.93, C$7.92 and C$8.22, respectively. The bread explains the whole C$1.29 gap between the lowest and highest totals; the eggs explain none of it.
+In PricePine's November 29, 2026 online observations, the 675 g Dempster's 100% Whole Wheat loaf was C$3.00 at No Frills (a promotion was shown), C$3.99 at Real Canadian Superstore and C$4.29 at Loblaws. The same 12-count No Name large eggs were C$3.93 on all three websites. That made the two-item totals C$6.93, C$7.92 and C$8.22, respectively. The bread explains the whole C$1.29 gap between the lowest and highest totals; the eggs explain none of it. See the [archived prices and retailer links](/guides#price-observations-2026-11-29).
 
 These are historical website observations, not branch prices, current offers or proof of stock. The three banners are part of the same grocery group, so the comparison does not describe every Canadian grocer. Check the [bread evidence](/categories/bread) and [egg evidence](/categories/eggs) for the package details. For your own shop, this calculation tells you what to recheck first: if the bread promotion ends, the ranking could change.
 

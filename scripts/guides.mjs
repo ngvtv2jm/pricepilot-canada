@@ -63,6 +63,18 @@ export function readGuides(){
  if(entries.length<13||new Set(entries.map(g=>g.title)).size!==entries.length||new Set(entries.map(g=>g.description)).size!==entries.length)throw Error('Expected at least 13 articles with distinct titles and descriptions');
  return entries;
 }
+
+const archivedRows=[
+ ['Dempster’s 100% Whole Wheat Bread, 675 g','100-whole-wheat-bread','20147355_EA',['C$3.00 (promotion shown)','C$4.29','C$3.99']],
+ ['No Name Large Size Eggs, 12 count','large-size-eggs-12-pack','20812144001_EA',['C$3.93','C$3.93','C$3.93']],
+ ['Neilson 2% Microfiltered Milk, 1 L','2-microfiltered-milk','20181392_EA',['C$3.94','C$3.94','C$3.94']],
+ ['Neilson 2% Lactose Free Milk, 1 L','2-lactose-free-milk','20025432002_EA',['C$4.59','C$4.69','C$4.59']],
+];
+const archiveRetailers=[['No Frills','nofrills.ca'],['Loblaws','loblaws.ca'],['Real Canadian Superstore','realcanadiansuperstore.ca']];
+function archivedObservations(){
+ return '<section id="price-observations-2026-11-29"><h2>Archived price check: November 29, 2026</h2><p>PricePine recorded these four exact packages on three retailer websites on November 29, 2026, Eastern time. Prices are in Canadian dollars. We did not verify a specific branch, local stock, or checkout price. The retailer links identify the products; they show current listings, not the old prices.</p><div class="guide-table" tabindex="0" role="region" aria-label="Archived online grocery prices"><table><thead><tr><th scope="col">Package and retailer item code</th>'+archiveRetailers.map(([name])=>'<th scope="col">'+e(name)+'</th>').join('')+'</tr></thead><tbody>'+archivedRows.map(([name,slug,sku,prices])=>'<tr><th scope="row">'+e(name)+'<br><code>'+e(sku)+'</code></th>'+prices.map((price,i)=>'<td>'+e(price)+'<br><a href="https://www.'+archiveRetailers[i][1]+'/en/'+slug+'/p/'+sku+'" aria-label="'+e(archiveRetailers[i][0]+' listing for '+name)+'">Retailer listing</a></td>').join('')+'</tr>').join('')+'</tbody></table></div></section>';
+}
+
 const pagesFor=g=>'/guides/'+g.slug;
 export function buildGuides(base){
  const entries=readGuides();
@@ -78,7 +90,7 @@ export function buildGuides(base){
  const indexSchema={'@context':'https://schema.org','@type':'CollectionPage',name:'PricePine Grocery Guides',url:base+'/guides',publisher:org};
  const index=write('guides.html','Canadian Grocery Shopping Guides','Practical Canadian grocery guides on comparing unit prices, choosing package sizes, reading store deals and planning your basket.',
   '<section class="guides-heading"><p class="guide-kicker">THE PRICEPINE FIELD GUIDE</p><h1>Shop with the numbers in front of you.</h1><p>Compare a carton, a whole basket or a second store trip. These Canadian grocery guides show the math and explain which details to check before you buy.</p></section>'+
-  groups.map((group,i)=>`<section><h2 id="group-${i}">${e(group)}</h2><ul class="guide-index-list" aria-labelledby="group-${i}">${cards.filter(x=>x.g.category===group).map(x=>x.html).join('')}</ul></section>`).join(''),commonImage,indexSchema);
+  groups.map((group,i)=>`<section><h2 id="group-${i}">${e(group)}</h2><ul class="guide-index-list" aria-labelledby="group-${i}">${cards.filter(x=>x.g.category===group).map(x=>x.html).join('')}</ul></section>`).join('')+archivedObservations(),commonImage,indexSchema);
  return [index,...entries.map(g=>{
   const related=[...entries.filter(x=>x.category===g.category&&x!==g),...entries.filter(x=>x.category!==g.category)].slice(0,3);
   const url=base+pagesFor(g);
