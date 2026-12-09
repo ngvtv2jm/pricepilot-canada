@@ -14,10 +14,10 @@ const categoryNotes={
 export function stapleMatch(category,name){
  const n=String(name).toLowerCase().normalize('NFKC');
  if(category==='eggs')return /\beggs?\b/.test(n)&&!/\b(?:breakfast|steak|potatoes|sandwich|meal|liquid|whites|chocolate|mini eggs|pickled|kinder)\b/.test(n);
- if(category==='milk')return /\bmilk\b/.test(n)&&!/\b(?:bar|candy|chocolate bar|creamer|powder|condensed|evaporated|ice cream|bath|almond|oat|coconut|soy)\b/.test(n);
+ if(category==='milk')return /\bmilk\b/.test(n)&&!/\b(?:bar|candy|chocolate bar|creamer|powder|condensed|evaporated|ice cream|bath|almond|oat|coconut|soy|cookies?|biscuits?|crackers?|cakes?|wafers?)\b/.test(n);
  if(category==='pasta')return /\b(?:pasta|spaghetti|macaroni|noodles|penne)\b/.test(n)&&!/\b(?:sauce|salad|dressing|mix|soup|meal|dinner|bowl|topping|seasoning|kit|side dish)\b/.test(n);
  if(category==='coffee')return (/\bespresso\b/.test(n)||/\bcoffee\b/.test(n)&&/\b(?:beans?|ground|roast|instant|pods?|k-cups?)\b/.test(n))&&!/\b(?:creamer|enhancer|whitener|coffee[ -]+mate|wafer|crisp|candy|bar|ice cream|drink|cake|cookie|chocolate|syrup|beverage|iced)\b/.test(n);
- if(category==='bread')return /\b(?:bread|bagels?|buns?|loaf|focaccia|tortillas?)\b/.test(n)&&!/\b(?:chips|crisps|crumbs|croutons|mix|crackers|pudding|dippers)\b/.test(n);
+ if(category==='bread')return /\b(?:bread|bagels?|buns?|loaf|focaccia|tortillas?)\b/.test(n)&&!/\b(?:chips|crisps|crumbs|croutons|mix|crackers|pudding|dippers|cookies?|biscuits?|wafers?)\b/.test(n);
  return false;
 }
 const cad=new Intl.NumberFormat('en-CA',{style:'currency',currency:'CAD'});
@@ -66,7 +66,7 @@ export function buildNavigation(base,products,{productGroup,brandPath,productPat
     : `Explore ${g.label} grocery products and exact package sizes${pageSuffix}. Open a product for dated retailer prices and conditions where available.`;
    const related=guide?.related.filter(k=>groups.get(k)?.items.length>=2)||[];
    const guideBody=guide?`<section aria-label="Comparison tips"><h2>How to compare</h2><p>${escapeHtml(guide.detail)}</p><p>Prices are dated website observations, not a guarantee of local price or stock. <a href="/about">See how PricePine checks prices</a>.</p>${related.length?`<p>Related categories: ${related.map(k=>`<a href="/categories/${k}">${escapeHtml(groups.get(k).label)}</a>`).join(' · ')}</p>`:''}</section>`:'';
-   const matches=guide?recentCategoryMatches(g.items.filter(p=>stapleMatch(key,p.name)),observedPrices):[];
+   const matches=kind==='categories'&&!i?recentCategoryMatches(guide?g.items.filter(p=>stapleMatch(key,p.name)):g.items,observedPrices):[];
    const comparisonBody=matches.length?`<section id="matching-packages" aria-label="Dated price comparisons"><h2>Compare matching packages</h2><p>Each row shows the range across at least two retailer websites with verified price reads within 48 hours of this page build. Follow the product link for all retailer prices, dates and unit prices. Local price and stock are not verified.</p><div style="overflow-x:auto" tabindex="0"><table><thead><tr><th scope="col">Product and package</th><th scope="col">Observed range (CAD)</th><th scope="col">Retailer websites</th></tr></thead><tbody>${matches.map(({p,label,low,high,count})=>`<tr><th scope="row"><a href="${productPath(p.id)}">${escapeHtml((p.brand_name&&!p.name.toLowerCase().includes(p.brand_name.toLowerCase())?p.brand_name+' ':'')+p.name)}</a> · ${escapeHtml(label)}</th><td>${cad.format(low.price_cad)}${Number(low.price_cad)===Number(high.price_cad)?'':' to '+cad.format(high.price_cad)}</td><td>${count}; low at ${escapeHtml(low.retailer)} (${day.format(new Date(low.observed_at))} ET)</td></tr>`).join('')}</tbody></table></div></section>`:'';
    const pageItems=g.items.slice(i*100,(i+1)*100);
    const headingContent=kind==='categories'&&key==='eggs'&&!i?renderDozenEggComparison(g.items,observedPrices):'';
