@@ -1,7 +1,7 @@
 """Prepare a generated Bolt source branch; GitHub main retains all catalog images."""
 import json,pathlib,re,shutil,subprocess
 ROOT=pathlib.Path(__file__).resolve().parents[1]
-for relative in ['assets','public/catalog-cache','public/catalog-images','public/products','public/categories','public/brands','public/product-descriptions']:
+for relative in ['assets','public/catalog-cache','public/catalog-images','public/products','public/categories','public/brands','public/guides','public/product-descriptions']:
  path=ROOT/relative
  if path.is_dir():shutil.rmtree(path)
 for path in (ROOT/'public').glob('*.html'):

@@ -5,7 +5,7 @@
  const oldHost = 'pricepilot-canada-0s3l.bolt.host';
  const canonical = 'https://pricepine.ca';
  const original = loc.pathname;
- const isCanonicalPage = /^\/(?:[a-z0-9-]+|(?:products|brands|categories)\/[a-z0-9-]+)\/?$/i;
+ const isCanonicalPage = /^\/(?:[a-z0-9-]+|(?:products|brands|categories|guides)\/[a-z0-9-]+)\/?$/i;
  if (/\/404(?:\.html)?$/i.test(original) || !(original==='/' || isCanonicalPage.test(original) ||
      (/\.html$/i.test(original) && isCanonicalPage.test(original.slice(0,-5))))) return;
  const path = original.replace(/\/index\.html$/i,'/').replace(/\.html$/i,'').replace(/\/$/,'') || '/';
