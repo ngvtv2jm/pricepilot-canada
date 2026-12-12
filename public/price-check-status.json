@@ -1,10 +1,10 @@
 {
-  "started_at": "2026-12-11T05:52:31.130076+00:00",
-  "completed_at": "2026-12-11T05:54:47.583396+00:00",
+  "started_at": "2026-12-12T05:52:11.272619+00:00",
+  "completed_at": "2026-12-12T05:54:35.971275+00:00",
   "total": 1800,
-  "verified": 939,
-  "changed": 209,
-  "unverified": 861,
+  "verified": 1252,
+  "changed": 127,
+  "unverified": 548,
   "unverified_products": [
     {
       "name": "Original Cereal",
@@ -14,51 +14,16 @@
       "check_status": "needs_review"
     },
     {
-      "name": "Original Cheerios Breakfast Cereal, Family Size, Whole Grains",
+      "name": "Lucky Charms Breakfast Cereal with Marshmallows, Whole Grains",
       "retailer": "Real Canadian Superstore",
-      "retailer_sku": "21103499_EA",
-      "observed_at": "2026-12-08T23:32:05.730955+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Mini Wheats Mini Wheat Frosted Cereal",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "21430748_EA",
-      "observed_at": "2026-12-08T23:32:05.730955+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Poptarts Pop Tarts Frosted Strawberry",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "21290111_EA",
-      "observed_at": "2026-12-08T23:32:05.730955+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Raisin Bran Cereal Family Size",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "21652002_EA",
-      "observed_at": "2026-12-08T23:32:05.730955+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Raisin Bran Cereal Jumbo",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "21651842_EA",
-      "observed_at": "2026-12-08T23:32:05.730955+00:00",
+      "retailer_sku": "21104054_EA",
+      "observed_at": "2026-12-11T05:52:31.130401+00:00",
       "check_status": "needs_review"
     },
     {
       "name": "Rice Krispies Cereal",
       "retailer": "Real Canadian Superstore",
       "retailer_sku": "21450814_EA",
-      "observed_at": "2026-12-08T23:32:05.730955+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Rice Krispies Original",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "21449784_EA",
       "observed_at": "2026-12-08T23:32:05.730955+00:00",
       "check_status": "needs_review"
     },
@@ -70,86 +35,44 @@
       "check_status": "needs_review"
     },
     {
-      "name": "Vector Meal Replacement Cereal",
+      "name": "Instant Oatmeal 3-Flavour Variety Family Size, 18 packets",
       "retailer": "Real Canadian Superstore",
-      "retailer_sku": "20072706_EA",
-      "observed_at": "2026-12-08T23:32:05.730955+00:00",
+      "retailer_sku": "21520660_EA",
+      "observed_at": "2026-12-11T05:52:31.130401+00:00",
       "check_status": "needs_review"
     },
     {
-      "name": "Vector Meal Replacement Family Size",
+      "name": "Large Flake Oats",
       "retailer": "Real Canadian Superstore",
-      "retailer_sku": "21504064_EA",
-      "observed_at": "2026-12-08T23:32:05.730955+00:00",
+      "retailer_sku": "20323113002_EA",
+      "observed_at": "2026-12-11T05:52:31.130401+00:00",
       "check_status": "needs_review"
     },
     {
-      "name": "One-Minute 100% Whole Grain Oats",
+      "name": "Life Original Cereal",
       "retailer": "Real Canadian Superstore",
-      "retailer_sku": "20923942_EA",
-      "observed_at": "2026-12-08T23:32:05.730955+00:00",
+      "retailer_sku": "20637355_EA",
+      "observed_at": "2026-12-11T05:52:31.130401+00:00",
       "check_status": "needs_review"
     },
     {
-      "name": "Quick 100% Whole Grain Oats",
+      "name": "One Minute Oats",
       "retailer": "Real Canadian Superstore",
-      "retailer_sku": "20923828_EA",
-      "observed_at": "2026-12-08T23:32:05.730955+00:00",
+      "retailer_sku": "20323113003_EA",
+      "observed_at": "2026-12-11T05:52:31.130401+00:00",
       "check_status": "needs_review"
     },
     {
-      "name": "Shredded Wheat Big Biscuit Cereal",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "20014409_EA",
-      "observed_at": "2026-12-08T23:32:05.730955+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Shreddies Original Cereals",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "21427214_EA",
-      "observed_at": "2026-12-08T23:32:05.730955+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Spoon Size Shredded Wheat & Bran Cereal",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "20751584_EA",
-      "observed_at": "2026-12-08T23:32:05.730955+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Weetabix Cereal",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "21713718_EA",
-      "observed_at": "2026-12-08T23:32:05.730955+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Raisin Bran Cereal Family Size",
+      "name": "Original Cereal",
       "retailer": "No Frills",
-      "retailer_sku": "21652002_EA",
-      "observed_at": "2026-12-08T23:32:05.731560+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Raisin Bran Cereal Jumbo",
-      "retailer": "No Frills",
-      "retailer_sku": "21651842_EA",
-      "observed_at": "2026-12-08T23:32:05.731560+00:00",
+      "retailer_sku": "21082500_EA",
+      "observed_at": "2026-12-11T05:52:31.131137+00:00",
       "check_status": "needs_review"
     },
     {
       "name": "Rice Krispies Cereal",
       "retailer": "No Frills",
       "retailer_sku": "21450814_EA",
-      "observed_at": "2026-12-08T23:32:05.731560+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Rice Krispies Original",
-      "retailer": "No Frills",
-      "retailer_sku": "21449784_EA",
       "observed_at": "2026-12-08T23:32:05.731560+00:00",
       "check_status": "needs_review"
     },
@@ -161,45 +84,10 @@
       "check_status": "needs_review"
     },
     {
-      "name": "Vector Meal Replacement Cereal",
+      "name": "One Minute Oats",
       "retailer": "No Frills",
-      "retailer_sku": "20072706_EA",
-      "observed_at": "2026-12-08T23:32:05.731560+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Vector Meal Replacement Family Size",
-      "retailer": "No Frills",
-      "retailer_sku": "21504064_EA",
-      "observed_at": "2026-12-08T23:32:05.731560+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Shredded Wheat Big Biscuit Cereal",
-      "retailer": "No Frills",
-      "retailer_sku": "20014409_EA",
-      "observed_at": "2026-12-08T23:32:05.731560+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Shreddies Original Cereals",
-      "retailer": "No Frills",
-      "retailer_sku": "21427214_EA",
-      "observed_at": "2026-12-08T23:32:05.731560+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Spoon Size Shredded Wheat & Bran Cereal",
-      "retailer": "No Frills",
-      "retailer_sku": "20751584_EA",
-      "observed_at": "2026-12-08T23:32:05.731560+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Weetabix Cereal",
-      "retailer": "No Frills",
-      "retailer_sku": "21713718_EA",
-      "observed_at": "2026-12-08T23:32:05.731560+00:00",
+      "retailer_sku": "20323113003_EA",
+      "observed_at": "2026-12-11T05:52:31.131137+00:00",
       "check_status": "needs_review"
     },
     {
@@ -210,44 +98,16 @@
       "check_status": "needs_review"
     },
     {
-      "name": "Original Cheerios Breakfast Cereal, Family Size, Whole Grains",
+      "name": "Lucky Charms Breakfast Cereal with Marshmallows, Whole Grains",
       "retailer": "Loblaws",
-      "retailer_sku": "21103499_EA",
-      "observed_at": "2026-12-08T23:32:05.731852+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Poptarts Pop Tarts Frosted Strawberry",
-      "retailer": "Loblaws",
-      "retailer_sku": "21290111_EA",
-      "observed_at": "2026-12-08T23:32:05.731852+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Raisin Bran Cereal Family Size",
-      "retailer": "Loblaws",
-      "retailer_sku": "21652002_EA",
-      "observed_at": "2026-12-08T23:32:05.731852+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Raisin Bran Cereal Jumbo",
-      "retailer": "Loblaws",
-      "retailer_sku": "21651842_EA",
-      "observed_at": "2026-12-08T23:32:05.731852+00:00",
+      "retailer_sku": "21104054_EA",
+      "observed_at": "2026-12-11T05:52:31.131521+00:00",
       "check_status": "needs_review"
     },
     {
       "name": "Rice Krispies Cereal",
       "retailer": "Loblaws",
       "retailer_sku": "21450814_EA",
-      "observed_at": "2026-12-08T23:32:05.731852+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Rice Krispies Original",
-      "retailer": "Loblaws",
-      "retailer_sku": "21449784_EA",
       "observed_at": "2026-12-08T23:32:05.731852+00:00",
       "check_status": "needs_review"
     },
@@ -259,59 +119,17 @@
       "check_status": "needs_review"
     },
     {
-      "name": "Vector Meal Replacement Cereal",
+      "name": "Life Original Cereal",
       "retailer": "Loblaws",
-      "retailer_sku": "20072706_EA",
-      "observed_at": "2026-12-08T23:32:05.731852+00:00",
+      "retailer_sku": "20637355_EA",
+      "observed_at": "2026-12-11T05:52:31.131521+00:00",
       "check_status": "needs_review"
     },
     {
-      "name": "Vector Meal Replacement Family Size",
+      "name": "One Minute Oats",
       "retailer": "Loblaws",
-      "retailer_sku": "21504064_EA",
-      "observed_at": "2026-12-08T23:32:05.731852+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "One-Minute 100% Whole Grain Oats",
-      "retailer": "Loblaws",
-      "retailer_sku": "20923942_EA",
-      "observed_at": "2026-12-08T23:32:05.731852+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Quick 100% Whole Grain Oats",
-      "retailer": "Loblaws",
-      "retailer_sku": "20923828_EA",
-      "observed_at": "2026-12-08T23:32:05.731852+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Shredded Wheat Big Biscuit Cereal",
-      "retailer": "Loblaws",
-      "retailer_sku": "20014409_EA",
-      "observed_at": "2026-12-08T23:32:05.731852+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Shreddies Original Cereals",
-      "retailer": "Loblaws",
-      "retailer_sku": "21427214_EA",
-      "observed_at": "2026-12-08T23:32:05.731852+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Spoon Size Shredded Wheat & Bran Cereal",
-      "retailer": "Loblaws",
-      "retailer_sku": "20751584_EA",
-      "observed_at": "2026-12-08T23:32:05.731852+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Weetabix Cereal",
-      "retailer": "Loblaws",
-      "retailer_sku": "21713718_EA",
-      "observed_at": "2026-12-08T23:32:05.731852+00:00",
+      "retailer_sku": "20323113003_EA",
+      "observed_at": "2026-12-11T05:52:31.131521+00:00",
       "check_status": "needs_review"
     },
     {
@@ -1351,13 +1169,6 @@
       "check_status": "needs_review"
     },
     {
-      "name": "All-Butter Brioche Loaf",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "21050280_EA",
-      "observed_at": "2026-12-08T23:32:23.034978+00:00",
-      "check_status": "needs_review"
-    },
-    {
       "name": "Brioche Sesame Buns",
       "retailer": "Real Canadian Superstore",
       "retailer_sku": "21576538_EA",
@@ -1421,13 +1232,6 @@
       "check_status": "needs_review"
     },
     {
-      "name": "Yorkshire Pudding",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "20025468_EA",
-      "observed_at": "2026-11-19T20:36:30.646364+00:00",
-      "check_status": "needs_review"
-    },
-    {
       "name": "Naan Garlic",
       "retailer": "Real Canadian Superstore",
       "retailer_sku": "21671463_EA",
@@ -1439,13 +1243,6 @@
       "retailer": "Real Canadian Superstore",
       "retailer_sku": "21671462_EA",
       "observed_at": "2026-11-07T17:45:49.130884+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Whole Wheat Lebanese-Style Pita Bread",
-      "retailer": "No Frills",
-      "retailer_sku": "21509333_EA",
-      "observed_at": "2026-12-08T23:32:25.633194+00:00",
       "check_status": "needs_review"
     },
     {
@@ -1463,13 +1260,6 @@
       "check_status": "needs_review"
     },
     {
-      "name": "All-Butter Brioche Loaf",
-      "retailer": "Loblaws",
-      "retailer_sku": "21050280_EA",
-      "observed_at": "2026-12-08T23:32:25.720569+00:00",
-      "check_status": "needs_review"
-    },
-    {
       "name": "Brioche Sesame Buns",
       "retailer": "Loblaws",
       "retailer_sku": "21576538_EA",
@@ -1533,13 +1323,6 @@
       "check_status": "needs_review"
     },
     {
-      "name": "Yorkshire Pudding",
-      "retailer": "Loblaws",
-      "retailer_sku": "20025468_EA",
-      "observed_at": "2026-11-19T20:36:33.682849+00:00",
-      "check_status": "needs_review"
-    },
-    {
       "name": "Naan Garlic",
       "retailer": "Loblaws",
       "retailer_sku": "21671463_EA",
@@ -1554,48 +1337,6 @@
       "check_status": "needs_review"
     },
     {
-      "name": "Baking Soda",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "20063491001_EA",
-      "observed_at": "2026-12-08T23:32:28.786993+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Creamy Deluxe Frosting, Chocolate",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "20562641002_EA",
-      "observed_at": "2026-12-08T23:32:28.786993+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Super Moist Cake Mix Chocolate Fudge",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "21547846_EA",
-      "observed_at": "2026-12-08T23:32:28.786993+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Super Moist Cake Mix Devil's Food",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "21547838_EA",
-      "observed_at": "2026-12-08T23:32:28.786993+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Super Moist Cake Mix French Vanilla",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "21547834_EA",
-      "observed_at": "2026-12-08T23:32:28.786993+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Super Moist Cake Mix Rainbow Bits",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "21547837_EA",
-      "observed_at": "2026-12-08T23:32:28.786993+00:00",
-      "check_status": "needs_review"
-    },
-    {
       "name": "Whipped Frosting, Cream Cheese, Gluten Free",
       "retailer": "Real Canadian Superstore",
       "retailer_sku": "20562641007_EA",
@@ -1624,107 +1365,9 @@
       "check_status": "needs_review"
     },
     {
-      "name": "All Vegetables Shortening",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "21475300_EA",
-      "observed_at": "2026-12-08T23:32:28.786993+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Pure Pumpkin",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "20022361_EA",
-      "observed_at": "2026-12-08T23:32:28.786993+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "White All Purpose Flour",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "20148914001_EA",
-      "observed_at": "2026-12-08T23:32:28.786993+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Gluten-Free Corn Starch",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "20006692_EA",
-      "observed_at": "2026-12-08T23:32:28.786993+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Quick Rise Yeast",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "20102920001_EA",
-      "observed_at": "2026-12-08T23:32:28.786993+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Chipits Milk Chocolate Chips",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "21452844_EA",
-      "observed_at": "2026-12-08T23:32:28.786993+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Chipits Milk Chocolate Chips",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "21452942_EA",
-      "observed_at": "2026-12-08T23:32:28.786993+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Chipits Pure Semi-Sweet Chocolate Chips",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "21452924_EA",
-      "observed_at": "2026-12-08T23:32:28.786993+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Chipits Pure Semi-Sweet Chocolate Chips",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "21452943_EA",
-      "observed_at": "2026-12-08T23:32:28.786993+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Pitted Dates",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "20126861_EA",
-      "observed_at": "2026-12-08T23:32:28.786993+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Orange Jelly Powder Mix",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "20320059_EA",
-      "observed_at": "2026-12-08T23:32:28.786993+00:00",
-      "check_status": "needs_review"
-    },
-    {
       "name": "Vanilla Instant Pudding Mix",
       "retailer": "Real Canadian Superstore",
       "retailer_sku": "20307001001_EA",
-      "observed_at": "2026-12-08T23:32:28.786993+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Brilliant Yellow Sugar",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "20016320_EA",
-      "observed_at": "2026-12-08T23:32:28.786993+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Icing Sugar",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "20097340_EA",
-      "observed_at": "2026-12-08T23:32:28.786993+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Natural Dark Brown Sugar",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "20169394_EA",
       "observed_at": "2026-12-08T23:32:28.786993+00:00",
       "check_status": "needs_review"
     },
@@ -1736,44 +1379,9 @@
       "check_status": "needs_review"
     },
     {
-      "name": "100% Pure Corn Starch",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "21020366_EA",
-      "observed_at": "2026-12-08T23:32:28.786993+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "100% Pure Pumpkin",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "21667990_EA",
-      "observed_at": "2026-12-08T23:32:28.786993+00:00",
-      "check_status": "needs_review"
-    },
-    {
       "name": "All-Purpose Flour",
       "retailer": "Real Canadian Superstore",
       "retailer_sku": "20013256_EA",
-      "observed_at": "2026-12-08T23:32:28.786993+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Baking Powder",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "20163323_EA",
-      "observed_at": "2026-12-08T23:32:28.786993+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Cocoa Powder",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "21467906_EA",
-      "observed_at": "2026-12-08T23:32:28.786993+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Maraschino Cherries",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "20050959_EA",
       "observed_at": "2026-12-08T23:32:28.786993+00:00",
       "check_status": "needs_review"
     },
@@ -1799,83 +1407,6 @@
       "check_status": "needs_review"
     },
     {
-      "name": "The Decadent Semi-Sweet Chocolate Chips",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "20011473_EA",
-      "observed_at": "2026-12-08T23:32:28.786993+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "The Decadent Semi-Sweet Mini Chocolate Chips",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "21069789_EA",
-      "observed_at": "2026-12-08T23:32:28.786993+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "The Decadent® Dark Chocolate Chips",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "21575106_EA",
-      "observed_at": "2026-12-08T23:32:28.786993+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "The Decadent® Milk Chocolate Chips",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "20430272_EA",
-      "observed_at": "2026-12-08T23:32:28.786993+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Original All Purpose Flour",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "20134743_EA",
-      "observed_at": "2026-12-08T23:32:28.786993+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Original All Purpose Flour",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "20039497001_EA",
-      "observed_at": "2026-12-08T23:32:28.786993+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Creamy Deluxe Frosting, Chocolate",
-      "retailer": "No Frills",
-      "retailer_sku": "20562641002_EA",
-      "observed_at": "2026-12-08T23:32:29.660418+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Super Moist Cake Mix Chocolate Fudge",
-      "retailer": "No Frills",
-      "retailer_sku": "21547846_EA",
-      "observed_at": "2026-12-08T23:32:29.660418+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Super Moist Cake Mix Devil's Food",
-      "retailer": "No Frills",
-      "retailer_sku": "21547838_EA",
-      "observed_at": "2026-12-08T23:32:29.660418+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Super Moist Cake Mix French Vanilla",
-      "retailer": "No Frills",
-      "retailer_sku": "21547834_EA",
-      "observed_at": "2026-12-08T23:32:29.660418+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Super Moist Cake Mix Rainbow Bits",
-      "retailer": "No Frills",
-      "retailer_sku": "21547837_EA",
-      "observed_at": "2026-12-08T23:32:29.660418+00:00",
-      "check_status": "needs_review"
-    },
-    {
       "name": "Whipped Frosting, Cream Cheese, Gluten Free",
       "retailer": "No Frills",
       "retailer_sku": "20562641007_EA",
@@ -1887,6 +1418,13 @@
       "retailer": "No Frills",
       "retailer_sku": "20657367_EA",
       "observed_at": "2026-12-08T23:32:29.660418+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Artificial Vanilla Extract",
+      "retailer": "No Frills",
+      "retailer_sku": "20188513_EA",
+      "observed_at": "2026-12-11T05:52:53.656946+00:00",
       "check_status": "needs_review"
     },
     {
@@ -1897,48 +1435,6 @@
       "check_status": "needs_review"
     },
     {
-      "name": "Pure Pumpkin",
-      "retailer": "No Frills",
-      "retailer_sku": "20022361_EA",
-      "observed_at": "2026-12-08T23:32:29.660418+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "White All Purpose Flour",
-      "retailer": "No Frills",
-      "retailer_sku": "20148914001_EA",
-      "observed_at": "2026-12-08T23:32:29.660418+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Gluten-Free Corn Starch",
-      "retailer": "No Frills",
-      "retailer_sku": "20006692_EA",
-      "observed_at": "2026-12-08T23:32:29.660418+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Quick Rise Yeast",
-      "retailer": "No Frills",
-      "retailer_sku": "20102920001_EA",
-      "observed_at": "2026-12-08T23:32:29.660418+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Pitted Dates",
-      "retailer": "No Frills",
-      "retailer_sku": "20126861_EA",
-      "observed_at": "2026-12-08T23:32:29.660418+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Orange Jelly Powder Mix",
-      "retailer": "No Frills",
-      "retailer_sku": "20320059_EA",
-      "observed_at": "2026-12-08T23:32:29.660418+00:00",
-      "check_status": "needs_review"
-    },
-    {
       "name": "Vanilla Instant Pudding Mix",
       "retailer": "No Frills",
       "retailer_sku": "20307001001_EA",
@@ -1946,24 +1442,17 @@
       "check_status": "needs_review"
     },
     {
-      "name": "Icing Sugar",
+      "name": "Baking Powder",
       "retailer": "No Frills",
-      "retailer_sku": "20097340_EA",
-      "observed_at": "2026-12-08T23:32:29.660418+00:00",
+      "retailer_sku": "20124984_EA",
+      "observed_at": "2026-12-11T05:52:53.656946+00:00",
       "check_status": "needs_review"
     },
     {
-      "name": "Natural Dark Brown Sugar",
+      "name": "All-Purpose Flour",
       "retailer": "No Frills",
-      "retailer_sku": "20169394_EA",
-      "observed_at": "2026-12-08T23:32:29.660418+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Maraschino Cherries",
-      "retailer": "No Frills",
-      "retailer_sku": "20050959_EA",
-      "observed_at": "2026-12-08T23:32:29.660418+00:00",
+      "retailer_sku": "20013256_EA",
+      "observed_at": "2026-12-11T05:52:53.656946+00:00",
       "check_status": "needs_review"
     },
     {
@@ -1985,90 +1474,6 @@
       "retailer": "No Frills",
       "retailer_sku": "21030802_EA",
       "observed_at": "2026-12-08T23:32:29.660418+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "The Decadent Semi-Sweet Chocolate Chips",
-      "retailer": "No Frills",
-      "retailer_sku": "20011473_EA",
-      "observed_at": "2026-12-08T23:32:29.660418+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "The Decadent Semi-Sweet Mini Chocolate Chips",
-      "retailer": "No Frills",
-      "retailer_sku": "21069789_EA",
-      "observed_at": "2026-12-08T23:32:29.660418+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "The Decadent® Dark Chocolate Chips",
-      "retailer": "No Frills",
-      "retailer_sku": "21575106_EA",
-      "observed_at": "2026-12-08T23:32:29.660418+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "The Decadent® Milk Chocolate Chips",
-      "retailer": "No Frills",
-      "retailer_sku": "20430272_EA",
-      "observed_at": "2026-12-08T23:32:29.660418+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Original All Purpose Flour",
-      "retailer": "No Frills",
-      "retailer_sku": "20134743_EA",
-      "observed_at": "2026-12-08T23:32:29.660418+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Original All Purpose Flour",
-      "retailer": "No Frills",
-      "retailer_sku": "20039497001_EA",
-      "observed_at": "2026-12-08T23:32:29.660418+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Baking Soda",
-      "retailer": "Loblaws",
-      "retailer_sku": "20063491001_EA",
-      "observed_at": "2026-12-08T23:32:30.607891+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Creamy Deluxe Frosting, Chocolate",
-      "retailer": "Loblaws",
-      "retailer_sku": "20562641002_EA",
-      "observed_at": "2026-12-08T23:32:30.607891+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Super Moist Cake Mix Chocolate Fudge",
-      "retailer": "Loblaws",
-      "retailer_sku": "21547846_EA",
-      "observed_at": "2026-12-08T23:32:30.607891+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Super Moist Cake Mix Devil's Food",
-      "retailer": "Loblaws",
-      "retailer_sku": "21547838_EA",
-      "observed_at": "2026-12-08T23:32:30.607891+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Super Moist Cake Mix French Vanilla",
-      "retailer": "Loblaws",
-      "retailer_sku": "21547834_EA",
-      "observed_at": "2026-12-08T23:32:30.607891+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Super Moist Cake Mix Rainbow Bits",
-      "retailer": "Loblaws",
-      "retailer_sku": "21547837_EA",
-      "observed_at": "2026-12-08T23:32:30.607891+00:00",
       "check_status": "needs_review"
     },
     {
@@ -2100,107 +1505,9 @@
       "check_status": "needs_review"
     },
     {
-      "name": "All Vegetables Shortening",
-      "retailer": "Loblaws",
-      "retailer_sku": "21475300_EA",
-      "observed_at": "2026-12-08T23:32:30.607891+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Pure Pumpkin",
-      "retailer": "Loblaws",
-      "retailer_sku": "20022361_EA",
-      "observed_at": "2026-12-08T23:32:30.607891+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "White All Purpose Flour",
-      "retailer": "Loblaws",
-      "retailer_sku": "20148914001_EA",
-      "observed_at": "2026-12-08T23:32:30.607891+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Gluten-Free Corn Starch",
-      "retailer": "Loblaws",
-      "retailer_sku": "20006692_EA",
-      "observed_at": "2026-12-08T23:32:30.607891+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Quick Rise Yeast",
-      "retailer": "Loblaws",
-      "retailer_sku": "20102920001_EA",
-      "observed_at": "2026-12-08T23:32:30.607891+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Chipits Milk Chocolate Chips",
-      "retailer": "Loblaws",
-      "retailer_sku": "21452844_EA",
-      "observed_at": "2026-12-08T23:32:30.607891+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Chipits Milk Chocolate Chips",
-      "retailer": "Loblaws",
-      "retailer_sku": "21452942_EA",
-      "observed_at": "2026-12-08T23:32:30.607891+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Chipits Pure Semi-Sweet Chocolate Chips",
-      "retailer": "Loblaws",
-      "retailer_sku": "21452924_EA",
-      "observed_at": "2026-12-08T23:32:30.607891+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Chipits Pure Semi-Sweet Chocolate Chips",
-      "retailer": "Loblaws",
-      "retailer_sku": "21452943_EA",
-      "observed_at": "2026-12-08T23:32:30.607891+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Pitted Dates",
-      "retailer": "Loblaws",
-      "retailer_sku": "20126861_EA",
-      "observed_at": "2026-12-08T23:32:30.607891+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Orange Jelly Powder Mix",
-      "retailer": "Loblaws",
-      "retailer_sku": "20320059_EA",
-      "observed_at": "2026-12-08T23:32:30.607891+00:00",
-      "check_status": "needs_review"
-    },
-    {
       "name": "Vanilla Instant Pudding Mix",
       "retailer": "Loblaws",
       "retailer_sku": "20307001001_EA",
-      "observed_at": "2026-12-08T23:32:30.607891+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Brilliant Yellow Sugar",
-      "retailer": "Loblaws",
-      "retailer_sku": "20016320_EA",
-      "observed_at": "2026-12-08T23:32:30.607891+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Icing Sugar",
-      "retailer": "Loblaws",
-      "retailer_sku": "20097340_EA",
-      "observed_at": "2026-12-08T23:32:30.607891+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Natural Dark Brown Sugar",
-      "retailer": "Loblaws",
-      "retailer_sku": "20169394_EA",
       "observed_at": "2026-12-08T23:32:30.607891+00:00",
       "check_status": "needs_review"
     },
@@ -2212,44 +1519,9 @@
       "check_status": "needs_review"
     },
     {
-      "name": "100% Pure Corn Starch",
-      "retailer": "Loblaws",
-      "retailer_sku": "21020366_EA",
-      "observed_at": "2026-12-08T23:32:30.607891+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "100% Pure Pumpkin",
-      "retailer": "Loblaws",
-      "retailer_sku": "21667990_EA",
-      "observed_at": "2026-12-08T23:32:30.607891+00:00",
-      "check_status": "needs_review"
-    },
-    {
       "name": "All-Purpose Flour",
       "retailer": "Loblaws",
       "retailer_sku": "20013256_EA",
-      "observed_at": "2026-12-08T23:32:30.607891+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Baking Powder",
-      "retailer": "Loblaws",
-      "retailer_sku": "20163323_EA",
-      "observed_at": "2026-12-08T23:32:30.607891+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Cocoa Powder",
-      "retailer": "Loblaws",
-      "retailer_sku": "21467906_EA",
-      "observed_at": "2026-12-08T23:32:30.607891+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Maraschino Cherries",
-      "retailer": "Loblaws",
-      "retailer_sku": "20050959_EA",
       "observed_at": "2026-12-08T23:32:30.607891+00:00",
       "check_status": "needs_review"
     },
@@ -2275,48 +1547,6 @@
       "check_status": "needs_review"
     },
     {
-      "name": "The Decadent Semi-Sweet Chocolate Chips",
-      "retailer": "Loblaws",
-      "retailer_sku": "20011473_EA",
-      "observed_at": "2026-12-08T23:32:30.607891+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "The Decadent Semi-Sweet Mini Chocolate Chips",
-      "retailer": "Loblaws",
-      "retailer_sku": "21069789_EA",
-      "observed_at": "2026-12-08T23:32:30.607891+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "The Decadent® Dark Chocolate Chips",
-      "retailer": "Loblaws",
-      "retailer_sku": "21575106_EA",
-      "observed_at": "2026-12-08T23:32:30.607891+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "The Decadent® Milk Chocolate Chips",
-      "retailer": "Loblaws",
-      "retailer_sku": "20430272_EA",
-      "observed_at": "2026-12-08T23:32:30.607891+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Original All Purpose Flour",
-      "retailer": "Loblaws",
-      "retailer_sku": "20134743_EA",
-      "observed_at": "2026-12-08T23:32:30.607891+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Original All Purpose Flour",
-      "retailer": "Loblaws",
-      "retailer_sku": "20039497001_EA",
-      "observed_at": "2026-12-08T23:32:30.607891+00:00",
-      "check_status": "needs_review"
-    },
-    {
       "name": "Original Cheddar Cheese Slices",
       "retailer": "Real Canadian Superstore",
       "retailer_sku": "21252564_EA",
@@ -2331,20 +1561,6 @@
       "check_status": "needs_review"
     },
     {
-      "name": "Malai Paneer 20% M.F.",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "20283164_EA",
-      "observed_at": "2026-12-08T23:32:40.043966+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Medium Cheddar Cheese Slices",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "21290684_EA",
-      "observed_at": "2026-12-08T23:32:40.043966+00:00",
-      "check_status": "needs_review"
-    },
-    {
       "name": "Tex Mex Shredded Cheese",
       "retailer": "Real Canadian Superstore",
       "retailer_sku": "21290616_EA",
@@ -2352,17 +1568,17 @@
       "check_status": "needs_review"
     },
     {
-      "name": "Grated Parmesan Cheese",
+      "name": "Nordica Cottage Cheese, 2%",
       "retailer": "Real Canadian Superstore",
-      "retailer_sku": "21528135_EA",
-      "observed_at": "2026-12-08T23:32:40.043966+00:00",
+      "retailer_sku": "20319458001_EA",
+      "observed_at": "2026-12-11T05:53:05.032773+00:00",
       "check_status": "needs_review"
     },
     {
-      "name": "Paneer",
+      "name": "Nordica Cottage Cheese, Creamed 4%",
       "retailer": "Real Canadian Superstore",
-      "retailer_sku": "21286158_EA",
-      "observed_at": "2026-12-08T23:32:40.043966+00:00",
+      "retailer_sku": "20319458002_EA",
+      "observed_at": "2026-12-11T05:53:05.032773+00:00",
       "check_status": "needs_review"
     },
     {
@@ -2376,20 +1592,6 @@
       "name": "Cottage Cheese",
       "retailer": "Real Canadian Superstore",
       "retailer_sku": "20183991002_EA",
-      "observed_at": "2026-12-08T23:32:40.043966+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Cream Cheese Spread",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "21036106_EA",
-      "observed_at": "2026-12-08T23:32:40.043966+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Marble Cheddar Cheese Slices",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "21614277_EA",
       "observed_at": "2026-12-08T23:32:40.043966+00:00",
       "check_status": "needs_review"
     },
@@ -2429,20 +1631,6 @@
       "check_status": "needs_review"
     },
     {
-      "name": "Pasteurized Cream Cheese",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "20308105001_EA",
-      "observed_at": "2026-12-08T23:32:40.043966+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Pasteurized Light Cream Cheese Spread",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "20308105002_EA",
-      "observed_at": "2026-12-08T23:32:40.043966+00:00",
-      "check_status": "needs_review"
-    },
-    {
       "name": "Pizza Mozzarella Cheese",
       "retailer": "Real Canadian Superstore",
       "retailer_sku": "21289761_EA",
@@ -2457,13 +1645,6 @@
       "check_status": "needs_review"
     },
     {
-      "name": "Shredded Farmer's Marble Cheese",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "21200684_EA",
-      "observed_at": "2026-12-08T23:32:40.043966+00:00",
-      "check_status": "needs_review"
-    },
-    {
       "name": "Shredded Mozzarella",
       "retailer": "Real Canadian Superstore",
       "retailer_sku": "21082491_EA",
@@ -2471,10 +1652,59 @@
       "check_status": "needs_review"
     },
     {
+      "name": "Original Cheddar Cheese Slices",
+      "retailer": "No Frills",
+      "retailer_sku": "21252564_EA",
+      "observed_at": "2026-12-11T05:53:07.042431+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Original Thick Cheddar Slices",
+      "retailer": "No Frills",
+      "retailer_sku": "21278710_EA",
+      "observed_at": "2026-12-11T05:53:07.042431+00:00",
+      "check_status": "needs_review"
+    },
+    {
       "name": "Tex Mex Shredded Cheese",
       "retailer": "No Frills",
       "retailer_sku": "21290616_EA",
       "observed_at": "2026-12-08T23:32:44.603382+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Nordica Cottage Cheese, Creamed 4%",
+      "retailer": "No Frills",
+      "retailer_sku": "20319458002_EA",
+      "observed_at": "2026-12-11T05:53:07.042431+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Old Cheddar Cheese",
+      "retailer": "No Frills",
+      "retailer_sku": "21289751_EA",
+      "observed_at": "2026-12-11T05:53:07.042431+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Old Cheddar Cheese",
+      "retailer": "No Frills",
+      "retailer_sku": "20975873_EA",
+      "observed_at": "2026-12-11T05:53:07.042431+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Pizza Mozzarella Cheese",
+      "retailer": "No Frills",
+      "retailer_sku": "21289761_EA",
+      "observed_at": "2026-12-11T05:53:07.042431+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Pizza Mozzarella Cheese",
+      "retailer": "No Frills",
+      "retailer_sku": "20975887_EA",
+      "observed_at": "2026-12-11T05:53:07.042431+00:00",
       "check_status": "needs_review"
     },
     {
@@ -2499,13 +1729,6 @@
       "check_status": "needs_review"
     },
     {
-      "name": "Malai Paneer 20% M.F.",
-      "retailer": "Loblaws",
-      "retailer_sku": "20283164_EA",
-      "observed_at": "2026-12-08T23:32:44.741292+00:00",
-      "check_status": "needs_review"
-    },
-    {
       "name": "Tex Mex Shredded Cheese",
       "retailer": "Loblaws",
       "retailer_sku": "21290616_EA",
@@ -2513,17 +1736,17 @@
       "check_status": "needs_review"
     },
     {
-      "name": "Grated Parmesan Cheese",
+      "name": "Nordica Cottage Cheese, 2%",
       "retailer": "Loblaws",
-      "retailer_sku": "21528135_EA",
-      "observed_at": "2026-12-08T23:32:44.741292+00:00",
+      "retailer_sku": "20319458001_EA",
+      "observed_at": "2026-12-11T05:53:10.011263+00:00",
       "check_status": "needs_review"
     },
     {
-      "name": "Paneer",
+      "name": "Nordica Cottage Cheese, Creamed 4%",
       "retailer": "Loblaws",
-      "retailer_sku": "21286158_EA",
-      "observed_at": "2026-12-08T23:32:44.741292+00:00",
+      "retailer_sku": "20319458002_EA",
+      "observed_at": "2026-12-11T05:53:10.011263+00:00",
       "check_status": "needs_review"
     },
     {
@@ -2537,20 +1760,6 @@
       "name": "Cottage Cheese",
       "retailer": "Loblaws",
       "retailer_sku": "20183991002_EA",
-      "observed_at": "2026-12-08T23:32:44.741292+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Cream Cheese Spread",
-      "retailer": "Loblaws",
-      "retailer_sku": "21036106_EA",
-      "observed_at": "2026-12-08T23:32:44.741292+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Marble Cheddar Cheese Slices",
-      "retailer": "Loblaws",
-      "retailer_sku": "21614277_EA",
       "observed_at": "2026-12-08T23:32:44.741292+00:00",
       "check_status": "needs_review"
     },
@@ -2590,20 +1799,6 @@
       "check_status": "needs_review"
     },
     {
-      "name": "Pasteurized Cream Cheese",
-      "retailer": "Loblaws",
-      "retailer_sku": "20308105001_EA",
-      "observed_at": "2026-12-08T23:32:44.741292+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Pasteurized Light Cream Cheese Spread",
-      "retailer": "Loblaws",
-      "retailer_sku": "20308105002_EA",
-      "observed_at": "2026-12-08T23:32:44.741292+00:00",
-      "check_status": "needs_review"
-    },
-    {
       "name": "Pizza Mozzarella Cheese",
       "retailer": "Loblaws",
       "retailer_sku": "21289761_EA",
@@ -2614,13 +1809,6 @@
       "name": "Pizza Mozzarella Cheese",
       "retailer": "Loblaws",
       "retailer_sku": "20975887_EA",
-      "observed_at": "2026-12-08T23:32:44.741292+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Shredded Farmer's Marble Cheese",
-      "retailer": "Loblaws",
-      "retailer_sku": "21200684_EA",
       "observed_at": "2026-12-08T23:32:44.741292+00:00",
       "check_status": "needs_review"
     },
@@ -2639,13 +1827,6 @@
       "check_status": "needs_review"
     },
     {
-      "name": "Brown Gravy Mix",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "20302816001_EA",
-      "observed_at": "2026-12-08T23:32:49.583342+00:00",
-      "check_status": "needs_review"
-    },
-    {
       "name": "Brown Gravy Mix Less Salt",
       "retailer": "Real Canadian Superstore",
       "retailer_sku": "20302816005_EA",
@@ -2660,27 +1841,6 @@
       "check_status": "needs_review"
     },
     {
-      "name": "Chicken Gravy Mix",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "20302816002_EA",
-      "observed_at": "2026-12-08T23:32:49.583342+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Turkey Gravy Mix",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "20302816004_EA",
-      "observed_at": "2026-12-08T23:32:49.583342+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Hot Sauce",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "20187632001_EA",
-      "observed_at": "2026-12-08T23:32:49.583342+00:00",
-      "check_status": "needs_review"
-    },
-    {
       "name": "Classic Yellow Prepared Mustard",
       "retailer": "Real Canadian Superstore",
       "retailer_sku": "20170862_EA",
@@ -2688,23 +1848,9 @@
       "check_status": "needs_review"
     },
     {
-      "name": "Original Dijon Prepared Mustard",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "20318504001_EA",
-      "observed_at": "2026-12-08T23:32:49.583342+00:00",
-      "check_status": "needs_review"
-    },
-    {
       "name": "Condiment Pack",
       "retailer": "Real Canadian Superstore",
       "retailer_sku": "20552158_EA",
-      "observed_at": "2026-12-08T23:32:49.583342+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Tomato Ketchup",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "20069080_EA",
       "observed_at": "2026-12-08T23:32:49.583342+00:00",
       "check_status": "needs_review"
     },
@@ -2723,38 +1869,10 @@
       "check_status": "needs_review"
     },
     {
-      "name": "Tomato Ketchup",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "20115102001_EA",
-      "observed_at": "2026-12-08T23:32:49.583342+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Tomato Ketchup No Sugar Added",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "20762350_EA",
-      "observed_at": "2026-12-08T23:32:49.583342+00:00",
-      "check_status": "needs_review"
-    },
-    {
       "name": "Real Mayonnaise",
       "retailer": "Real Canadian Superstore",
       "retailer_sku": "20618579001_EA",
       "observed_at": "2026-11-06T19:24:52.784003+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Real Mayonnaise ",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "20008233001_EA",
-      "observed_at": "2026-12-08T23:32:49.583342+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Mayonnaise",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "21644268_EA",
-      "observed_at": "2026-12-08T23:32:49.583342+00:00",
       "check_status": "needs_review"
     },
     {
@@ -2779,30 +1897,9 @@
       "check_status": "needs_review"
     },
     {
-      "name": "Original Spread",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "20298681001_EA",
-      "observed_at": "2026-12-08T23:32:49.583342+00:00",
-      "check_status": "needs_review"
-    },
-    {
       "name": "Rancher's Choice Salad Dressing",
       "retailer": "Real Canadian Superstore",
       "retailer_sku": "21584850_EA",
-      "observed_at": "2026-12-08T23:32:49.583342+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Worchestershire Sauce",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "20063633_EA",
-      "observed_at": "2026-12-08T23:32:49.583342+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Hoisin Squeeze Sauce",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "20045048_EA",
       "observed_at": "2026-12-08T23:32:49.583342+00:00",
       "check_status": "needs_review"
     },
@@ -2817,13 +1914,6 @@
       "name": "Caesar Croutons",
       "retailer": "Real Canadian Superstore",
       "retailer_sku": "21096223_EA",
-      "observed_at": "2026-12-08T23:32:49.583342+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Fully Cooked Real Bacon Bits",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "20159354_EA",
       "observed_at": "2026-12-08T23:32:49.583342+00:00",
       "check_status": "needs_review"
     },
@@ -2884,45 +1974,24 @@
       "check_status": "needs_review"
     },
     {
-      "name": "Caesar Dressing",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "20314592_EA",
-      "observed_at": "2026-12-08T23:32:49.583342+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Mighty Caesar Dressing",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "20316056_EA",
-      "observed_at": "2026-12-08T23:32:49.583342+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Mighty Caesar Dressing",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "20556299_EA",
-      "observed_at": "2026-12-08T23:32:49.583342+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Honey Garlic Marinade",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "20297368_EA",
-      "observed_at": "2026-12-08T23:32:49.583342+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Plum Dipping Sauce",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "20984013_EA",
-      "observed_at": "2026-12-08T23:32:49.583342+00:00",
-      "check_status": "needs_review"
-    },
-    {
       "name": "Soya Sauce",
       "retailer": "Real Canadian Superstore",
       "retailer_sku": "21127164_EA",
       "observed_at": "2026-12-08T23:32:49.583342+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Bold Original BBQ Sauce",
+      "retailer": "No Frills",
+      "retailer_sku": "20547834005_EA",
+      "observed_at": "2026-12-11T05:53:19.931426+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Brown Gravy Mix Less Salt",
+      "retailer": "No Frills",
+      "retailer_sku": "20302816005_EA",
+      "observed_at": "2026-12-11T05:53:19.931426+00:00",
       "check_status": "needs_review"
     },
     {
@@ -2933,27 +2002,6 @@
       "check_status": "needs_review"
     },
     {
-      "name": "Chicken Gravy Mix",
-      "retailer": "No Frills",
-      "retailer_sku": "20302816002_EA",
-      "observed_at": "2026-12-08T23:32:50.049365+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Turkey Gravy Mix",
-      "retailer": "No Frills",
-      "retailer_sku": "20302816004_EA",
-      "observed_at": "2026-12-08T23:32:50.049365+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Hot Sauce",
-      "retailer": "No Frills",
-      "retailer_sku": "20187632001_EA",
-      "observed_at": "2026-12-08T23:32:50.049365+00:00",
-      "check_status": "needs_review"
-    },
-    {
       "name": "Classic Yellow Prepared Mustard",
       "retailer": "No Frills",
       "retailer_sku": "20170862_EA",
@@ -2961,23 +2009,9 @@
       "check_status": "needs_review"
     },
     {
-      "name": "Original Dijon Prepared Mustard",
-      "retailer": "No Frills",
-      "retailer_sku": "20318504001_EA",
-      "observed_at": "2026-12-08T23:32:50.049365+00:00",
-      "check_status": "needs_review"
-    },
-    {
       "name": "Condiment Pack",
       "retailer": "No Frills",
       "retailer_sku": "20552158_EA",
-      "observed_at": "2026-12-08T23:32:50.049365+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Tomato Ketchup",
-      "retailer": "No Frills",
-      "retailer_sku": "20069080_EA",
       "observed_at": "2026-12-08T23:32:50.049365+00:00",
       "check_status": "needs_review"
     },
@@ -2996,45 +2030,10 @@
       "check_status": "needs_review"
     },
     {
-      "name": "Tomato Ketchup",
-      "retailer": "No Frills",
-      "retailer_sku": "20115102001_EA",
-      "observed_at": "2026-12-08T23:32:50.049365+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Tomato Ketchup No Sugar Added",
-      "retailer": "No Frills",
-      "retailer_sku": "20762350_EA",
-      "observed_at": "2026-12-08T23:32:50.049365+00:00",
-      "check_status": "needs_review"
-    },
-    {
       "name": "Real Mayonnaise",
       "retailer": "No Frills",
       "retailer_sku": "20618579001_EA",
       "observed_at": "2026-11-06T19:24:52.922302+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Real Mayonnaise ",
-      "retailer": "No Frills",
-      "retailer_sku": "20008233001_EA",
-      "observed_at": "2026-12-08T23:32:50.049365+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Mayonnaise",
-      "retailer": "No Frills",
-      "retailer_sku": "21644268_EA",
-      "observed_at": "2026-12-08T23:32:50.049365+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Creamy Caesar Salad Dressing",
-      "retailer": "No Frills",
-      "retailer_sku": "21584931_EA",
-      "observed_at": "2026-12-08T23:32:50.049365+00:00",
       "check_status": "needs_review"
     },
     {
@@ -3052,30 +2051,9 @@
       "check_status": "needs_review"
     },
     {
-      "name": "Original Spread",
-      "retailer": "No Frills",
-      "retailer_sku": "20298681001_EA",
-      "observed_at": "2026-12-08T23:32:50.049365+00:00",
-      "check_status": "needs_review"
-    },
-    {
       "name": "Rancher's Choice Salad Dressing",
       "retailer": "No Frills",
       "retailer_sku": "21584850_EA",
-      "observed_at": "2026-12-08T23:32:50.049365+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Worchestershire Sauce",
-      "retailer": "No Frills",
-      "retailer_sku": "20063633_EA",
-      "observed_at": "2026-12-08T23:32:50.049365+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Hoisin Squeeze Sauce",
-      "retailer": "No Frills",
-      "retailer_sku": "20045048_EA",
       "observed_at": "2026-12-08T23:32:50.049365+00:00",
       "check_status": "needs_review"
     },
@@ -3087,10 +2065,10 @@
       "check_status": "needs_review"
     },
     {
-      "name": "Fully Cooked Real Bacon Bits",
+      "name": "Caesar Croutons",
       "retailer": "No Frills",
-      "retailer_sku": "20159354_EA",
-      "observed_at": "2026-12-08T23:32:50.049365+00:00",
+      "retailer_sku": "21096223_EA",
+      "observed_at": "2026-12-11T05:53:19.931426+00:00",
       "check_status": "needs_review"
     },
     {
@@ -3150,34 +2128,6 @@
       "check_status": "needs_review"
     },
     {
-      "name": "Mighty Caesar Dressing",
-      "retailer": "No Frills",
-      "retailer_sku": "20316056_EA",
-      "observed_at": "2026-12-08T23:32:50.049365+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Mighty Caesar Dressing",
-      "retailer": "No Frills",
-      "retailer_sku": "20556299_EA",
-      "observed_at": "2026-12-08T23:32:50.049365+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Honey Garlic Marinade",
-      "retailer": "No Frills",
-      "retailer_sku": "20297368_EA",
-      "observed_at": "2026-12-08T23:32:50.049365+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Plum Dipping Sauce",
-      "retailer": "No Frills",
-      "retailer_sku": "20984013_EA",
-      "observed_at": "2026-12-08T23:32:50.049365+00:00",
-      "check_status": "needs_review"
-    },
-    {
       "name": "Soya Sauce",
       "retailer": "No Frills",
       "retailer_sku": "21127164_EA",
@@ -3188,13 +2138,6 @@
       "name": "Bold Original BBQ Sauce",
       "retailer": "Loblaws",
       "retailer_sku": "20547834005_EA",
-      "observed_at": "2026-12-08T23:33:01.678198+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Brown Gravy Mix",
-      "retailer": "Loblaws",
-      "retailer_sku": "20302816001_EA",
       "observed_at": "2026-12-08T23:33:01.678198+00:00",
       "check_status": "needs_review"
     },
@@ -3213,27 +2156,6 @@
       "check_status": "needs_review"
     },
     {
-      "name": "Chicken Gravy Mix",
-      "retailer": "Loblaws",
-      "retailer_sku": "20302816002_EA",
-      "observed_at": "2026-12-08T23:33:01.678198+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Turkey Gravy Mix",
-      "retailer": "Loblaws",
-      "retailer_sku": "20302816004_EA",
-      "observed_at": "2026-12-08T23:33:01.678198+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Hot Sauce",
-      "retailer": "Loblaws",
-      "retailer_sku": "20187632001_EA",
-      "observed_at": "2026-12-08T23:33:01.678198+00:00",
-      "check_status": "needs_review"
-    },
-    {
       "name": "Classic Yellow Prepared Mustard",
       "retailer": "Loblaws",
       "retailer_sku": "20170862_EA",
@@ -3241,23 +2163,9 @@
       "check_status": "needs_review"
     },
     {
-      "name": "Original Dijon Prepared Mustard",
-      "retailer": "Loblaws",
-      "retailer_sku": "20318504001_EA",
-      "observed_at": "2026-12-08T23:33:01.678198+00:00",
-      "check_status": "needs_review"
-    },
-    {
       "name": "Condiment Pack",
       "retailer": "Loblaws",
       "retailer_sku": "20552158_EA",
-      "observed_at": "2026-12-08T23:33:01.678198+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Tomato Ketchup",
-      "retailer": "Loblaws",
-      "retailer_sku": "20069080_EA",
       "observed_at": "2026-12-08T23:33:01.678198+00:00",
       "check_status": "needs_review"
     },
@@ -3276,38 +2184,10 @@
       "check_status": "needs_review"
     },
     {
-      "name": "Tomato Ketchup",
-      "retailer": "Loblaws",
-      "retailer_sku": "20115102001_EA",
-      "observed_at": "2026-12-08T23:33:01.678198+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Tomato Ketchup No Sugar Added",
-      "retailer": "Loblaws",
-      "retailer_sku": "20762350_EA",
-      "observed_at": "2026-12-08T23:33:01.678198+00:00",
-      "check_status": "needs_review"
-    },
-    {
       "name": "Real Mayonnaise",
       "retailer": "Loblaws",
       "retailer_sku": "20618579001_EA",
       "observed_at": "2026-11-06T19:24:56.627771+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Real Mayonnaise ",
-      "retailer": "Loblaws",
-      "retailer_sku": "20008233001_EA",
-      "observed_at": "2026-12-08T23:33:01.678198+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Mayonnaise",
-      "retailer": "Loblaws",
-      "retailer_sku": "21644268_EA",
-      "observed_at": "2026-12-08T23:33:01.678198+00:00",
       "check_status": "needs_review"
     },
     {
@@ -3332,30 +2212,9 @@
       "check_status": "needs_review"
     },
     {
-      "name": "Original Spread",
-      "retailer": "Loblaws",
-      "retailer_sku": "20298681001_EA",
-      "observed_at": "2026-12-08T23:33:01.678198+00:00",
-      "check_status": "needs_review"
-    },
-    {
       "name": "Rancher's Choice Salad Dressing",
       "retailer": "Loblaws",
       "retailer_sku": "21584850_EA",
-      "observed_at": "2026-12-08T23:33:01.678198+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Worchestershire Sauce",
-      "retailer": "Loblaws",
-      "retailer_sku": "20063633_EA",
-      "observed_at": "2026-12-08T23:33:01.678198+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Hoisin Squeeze Sauce",
-      "retailer": "Loblaws",
-      "retailer_sku": "20045048_EA",
       "observed_at": "2026-12-08T23:33:01.678198+00:00",
       "check_status": "needs_review"
     },
@@ -3370,13 +2229,6 @@
       "name": "Caesar Croutons",
       "retailer": "Loblaws",
       "retailer_sku": "21096223_EA",
-      "observed_at": "2026-12-08T23:33:01.678198+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Fully Cooked Real Bacon Bits",
-      "retailer": "Loblaws",
-      "retailer_sku": "20159354_EA",
       "observed_at": "2026-12-08T23:33:01.678198+00:00",
       "check_status": "needs_review"
     },
@@ -3437,41 +2289,6 @@
       "check_status": "needs_review"
     },
     {
-      "name": "Caesar Dressing",
-      "retailer": "Loblaws",
-      "retailer_sku": "20314592_EA",
-      "observed_at": "2026-12-08T23:33:01.678198+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Mighty Caesar Dressing",
-      "retailer": "Loblaws",
-      "retailer_sku": "20316056_EA",
-      "observed_at": "2026-12-08T23:33:01.678198+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Mighty Caesar Dressing",
-      "retailer": "Loblaws",
-      "retailer_sku": "20556299_EA",
-      "observed_at": "2026-12-08T23:33:01.678198+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Honey Garlic Marinade",
-      "retailer": "Loblaws",
-      "retailer_sku": "20297368_EA",
-      "observed_at": "2026-12-08T23:33:01.678198+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Plum Dipping Sauce",
-      "retailer": "Loblaws",
-      "retailer_sku": "20984013_EA",
-      "observed_at": "2026-12-08T23:33:01.678198+00:00",
-      "check_status": "needs_review"
-    },
-    {
       "name": "Soya Sauce",
       "retailer": "Loblaws",
       "retailer_sku": "21127164_EA",
@@ -3479,65 +2296,9 @@
       "check_status": "needs_review"
     },
     {
-      "name": "Barnums, Animal Crackers, Cookies, School Snacks",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "21585246_EA",
-      "observed_at": "2026-12-08T23:33:04.901450+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Crunch, Zesty Cheddar Ranch Flavour, Baked Snack Crackers",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "21214557_EA",
-      "observed_at": "2026-12-08T23:33:04.901450+00:00",
-      "check_status": "needs_review"
-    },
-    {
       "name": "SNAP’d Double Cheese Flavour Crackers",
       "retailer": "Real Canadian Superstore",
       "retailer_sku": "21451181_EA",
-      "observed_at": "2026-12-08T23:33:04.901450+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Chips Ahoy! Mini Chocolate Chip Cookie Snack Packs",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "21585155_EA",
-      "observed_at": "2026-12-08T23:33:04.901450+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "CHIPS AHOY! Original Chocolate Chip Cookies, 1 Family Size Resealable",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "21014087_EA",
-      "observed_at": "2026-12-08T23:33:04.901450+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Chips Ahoy! Rainbow Chocolate Chip Cookies, 6 Mini Snak Pak",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "21644050_EA",
-      "observed_at": "2026-12-08T23:33:04.901450+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Crispers All Dressed Flavour Crackers",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "21358333_EA",
-      "observed_at": "2026-12-08T23:33:04.901450+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "OREO Original Chocolate Sandwich Cookies, Family Size",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "21520747_EA",
-      "observed_at": "2026-12-08T23:33:04.901450+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Premium Plus Salted Tops Crackers, Canada's favourite soda cracker brand",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "21109004_EA",
       "observed_at": "2026-12-08T23:33:04.901450+00:00",
       "check_status": "needs_review"
     },
@@ -3549,121 +2310,9 @@
       "check_status": "needs_review"
     },
     {
-      "name": "Ritz Snackwich Crackers, Cheese Flavour",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "20106374_EA",
-      "observed_at": "2026-12-08T23:33:04.901450+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Toppables Crackers, Eat on its own or topped, Buttery tasting, flaky, melt in your mouth crackers",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "21618621_EA",
-      "observed_at": "2026-12-08T23:33:04.901450+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Bear Paws Banana Bread Cookies",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "21713824_EA",
-      "observed_at": "2026-12-08T23:33:04.901450+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Bear Paws Birthday Cake Cookies",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "21014107_EA",
-      "observed_at": "2026-12-08T23:33:04.901450+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Bear Paws Brownie Cookies",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "21713276_EA",
-      "observed_at": "2026-12-08T23:33:04.901450+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Bear Paws Chocolate Chip Cookies",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "21713321_EA",
-      "observed_at": "2026-12-08T23:33:04.901450+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Bear Paws Rainbow Chip Cookies",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "21713381_EA",
-      "observed_at": "2026-12-08T23:33:04.901450+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Breton Garden Vegetable Crackers",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "21520682_EA",
-      "observed_at": "2026-12-08T23:33:04.901450+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Breton Original Crackers",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "21520666_EA",
-      "observed_at": "2026-12-08T23:33:04.901450+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Celebration Butter Cookies Caramel Truffle",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "21680074_EA",
-      "observed_at": "2026-12-08T23:33:04.901450+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Celebration Butter Cookies Dark Chocolate",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "21680147_EA",
-      "observed_at": "2026-12-08T23:33:04.901450+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Celebration Butter Cookies Milk Chocolate",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "21680155_EA",
-      "observed_at": "2026-12-08T23:33:04.901450+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Biscoff Biscuit",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "21058121_EA",
-      "observed_at": "2026-12-08T23:33:04.901450+00:00",
-      "check_status": "needs_review"
-    },
-    {
       "name": "Cheese Rice Crackers",
       "retailer": "Real Canadian Superstore",
       "retailer_sku": "20297188001_EA",
-      "observed_at": "2026-12-08T23:33:04.901450+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Chocolately Chip Cookies",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "20318678001_EA",
-      "observed_at": "2026-12-08T23:33:04.901450+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Original Rice Crackers",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "20297188003_EA",
-      "observed_at": "2026-12-08T23:33:04.901450+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Sesame Rice Crackers",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "20297188006_EA",
       "observed_at": "2026-12-08T23:33:04.901450+00:00",
       "check_status": "needs_review"
     },
@@ -3675,13 +2324,6 @@
       "check_status": "needs_review"
     },
     {
-      "name": "Biscuit Original Glucose",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "20956495_EA",
-      "observed_at": "2026-12-08T23:33:04.901450+00:00",
-      "check_status": "needs_review"
-    },
-    {
       "name": "Cheddar Crackers",
       "retailer": "Real Canadian Superstore",
       "retailer_sku": "20300320_EA",
@@ -3689,58 +2331,9 @@
       "check_status": "needs_review"
     },
     {
-      "name": "The Decadent Chocolate Chip Cookie",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "20612257_EA",
-      "observed_at": "2026-12-08T23:33:04.901450+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Crunch, Zesty Cheddar Ranch Flavour, Baked Snack Crackers",
-      "retailer": "No Frills",
-      "retailer_sku": "21214557_EA",
-      "observed_at": "2026-12-08T23:33:07.063127+00:00",
-      "check_status": "needs_review"
-    },
-    {
       "name": "SNAP’d Double Cheese Flavour Crackers",
       "retailer": "No Frills",
       "retailer_sku": "21451181_EA",
-      "observed_at": "2026-12-08T23:33:07.063127+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "CHIPS AHOY! Original Chocolate Chip Cookies, 1 Family Size Resealable",
-      "retailer": "No Frills",
-      "retailer_sku": "21014087_EA",
-      "observed_at": "2026-12-08T23:33:07.063127+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Chips Ahoy! Rainbow Chocolate Chip Cookies, 6 Mini Snak Pak",
-      "retailer": "No Frills",
-      "retailer_sku": "21644050_EA",
-      "observed_at": "2026-12-08T23:33:07.063127+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Crispers All Dressed Flavour Crackers",
-      "retailer": "No Frills",
-      "retailer_sku": "21358333_EA",
-      "observed_at": "2026-12-08T23:33:07.063127+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "OREO Original Chocolate Sandwich Cookies, Family Size",
-      "retailer": "No Frills",
-      "retailer_sku": "21520747_EA",
-      "observed_at": "2026-12-08T23:33:07.063127+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Premium Plus Salted Tops Crackers, Canada's favourite soda cracker brand",
-      "retailer": "No Frills",
-      "retailer_sku": "21109004_EA",
       "observed_at": "2026-12-08T23:33:07.063127+00:00",
       "check_status": "needs_review"
     },
@@ -3752,13 +2345,6 @@
       "check_status": "needs_review"
     },
     {
-      "name": "Toppables Crackers, Eat on its own or topped, Buttery tasting, flaky, melt in your mouth crackers",
-      "retailer": "No Frills",
-      "retailer_sku": "21618621_EA",
-      "observed_at": "2026-12-08T23:33:07.063127+00:00",
-      "check_status": "needs_review"
-    },
-    {
       "name": "Cheese Rice Crackers",
       "retailer": "No Frills",
       "retailer_sku": "20297188001_EA",
@@ -3766,24 +2352,10 @@
       "check_status": "needs_review"
     },
     {
-      "name": "Chocolately Chip Cookies",
+      "name": "BISCUITS, Golden Cookies Filled with Rich Hazelnut Spread, Pack of 20 Cookies",
       "retailer": "No Frills",
-      "retailer_sku": "20318678001_EA",
-      "observed_at": "2026-12-08T23:33:07.063127+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Original Rice Crackers",
-      "retailer": "No Frills",
-      "retailer_sku": "20297188003_EA",
-      "observed_at": "2026-12-08T23:33:07.063127+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Sesame Rice Crackers",
-      "retailer": "No Frills",
-      "retailer_sku": "20297188006_EA",
-      "observed_at": "2026-12-08T23:33:07.063127+00:00",
+      "retailer_sku": "21571552_EA",
+      "observed_at": "2026-12-11T05:53:30.931869+00:00",
       "check_status": "needs_review"
     },
     {
@@ -3794,72 +2366,9 @@
       "check_status": "needs_review"
     },
     {
-      "name": "The Decadent Chocolate Chip Cookie",
-      "retailer": "No Frills",
-      "retailer_sku": "20612257_EA",
-      "observed_at": "2026-12-08T23:33:07.063127+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Barnums, Animal Crackers, Cookies, School Snacks",
-      "retailer": "Loblaws",
-      "retailer_sku": "21585246_EA",
-      "observed_at": "2026-12-08T23:33:17.667959+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Crunch, Zesty Cheddar Ranch Flavour, Baked Snack Crackers",
-      "retailer": "Loblaws",
-      "retailer_sku": "21214557_EA",
-      "observed_at": "2026-12-08T23:33:17.667959+00:00",
-      "check_status": "needs_review"
-    },
-    {
       "name": "SNAP’d Double Cheese Flavour Crackers",
       "retailer": "Loblaws",
       "retailer_sku": "21451181_EA",
-      "observed_at": "2026-12-08T23:33:17.667959+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Chips Ahoy! Mini Chocolate Chip Cookie Snack Packs",
-      "retailer": "Loblaws",
-      "retailer_sku": "21585155_EA",
-      "observed_at": "2026-12-08T23:33:17.667959+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "CHIPS AHOY! Original Chocolate Chip Cookies, 1 Family Size Resealable",
-      "retailer": "Loblaws",
-      "retailer_sku": "21014087_EA",
-      "observed_at": "2026-12-08T23:33:17.667959+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Chips Ahoy! Rainbow Chocolate Chip Cookies, 6 Mini Snak Pak",
-      "retailer": "Loblaws",
-      "retailer_sku": "21644050_EA",
-      "observed_at": "2026-12-08T23:33:17.667959+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Crispers All Dressed Flavour Crackers",
-      "retailer": "Loblaws",
-      "retailer_sku": "21358333_EA",
-      "observed_at": "2026-12-08T23:33:17.667959+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "OREO Original Chocolate Sandwich Cookies, Family Size",
-      "retailer": "Loblaws",
-      "retailer_sku": "21520747_EA",
-      "observed_at": "2026-12-08T23:33:17.667959+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Premium Plus Salted Tops Crackers, Canada's favourite soda cracker brand",
-      "retailer": "Loblaws",
-      "retailer_sku": "21109004_EA",
       "observed_at": "2026-12-08T23:33:17.667959+00:00",
       "check_status": "needs_review"
     },
@@ -3871,121 +2380,9 @@
       "check_status": "needs_review"
     },
     {
-      "name": "Ritz Snackwich Crackers, Cheese Flavour",
-      "retailer": "Loblaws",
-      "retailer_sku": "20106374_EA",
-      "observed_at": "2026-12-08T23:33:17.667959+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Toppables Crackers, Eat on its own or topped, Buttery tasting, flaky, melt in your mouth crackers",
-      "retailer": "Loblaws",
-      "retailer_sku": "21618621_EA",
-      "observed_at": "2026-12-08T23:33:17.667959+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Bear Paws Banana Bread Cookies",
-      "retailer": "Loblaws",
-      "retailer_sku": "21713824_EA",
-      "observed_at": "2026-12-08T23:33:17.667959+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Bear Paws Birthday Cake Cookies",
-      "retailer": "Loblaws",
-      "retailer_sku": "21014107_EA",
-      "observed_at": "2026-12-08T23:33:17.667959+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Bear Paws Brownie Cookies",
-      "retailer": "Loblaws",
-      "retailer_sku": "21713276_EA",
-      "observed_at": "2026-12-08T23:33:17.667959+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Bear Paws Chocolate Chip Cookies",
-      "retailer": "Loblaws",
-      "retailer_sku": "21713321_EA",
-      "observed_at": "2026-12-08T23:33:17.667959+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Bear Paws Rainbow Chip Cookies",
-      "retailer": "Loblaws",
-      "retailer_sku": "21713381_EA",
-      "observed_at": "2026-12-08T23:33:17.667959+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Breton Garden Vegetable Crackers",
-      "retailer": "Loblaws",
-      "retailer_sku": "21520682_EA",
-      "observed_at": "2026-12-08T23:33:17.667959+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Breton Original Crackers",
-      "retailer": "Loblaws",
-      "retailer_sku": "21520666_EA",
-      "observed_at": "2026-12-08T23:33:17.667959+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Celebration Butter Cookies Caramel Truffle",
-      "retailer": "Loblaws",
-      "retailer_sku": "21680074_EA",
-      "observed_at": "2026-12-08T23:33:17.667959+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Celebration Butter Cookies Dark Chocolate",
-      "retailer": "Loblaws",
-      "retailer_sku": "21680147_EA",
-      "observed_at": "2026-12-08T23:33:17.667959+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Celebration Butter Cookies Milk Chocolate",
-      "retailer": "Loblaws",
-      "retailer_sku": "21680155_EA",
-      "observed_at": "2026-12-08T23:33:17.667959+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Biscoff Biscuit",
-      "retailer": "Loblaws",
-      "retailer_sku": "21058121_EA",
-      "observed_at": "2026-12-08T23:33:17.667959+00:00",
-      "check_status": "needs_review"
-    },
-    {
       "name": "Cheese Rice Crackers",
       "retailer": "Loblaws",
       "retailer_sku": "20297188001_EA",
-      "observed_at": "2026-12-08T23:33:17.667959+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Chocolately Chip Cookies",
-      "retailer": "Loblaws",
-      "retailer_sku": "20318678001_EA",
-      "observed_at": "2026-12-08T23:33:17.667959+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Original Rice Crackers",
-      "retailer": "Loblaws",
-      "retailer_sku": "20297188003_EA",
-      "observed_at": "2026-12-08T23:33:17.667959+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Sesame Rice Crackers",
-      "retailer": "Loblaws",
-      "retailer_sku": "20297188006_EA",
       "observed_at": "2026-12-08T23:33:17.667959+00:00",
       "check_status": "needs_review"
     },
@@ -3997,66 +2394,10 @@
       "check_status": "needs_review"
     },
     {
-      "name": "Biscuit Original Glucose",
-      "retailer": "Loblaws",
-      "retailer_sku": "20956495_EA",
-      "observed_at": "2026-12-08T23:33:17.667959+00:00",
-      "check_status": "needs_review"
-    },
-    {
       "name": "Cheddar Crackers",
       "retailer": "Loblaws",
       "retailer_sku": "20300320_EA",
       "observed_at": "2026-11-07T17:46:23.279418+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "The Decadent Chocolate Chip Cookie",
-      "retailer": "Loblaws",
-      "retailer_sku": "20612257_EA",
-      "observed_at": "2026-12-08T23:33:17.667959+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Lemon Lime Soft Drink",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "20307968001_EA",
-      "observed_at": "2026-11-06T19:25:13.039030+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Cranberry Cocktail",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "21222633_EA",
-      "observed_at": "2026-12-08T23:33:18.216949+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Fruit punch cocktail",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "20307424002_EA",
-      "observed_at": "2026-12-08T23:33:18.216949+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Lemonade",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "21433566_EA",
-      "observed_at": "2026-12-08T23:33:18.216949+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Peach Cocktail",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "20307424003_EA",
-      "observed_at": "2026-12-08T23:33:18.216949+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Pure Apple Juice Low Acid",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "20307424001_EA",
-      "observed_at": "2026-12-08T23:33:18.216949+00:00",
       "check_status": "needs_review"
     },
     {
@@ -4074,10 +2415,10 @@
       "check_status": "needs_review"
     },
     {
-      "name": "Ginger Ale, Bottle",
+      "name": "Lemon Iced Tea",
       "retailer": "Real Canadian Superstore",
-      "retailer_sku": "20311362001_EA",
-      "observed_at": "2026-12-08T23:33:18.216949+00:00",
+      "retailer_sku": "20326699001_EA",
+      "observed_at": "2026-12-11T05:53:38.168959+00:00",
       "check_status": "needs_review"
     },
     {
@@ -4090,21 +2431,7 @@
     {
       "name": "Cola Bottle",
       "retailer": "Real Canadian Superstore",
-      "retailer_sku": "20316026002_EA",
-      "observed_at": "2026-12-08T23:33:18.216949+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Cola Bottle",
-      "retailer": "Real Canadian Superstore",
       "retailer_sku": "20827293_EA",
-      "observed_at": "2026-12-08T23:33:18.216949+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Cola Zero Sugar Bottle",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "20316026005_EA",
       "observed_at": "2026-12-08T23:33:18.216949+00:00",
       "check_status": "needs_review"
     },
@@ -4120,27 +2447,6 @@
       "retailer": "Real Canadian Superstore",
       "retailer_sku": "20827666_EA",
       "observed_at": "2026-12-06T20:30:59.652059+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Mango Nectar",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "20894117004_EA",
-      "observed_at": "2026-12-08T23:33:18.216949+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Morning Sunshine Juice Blend",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "21595736_EA",
-      "observed_at": "2026-12-08T23:33:18.216949+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Pineapple Nectar",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "21009822_EA",
-      "observed_at": "2026-12-08T23:33:18.216949+00:00",
       "check_status": "needs_review"
     },
     {
@@ -4200,24 +2506,10 @@
       "check_status": "needs_review"
     },
     {
-      "name": "Clamato, Original",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "20318955002_EA",
-      "observed_at": "2026-12-08T23:33:18.216949+00:00",
-      "check_status": "needs_review"
-    },
-    {
       "name": "Apple Beverage",
       "retailer": "Real Canadian Superstore",
       "retailer_sku": "21622813_EA",
       "observed_at": "2026-12-06T20:30:59.652059+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Apple Beverage",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "20320439006_EA",
-      "observed_at": "2026-12-08T23:33:18.216949+00:00",
       "check_status": "needs_review"
     },
     {
@@ -4235,45 +2527,10 @@
       "check_status": "needs_review"
     },
     {
-      "name": "Exotic Mango Fruit Juice",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "20336722010_EA",
-      "observed_at": "2026-12-08T23:33:18.216949+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "HydraFruit Fruit Fusion Fruit Juice",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "21004477_EA",
-      "observed_at": "2026-12-08T23:33:18.216949+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Orange Pure Breakfast Juice",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "20336722005_EA",
-      "observed_at": "2026-12-08T23:33:18.216949+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Pineapple Juice",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "20336722008_EA",
-      "observed_at": "2026-12-08T23:33:18.216949+00:00",
-      "check_status": "needs_review"
-    },
-    {
       "name": "Smoothie Green Activ",
       "retailer": "Real Canadian Superstore",
       "retailer_sku": "21529938_EA",
       "observed_at": "2026-11-05T15:42:08.710983+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Smoothie Strawberry Banana",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "21529910_EA",
-      "observed_at": "2026-12-08T23:33:18.216949+00:00",
       "check_status": "needs_review"
     },
     {
@@ -4284,66 +2541,10 @@
       "check_status": "needs_review"
     },
     {
-      "name": "Tropical Passion Fruit Juice",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "20336722014_EA",
-      "observed_at": "2026-12-08T23:33:18.216949+00:00",
-      "check_status": "needs_review"
-    },
-    {
       "name": "Cola",
       "retailer": "Real Canadian Superstore",
       "retailer_sku": "20040201001_EA",
       "observed_at": "2026-12-08T23:33:18.216949+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Cola",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "20296926002_EA",
-      "observed_at": "2026-12-08T23:33:18.216949+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Lemon Lime Soft Drink",
-      "retailer": "No Frills",
-      "retailer_sku": "20307968001_EA",
-      "observed_at": "2026-11-06T19:25:13.688872+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Cranberry Cocktail",
-      "retailer": "No Frills",
-      "retailer_sku": "21222633_EA",
-      "observed_at": "2026-12-08T23:33:19.800950+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Fruit punch cocktail",
-      "retailer": "No Frills",
-      "retailer_sku": "20307424002_EA",
-      "observed_at": "2026-12-08T23:33:19.800950+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Lemonade",
-      "retailer": "No Frills",
-      "retailer_sku": "21433566_EA",
-      "observed_at": "2026-12-08T23:33:19.800950+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Peach Cocktail",
-      "retailer": "No Frills",
-      "retailer_sku": "20307424003_EA",
-      "observed_at": "2026-12-08T23:33:19.800950+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Pure Apple Juice Low Acid",
-      "retailer": "No Frills",
-      "retailer_sku": "20307424001_EA",
-      "observed_at": "2026-12-08T23:33:19.800950+00:00",
       "check_status": "needs_review"
     },
     {
@@ -4361,13 +2562,6 @@
       "check_status": "needs_review"
     },
     {
-      "name": "Ginger Ale, Bottle",
-      "retailer": "No Frills",
-      "retailer_sku": "20311362001_EA",
-      "observed_at": "2026-12-08T23:33:19.800950+00:00",
-      "check_status": "needs_review"
-    },
-    {
       "name": "Cola Bottle",
       "retailer": "No Frills",
       "retailer_sku": "20299050_EA",
@@ -4377,21 +2571,7 @@
     {
       "name": "Cola Bottle",
       "retailer": "No Frills",
-      "retailer_sku": "20316026002_EA",
-      "observed_at": "2026-12-08T23:33:19.800950+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Cola Bottle",
-      "retailer": "No Frills",
       "retailer_sku": "20827293_EA",
-      "observed_at": "2026-12-08T23:33:19.800950+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Cola Zero Sugar Bottle",
-      "retailer": "No Frills",
-      "retailer_sku": "20316026005_EA",
       "observed_at": "2026-12-08T23:33:19.800950+00:00",
       "check_status": "needs_review"
     },
@@ -4407,27 +2587,6 @@
       "retailer": "No Frills",
       "retailer_sku": "20827666_EA",
       "observed_at": "2026-12-06T20:31:03.362032+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Mango Nectar",
-      "retailer": "No Frills",
-      "retailer_sku": "20894117004_EA",
-      "observed_at": "2026-12-08T23:33:19.800950+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Morning Sunshine Juice Blend",
-      "retailer": "No Frills",
-      "retailer_sku": "21595736_EA",
-      "observed_at": "2026-12-08T23:33:19.800950+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Pineapple Nectar",
-      "retailer": "No Frills",
-      "retailer_sku": "21009822_EA",
-      "observed_at": "2026-12-08T23:33:19.800950+00:00",
       "check_status": "needs_review"
     },
     {
@@ -4487,24 +2646,10 @@
       "check_status": "needs_review"
     },
     {
-      "name": "Clamato, Original",
-      "retailer": "No Frills",
-      "retailer_sku": "20318955002_EA",
-      "observed_at": "2026-12-08T23:33:19.800950+00:00",
-      "check_status": "needs_review"
-    },
-    {
       "name": "Apple Beverage",
       "retailer": "No Frills",
       "retailer_sku": "21622813_EA",
       "observed_at": "2026-12-06T20:31:03.362032+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Apple Beverage",
-      "retailer": "No Frills",
-      "retailer_sku": "20320439006_EA",
-      "observed_at": "2026-12-08T23:33:19.800950+00:00",
       "check_status": "needs_review"
     },
     {
@@ -4522,45 +2667,10 @@
       "check_status": "needs_review"
     },
     {
-      "name": "Exotic Mango Fruit Juice",
-      "retailer": "No Frills",
-      "retailer_sku": "20336722010_EA",
-      "observed_at": "2026-12-08T23:33:19.800950+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "HydraFruit Fruit Fusion Fruit Juice",
-      "retailer": "No Frills",
-      "retailer_sku": "21004477_EA",
-      "observed_at": "2026-12-08T23:33:19.800950+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Orange Pure Breakfast Juice",
-      "retailer": "No Frills",
-      "retailer_sku": "20336722005_EA",
-      "observed_at": "2026-12-08T23:33:19.800950+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Pineapple Juice",
-      "retailer": "No Frills",
-      "retailer_sku": "20336722008_EA",
-      "observed_at": "2026-12-08T23:33:19.800950+00:00",
-      "check_status": "needs_review"
-    },
-    {
       "name": "Smoothie Green Activ",
       "retailer": "No Frills",
       "retailer_sku": "21529938_EA",
       "observed_at": "2026-11-05T15:42:15.306571+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Smoothie Strawberry Banana",
-      "retailer": "No Frills",
-      "retailer_sku": "21529910_EA",
-      "observed_at": "2026-12-08T23:33:19.800950+00:00",
       "check_status": "needs_review"
     },
     {
@@ -4571,66 +2681,10 @@
       "check_status": "needs_review"
     },
     {
-      "name": "Tropical Passion Fruit Juice",
-      "retailer": "No Frills",
-      "retailer_sku": "20336722014_EA",
-      "observed_at": "2026-12-08T23:33:19.800950+00:00",
-      "check_status": "needs_review"
-    },
-    {
       "name": "Cola",
       "retailer": "No Frills",
       "retailer_sku": "20040201001_EA",
       "observed_at": "2026-12-06T20:31:03.362032+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Cola",
-      "retailer": "No Frills",
-      "retailer_sku": "20296926002_EA",
-      "observed_at": "2026-12-08T23:33:19.800950+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Lemon Lime Soft Drink",
-      "retailer": "Loblaws",
-      "retailer_sku": "20307968001_EA",
-      "observed_at": "2026-11-06T19:25:17.417752+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Cranberry Cocktail",
-      "retailer": "Loblaws",
-      "retailer_sku": "21222633_EA",
-      "observed_at": "2026-12-08T23:33:22.855226+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Fruit punch cocktail",
-      "retailer": "Loblaws",
-      "retailer_sku": "20307424002_EA",
-      "observed_at": "2026-12-08T23:33:22.855226+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Lemonade",
-      "retailer": "Loblaws",
-      "retailer_sku": "21433566_EA",
-      "observed_at": "2026-12-08T23:33:22.855226+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Peach Cocktail",
-      "retailer": "Loblaws",
-      "retailer_sku": "20307424003_EA",
-      "observed_at": "2026-12-08T23:33:22.855226+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Pure Apple Juice Low Acid",
-      "retailer": "Loblaws",
-      "retailer_sku": "20307424001_EA",
-      "observed_at": "2026-12-08T23:33:22.855226+00:00",
       "check_status": "needs_review"
     },
     {
@@ -4648,13 +2702,6 @@
       "check_status": "needs_review"
     },
     {
-      "name": "Ginger Ale, Bottle",
-      "retailer": "Loblaws",
-      "retailer_sku": "20311362001_EA",
-      "observed_at": "2026-12-08T23:33:22.855226+00:00",
-      "check_status": "needs_review"
-    },
-    {
       "name": "Cola Bottle",
       "retailer": "Loblaws",
       "retailer_sku": "20299050_EA",
@@ -4664,21 +2711,7 @@
     {
       "name": "Cola Bottle",
       "retailer": "Loblaws",
-      "retailer_sku": "20316026002_EA",
-      "observed_at": "2026-12-08T23:33:22.855226+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Cola Bottle",
-      "retailer": "Loblaws",
       "retailer_sku": "20827293_EA",
-      "observed_at": "2026-12-08T23:33:22.855226+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Cola Zero Sugar Bottle",
-      "retailer": "Loblaws",
-      "retailer_sku": "20316026005_EA",
       "observed_at": "2026-12-08T23:33:22.855226+00:00",
       "check_status": "needs_review"
     },
@@ -4694,27 +2727,6 @@
       "retailer": "Loblaws",
       "retailer_sku": "20827666_EA",
       "observed_at": "2026-12-06T20:31:06.052077+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Mango Nectar",
-      "retailer": "Loblaws",
-      "retailer_sku": "20894117004_EA",
-      "observed_at": "2026-12-08T23:33:22.855226+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Morning Sunshine Juice Blend",
-      "retailer": "Loblaws",
-      "retailer_sku": "21595736_EA",
-      "observed_at": "2026-12-08T23:33:22.855226+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Pineapple Nectar",
-      "retailer": "Loblaws",
-      "retailer_sku": "21009822_EA",
-      "observed_at": "2026-12-08T23:33:22.855226+00:00",
       "check_status": "needs_review"
     },
     {
@@ -4774,24 +2786,10 @@
       "check_status": "needs_review"
     },
     {
-      "name": "Clamato, Original",
-      "retailer": "Loblaws",
-      "retailer_sku": "20318955002_EA",
-      "observed_at": "2026-12-08T23:33:22.855226+00:00",
-      "check_status": "needs_review"
-    },
-    {
       "name": "Apple Beverage",
       "retailer": "Loblaws",
       "retailer_sku": "21622813_EA",
       "observed_at": "2026-11-07T17:46:28.832609+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Apple Beverage",
-      "retailer": "Loblaws",
-      "retailer_sku": "20320439006_EA",
-      "observed_at": "2026-12-08T23:33:22.855226+00:00",
       "check_status": "needs_review"
     },
     {
@@ -4809,45 +2807,10 @@
       "check_status": "needs_review"
     },
     {
-      "name": "Exotic Mango Fruit Juice",
-      "retailer": "Loblaws",
-      "retailer_sku": "20336722010_EA",
-      "observed_at": "2026-12-08T23:33:22.855226+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "HydraFruit Fruit Fusion Fruit Juice",
-      "retailer": "Loblaws",
-      "retailer_sku": "21004477_EA",
-      "observed_at": "2026-12-08T23:33:22.855226+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Orange Pure Breakfast Juice",
-      "retailer": "Loblaws",
-      "retailer_sku": "20336722005_EA",
-      "observed_at": "2026-12-08T23:33:22.855226+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Pineapple Juice",
-      "retailer": "Loblaws",
-      "retailer_sku": "20336722008_EA",
-      "observed_at": "2026-12-08T23:33:22.855226+00:00",
-      "check_status": "needs_review"
-    },
-    {
       "name": "Smoothie Green Activ",
       "retailer": "Loblaws",
       "retailer_sku": "21529938_EA",
       "observed_at": "2026-11-05T15:42:22.167348+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Smoothie Strawberry Banana",
-      "retailer": "Loblaws",
-      "retailer_sku": "21529910_EA",
-      "observed_at": "2026-12-08T23:33:22.855226+00:00",
       "check_status": "needs_review"
     },
     {
@@ -4858,13 +2821,6 @@
       "check_status": "needs_review"
     },
     {
-      "name": "Tropical Passion Fruit Juice",
-      "retailer": "Loblaws",
-      "retailer_sku": "20336722014_EA",
-      "observed_at": "2026-12-08T23:33:22.855226+00:00",
-      "check_status": "needs_review"
-    },
-    {
       "name": "Cola",
       "retailer": "Loblaws",
       "retailer_sku": "20040201001_EA",
@@ -4872,31 +2828,10 @@
       "check_status": "needs_review"
     },
     {
-      "name": "Cola",
-      "retailer": "Loblaws",
-      "retailer_sku": "20296926002_EA",
-      "observed_at": "2026-12-08T23:33:22.855226+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Thin Crust Cheese Pizza",
-      "retailer": "No Frills",
-      "retailer_sku": "21541429_EA",
-      "observed_at": "2026-12-08T23:33:25.692704+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Thin Crust Pepperoni Pizza",
-      "retailer": "No Frills",
-      "retailer_sku": "21541441_EA",
-      "observed_at": "2026-12-08T23:33:25.692704+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Wood Fired Pepperoni Pizza ",
-      "retailer": "No Frills",
-      "retailer_sku": "21540352_EA",
-      "observed_at": "2026-12-08T23:33:25.692704+00:00",
+      "name": "Milk 2%",
+      "retailer": "Real Canadian Superstore",
+      "retailer_sku": "21128369_EA",
+      "observed_at": "2026-12-11T05:53:48.545575+00:00",
       "check_status": "needs_review"
     },
     {
@@ -4904,13 +2839,6 @@
       "retailer": "Real Canadian Superstore",
       "retailer_sku": "21242388_EA",
       "observed_at": "2026-11-29T20:31:31.287004+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Vanilla Toffee Caramel Coffee Creamer, 63 Servings",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "20895480007_EA",
-      "observed_at": "2026-12-08T23:33:29.302720+00:00",
       "check_status": "needs_review"
     },
     {
@@ -4924,20 +2852,6 @@
       "name": "Ultrapur Protein Ultra-Filtered Milk 2%",
       "retailer": "Real Canadian Superstore",
       "retailer_sku": "21694605_EA",
-      "observed_at": "2026-12-08T23:33:29.302720+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Ultrapur Protein Ultra-Filtered Milk 3.25%",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "21694606_EA",
-      "observed_at": "2026-12-08T23:33:29.302720+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Ultrapur Ultra-Filtered Chocolate Milk 1%",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "21239130_EA",
       "observed_at": "2026-12-08T23:33:29.302720+00:00",
       "check_status": "needs_review"
     },
@@ -4970,17 +2884,31 @@
       "check_status": "needs_review"
     },
     {
+      "name": "Ultrapur Protein Ultra-Filtered Milk 0%",
+      "retailer": "No Frills",
+      "retailer_sku": "21694529_EA",
+      "observed_at": "2026-12-11T05:53:50.046157+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Ultrapur Protein Ultra-Filtered Milk 2%",
+      "retailer": "No Frills",
+      "retailer_sku": "21694605_EA",
+      "observed_at": "2026-12-11T05:53:50.046157+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Milk 2%",
+      "retailer": "Loblaws",
+      "retailer_sku": "21128369_EA",
+      "observed_at": "2026-12-11T05:53:50.295023+00:00",
+      "check_status": "needs_review"
+    },
+    {
       "name": "Coffee Enhancer, Pumpkin Spice, Limited Edition",
       "retailer": "Loblaws",
       "retailer_sku": "21242388_EA",
       "observed_at": "2026-11-29T20:31:32.765216+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Vanilla Toffee Caramel Coffee Creamer, 63 Servings",
-      "retailer": "Loblaws",
-      "retailer_sku": "20895480007_EA",
-      "observed_at": "2026-12-08T23:33:29.930417+00:00",
       "check_status": "needs_review"
     },
     {
@@ -4994,20 +2922,6 @@
       "name": "Ultrapur Protein Ultra-Filtered Milk 2%",
       "retailer": "Loblaws",
       "retailer_sku": "21694605_EA",
-      "observed_at": "2026-12-08T23:33:29.930417+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Ultrapur Protein Ultra-Filtered Milk 3.25%",
-      "retailer": "Loblaws",
-      "retailer_sku": "21694606_EA",
-      "observed_at": "2026-12-08T23:33:29.930417+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Ultrapur Ultra-Filtered Chocolate Milk 1%",
-      "retailer": "Loblaws",
-      "retailer_sku": "21239130_EA",
       "observed_at": "2026-12-08T23:33:29.930417+00:00",
       "check_status": "needs_review"
     },
@@ -5029,13 +2943,6 @@
       "name": "Coffee Mate Original Powder",
       "retailer": "Loblaws",
       "retailer_sku": "20319868_EA",
-      "observed_at": "2026-12-08T23:33:29.930417+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "COFFEE-MATE Original Powder",
-      "retailer": "Loblaws",
-      "retailer_sku": "20309221002_EA",
       "observed_at": "2026-12-08T23:33:29.930417+00:00",
       "check_status": "needs_review"
     },
@@ -5432,20 +3339,6 @@
       "check_status": "needs_review"
     },
     {
-      "name": "Butter and Herb Potatoes",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "21574295_EA",
-      "observed_at": "2026-12-08T23:33:40.105382+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Scalloped Potatoes, Au Gratin",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "20296518002_EA",
-      "observed_at": "2026-12-08T23:33:40.105382+00:00",
-      "check_status": "needs_review"
-    },
-    {
       "name": "Pasta Kit Beef Noodle",
       "retailer": "Real Canadian Superstore",
       "retailer_sku": "21591094_EA",
@@ -5453,17 +3346,10 @@
       "check_status": "needs_review"
     },
     {
-      "name": "Chicken Bouillon",
+      "name": "Mi Goreng Barbeque Chicken Flavour Instant Noodles",
       "retailer": "Real Canadian Superstore",
-      "retailer_sku": "20154074_EA",
-      "observed_at": "2026-12-08T23:33:40.105382+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Original Macaroni & Cheese",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "21740440_EA",
-      "observed_at": "2026-12-08T23:33:40.105382+00:00",
+      "retailer_sku": "21246480_EA",
+      "observed_at": "2026-12-11T05:54:06.246052+00:00",
       "check_status": "needs_review"
     },
     {
@@ -5481,10 +3367,31 @@
       "check_status": "needs_review"
     },
     {
-      "name": "Noodles Masala",
+      "name": "Noodles in a Bowl, Chicken",
       "retailer": "Real Canadian Superstore",
-      "retailer_sku": "20870359_EA",
-      "observed_at": "2026-12-08T23:33:40.105382+00:00",
+      "retailer_sku": "20346960001_EA",
+      "observed_at": "2026-12-11T05:54:06.246052+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Noodles in a Cup, Beef",
+      "retailer": "Real Canadian Superstore",
+      "retailer_sku": "20296506001_EA",
+      "observed_at": "2026-12-11T05:54:06.246052+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Noodles in a Cup, Chicken",
+      "retailer": "Real Canadian Superstore",
+      "retailer_sku": "20296506002_EA",
+      "observed_at": "2026-12-11T05:54:06.246052+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Noodles in a Cup, Spicy Chicken",
+      "retailer": "Real Canadian Superstore",
+      "retailer_sku": "20296506003_EA",
+      "observed_at": "2026-12-11T05:54:06.246052+00:00",
       "check_status": "needs_review"
     },
     {
@@ -5523,13 +3430,6 @@
       "check_status": "needs_review"
     },
     {
-      "name": "Shin Noodle Soup Ramyun Noodles With Soup Mix Gourmet Spicy",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "21504161_EA",
-      "observed_at": "2026-12-08T23:33:40.105382+00:00",
-      "check_status": "needs_review"
-    },
-    {
       "name": "Deluxe Cheddar Macaroni and Cheese Dinner",
       "retailer": "Real Canadian Superstore",
       "retailer_sku": "21529716_EA",
@@ -5554,20 +3454,6 @@
       "name": "Stir-Fried Noodle Hot Chicken Ramen, Carbo",
       "retailer": "Real Canadian Superstore",
       "retailer_sku": "21450283_EA",
-      "observed_at": "2026-12-08T23:33:40.105382+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Chicken Stuffing Mix",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "20009598001_EA",
-      "observed_at": "2026-12-08T23:33:40.105382+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Turkey Stuffing Mix",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "20310507001_EA",
       "observed_at": "2026-12-08T23:33:40.105382+00:00",
       "check_status": "needs_review"
     },
@@ -5600,27 +3486,6 @@
       "check_status": "needs_review"
     },
     {
-      "name": "Turkey Stuffing Mix",
-      "retailer": "No Frills",
-      "retailer_sku": "20310507001_EA",
-      "observed_at": "2026-12-08T23:33:42.193207+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Butter and Herb Potatoes",
-      "retailer": "Loblaws",
-      "retailer_sku": "21574295_EA",
-      "observed_at": "2026-12-08T23:33:45.608535+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Scalloped Potatoes, Au Gratin",
-      "retailer": "Loblaws",
-      "retailer_sku": "20296518002_EA",
-      "observed_at": "2026-12-08T23:33:45.608535+00:00",
-      "check_status": "needs_review"
-    },
-    {
       "name": "Pasta Kit Beef Noodle",
       "retailer": "Loblaws",
       "retailer_sku": "21591094_EA",
@@ -5628,17 +3493,10 @@
       "check_status": "needs_review"
     },
     {
-      "name": "Chicken Bouillon",
+      "name": "Mi Goreng Barbeque Chicken Flavour Instant Noodles",
       "retailer": "Loblaws",
-      "retailer_sku": "20154074_EA",
-      "observed_at": "2026-12-08T23:33:45.608535+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Original Macaroni & Cheese",
-      "retailer": "Loblaws",
-      "retailer_sku": "21740440_EA",
-      "observed_at": "2026-12-08T23:33:45.608535+00:00",
+      "retailer_sku": "21246480_EA",
+      "observed_at": "2026-12-11T05:54:13.180346+00:00",
       "check_status": "needs_review"
     },
     {
@@ -5656,10 +3514,31 @@
       "check_status": "needs_review"
     },
     {
-      "name": "Noodles Masala",
+      "name": "Noodles in a Bowl, Chicken",
       "retailer": "Loblaws",
-      "retailer_sku": "20870359_EA",
-      "observed_at": "2026-12-08T23:33:45.608535+00:00",
+      "retailer_sku": "20346960001_EA",
+      "observed_at": "2026-12-11T05:54:13.180346+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Noodles in a Cup, Beef",
+      "retailer": "Loblaws",
+      "retailer_sku": "20296506001_EA",
+      "observed_at": "2026-12-11T05:54:13.180346+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Noodles in a Cup, Chicken",
+      "retailer": "Loblaws",
+      "retailer_sku": "20296506002_EA",
+      "observed_at": "2026-12-11T05:54:13.180346+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Noodles in a Cup, Spicy Chicken",
+      "retailer": "Loblaws",
+      "retailer_sku": "20296506003_EA",
+      "observed_at": "2026-12-11T05:54:13.180346+00:00",
       "check_status": "needs_review"
     },
     {
@@ -5698,13 +3577,6 @@
       "check_status": "needs_review"
     },
     {
-      "name": "Shin Noodle Soup Ramyun Noodles With Soup Mix Gourmet Spicy",
-      "retailer": "Loblaws",
-      "retailer_sku": "21504161_EA",
-      "observed_at": "2026-12-08T23:33:45.608535+00:00",
-      "check_status": "needs_review"
-    },
-    {
       "name": "Deluxe Cheddar Macaroni and Cheese Dinner",
       "retailer": "Loblaws",
       "retailer_sku": "21529716_EA",
@@ -5719,13 +3591,6 @@
       "check_status": "needs_review"
     },
     {
-      "name": "Buldak Stir-Fried Noodle Cream Carbonara Hot Chicken Flavor Ramen",
-      "retailer": "Loblaws",
-      "retailer_sku": "21610436_EA",
-      "observed_at": "2026-12-08T23:33:45.608535+00:00",
-      "check_status": "needs_review"
-    },
-    {
       "name": "Stir-Fried Noodle Hot Chicken Ramen, Carbo",
       "retailer": "Loblaws",
       "retailer_sku": "21450283_EA",
@@ -5733,44 +3598,9 @@
       "check_status": "needs_review"
     },
     {
-      "name": "Chicken Stuffing Mix",
-      "retailer": "Loblaws",
-      "retailer_sku": "20009598001_EA",
-      "observed_at": "2026-12-08T23:33:45.608535+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Turkey Stuffing Mix",
-      "retailer": "Loblaws",
-      "retailer_sku": "20310507001_EA",
-      "observed_at": "2026-12-08T23:33:45.608535+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Probiotic Yogurt, Blueberry",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "20302315001_EA",
-      "observed_at": "2026-12-08T23:33:52.445646+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Probiotic Yogurt, Cherry",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "20608416002_EA",
-      "observed_at": "2026-12-08T23:33:52.445646+00:00",
-      "check_status": "needs_review"
-    },
-    {
       "name": "Probiotic Yogurt, Fibre, Peach/Blueberry/Vanilla/Strawberry-Kiwi",
       "retailer": "Real Canadian Superstore",
       "retailer_sku": "21588638_EA",
-      "observed_at": "2026-12-08T23:33:52.445646+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Probiotic Yogurt, Strawberry",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "20325132001_EA",
       "observed_at": "2026-12-08T23:33:52.445646+00:00",
       "check_status": "needs_review"
     },
@@ -5789,66 +3619,10 @@
       "check_status": "needs_review"
     },
     {
-      "name": "Méditerranée 9% Yogurt, Black Cherry",
+      "name": "0% M.F. Plain Greek Yogurt",
       "retailer": "Real Canadian Superstore",
-      "retailer_sku": "20788062001_EA",
-      "observed_at": "2026-12-08T23:33:52.445646+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Extra Creamy Greek Yogurt, Strawberry Cheesecake, On the Bottom",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "21619725_EA",
-      "observed_at": "2026-12-08T23:33:52.445646+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Greek Yogurt, Plain, 0% M.F.",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "21006634_EA",
-      "observed_at": "2026-12-08T23:33:52.445646+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Greek Yogurt, Plain, 2% M.F.",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "21006885_EA",
-      "observed_at": "2026-12-08T23:33:52.445646+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Greek Yogurt, Plain, High Protein, 0% M.F.",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "21305945_EA",
-      "observed_at": "2026-12-08T23:33:52.445646+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Greek Yogurt, Vanilla, High Protein, Blended, 0% M.F.",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "21305946_EA",
-      "observed_at": "2026-12-08T23:33:52.445646+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Pro High Protein Greek Yogurt, Plain, 13g protein",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "21651917_EA",
-      "observed_at": "2026-12-08T23:33:52.445646+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Pro High Protein Yogurt, Strawberry, 13g protein",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "21651943_EA",
-      "observed_at": "2026-12-08T23:33:52.445646+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Pro High Protein Yogurt, Vanilla, 13g Protein",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "21652073_EA",
-      "observed_at": "2026-12-08T23:33:52.445646+00:00",
+      "retailer_sku": "21518484_EA",
+      "observed_at": "2026-12-11T05:54:26.001022+00:00",
       "check_status": "needs_review"
     },
     {
@@ -5859,17 +3633,52 @@
       "check_status": "needs_review"
     },
     {
-      "name": "Probiotic Yogurt, Blueberry",
-      "retailer": "No Frills",
-      "retailer_sku": "20302315001_EA",
-      "observed_at": "2026-12-08T23:33:52.648446+00:00",
+      "name": "Plain Greek Yogurt 2% M.F",
+      "retailer": "Real Canadian Superstore",
+      "retailer_sku": "21518407_EA",
+      "observed_at": "2026-12-11T05:54:26.001022+00:00",
       "check_status": "needs_review"
     },
     {
-      "name": "Probiotic Yogurt, Cherry",
-      "retailer": "No Frills",
-      "retailer_sku": "20608416002_EA",
-      "observed_at": "2026-12-08T23:33:52.648446+00:00",
+      "name": "Plain Greek Yogurt Club Size 0% M.F.",
+      "retailer": "Real Canadian Superstore",
+      "retailer_sku": "21518400_EA",
+      "observed_at": "2026-12-11T05:54:26.001022+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Vanilla Greek Yogurt 0%",
+      "retailer": "Real Canadian Superstore",
+      "retailer_sku": "21518405_EA",
+      "observed_at": "2026-12-11T05:54:26.001022+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Banana Skyr Yogurt 2%",
+      "retailer": "Real Canadian Superstore",
+      "retailer_sku": "21549531_EA",
+      "observed_at": "2026-12-11T05:54:26.001022+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Plain Skyr Yogurt 0%",
+      "retailer": "Real Canadian Superstore",
+      "retailer_sku": "21353892_EA",
+      "observed_at": "2026-12-11T05:54:26.001022+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Plain Skyr Yogurt 3.6%",
+      "retailer": "Real Canadian Superstore",
+      "retailer_sku": "21353865_EA",
+      "observed_at": "2026-12-11T05:54:26.001022+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Vanilla Skyr Yogurt 0%",
+      "retailer": "Real Canadian Superstore",
+      "retailer_sku": "21353874_EA",
+      "observed_at": "2026-12-11T05:54:26.001022+00:00",
       "check_status": "needs_review"
     },
     {
@@ -5880,65 +3689,72 @@
       "check_status": "needs_review"
     },
     {
-      "name": "Probiotic Yogurt, Strawberry",
+      "name": "Original Balkan Style Plain Yogurt 2%",
       "retailer": "No Frills",
-      "retailer_sku": "20325132001_EA",
-      "observed_at": "2026-12-08T23:33:52.648446+00:00",
+      "retailer_sku": "20170533001_EA",
+      "observed_at": "2026-12-11T05:54:30.015534+00:00",
       "check_status": "needs_review"
     },
     {
-      "name": "Pro High Protein Greek Yogurt, Plain, 13g protein",
+      "name": "Original Balkan Style Plain Yogurt 6%",
       "retailer": "No Frills",
-      "retailer_sku": "21651917_EA",
-      "observed_at": "2026-12-08T23:33:52.648446+00:00",
+      "retailer_sku": "20165226001_EA",
+      "observed_at": "2026-12-11T05:54:30.015534+00:00",
       "check_status": "needs_review"
     },
     {
-      "name": "Pro High Protein Yogurt, Strawberry, 13g protein",
+      "name": "Plain Greek Yogurt 2% M.F",
       "retailer": "No Frills",
-      "retailer_sku": "21651943_EA",
-      "observed_at": "2026-12-08T23:33:52.648446+00:00",
+      "retailer_sku": "21518407_EA",
+      "observed_at": "2026-12-11T05:54:30.015534+00:00",
       "check_status": "needs_review"
     },
     {
-      "name": "Pro High Protein Yogurt, Vanilla, 13g Protein",
+      "name": "Plain Greek Yogurt Club Size 0% M.F.",
       "retailer": "No Frills",
-      "retailer_sku": "21652073_EA",
-      "observed_at": "2026-12-08T23:33:52.648446+00:00",
+      "retailer_sku": "21518400_EA",
+      "observed_at": "2026-12-11T05:54:30.015534+00:00",
       "check_status": "needs_review"
     },
     {
-      "name": "YOP Drinkable Yogurt 1.5% M.F. Mixed Berries",
+      "name": "Vanilla Greek Yogurt 0%",
       "retailer": "No Frills",
-      "retailer_sku": "21757952_EA",
-      "observed_at": "2026-12-08T23:33:52.648446+00:00",
+      "retailer_sku": "21518405_EA",
+      "observed_at": "2026-12-11T05:54:30.015534+00:00",
       "check_status": "needs_review"
     },
     {
-      "name": "Probiotic Yogurt, Blueberry",
-      "retailer": "Loblaws",
-      "retailer_sku": "20302315001_EA",
-      "observed_at": "2026-12-08T23:33:54.185708+00:00",
+      "name": "Banana Skyr Yogurt 2%",
+      "retailer": "No Frills",
+      "retailer_sku": "21549531_EA",
+      "observed_at": "2026-12-11T05:54:30.015534+00:00",
       "check_status": "needs_review"
     },
     {
-      "name": "Probiotic Yogurt, Cherry",
-      "retailer": "Loblaws",
-      "retailer_sku": "20608416002_EA",
-      "observed_at": "2026-12-08T23:33:54.185708+00:00",
+      "name": "Plain Skyr Yogurt 0%",
+      "retailer": "No Frills",
+      "retailer_sku": "21353892_EA",
+      "observed_at": "2026-12-11T05:54:30.015534+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Plain Skyr Yogurt 3.6%",
+      "retailer": "No Frills",
+      "retailer_sku": "21353865_EA",
+      "observed_at": "2026-12-11T05:54:30.015534+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Vanilla Skyr Yogurt 0%",
+      "retailer": "No Frills",
+      "retailer_sku": "21353874_EA",
+      "observed_at": "2026-12-11T05:54:30.015534+00:00",
       "check_status": "needs_review"
     },
     {
       "name": "Probiotic Yogurt, Fibre, Peach/Blueberry/Vanilla/Strawberry-Kiwi",
       "retailer": "Loblaws",
       "retailer_sku": "21588638_EA",
-      "observed_at": "2026-12-08T23:33:54.185708+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Probiotic Yogurt, Strawberry",
-      "retailer": "Loblaws",
-      "retailer_sku": "20325132001_EA",
       "observed_at": "2026-12-08T23:33:54.185708+00:00",
       "check_status": "needs_review"
     },
@@ -5957,66 +3773,10 @@
       "check_status": "needs_review"
     },
     {
-      "name": "Méditerranée 9% Yogurt, Black Cherry",
+      "name": "0% M.F. Plain Greek Yogurt",
       "retailer": "Loblaws",
-      "retailer_sku": "20788062001_EA",
-      "observed_at": "2026-12-08T23:33:54.185708+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Extra Creamy Greek Yogurt, Strawberry Cheesecake, On the Bottom",
-      "retailer": "Loblaws",
-      "retailer_sku": "21619725_EA",
-      "observed_at": "2026-12-08T23:33:54.185708+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Greek Yogurt, Plain, 0% M.F.",
-      "retailer": "Loblaws",
-      "retailer_sku": "21006634_EA",
-      "observed_at": "2026-12-08T23:33:54.185708+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Greek Yogurt, Plain, 2% M.F.",
-      "retailer": "Loblaws",
-      "retailer_sku": "21006885_EA",
-      "observed_at": "2026-12-08T23:33:54.185708+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Greek Yogurt, Plain, High Protein, 0% M.F.",
-      "retailer": "Loblaws",
-      "retailer_sku": "21305945_EA",
-      "observed_at": "2026-12-08T23:33:54.185708+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Greek Yogurt, Vanilla, High Protein, Blended, 0% M.F.",
-      "retailer": "Loblaws",
-      "retailer_sku": "21305946_EA",
-      "observed_at": "2026-12-08T23:33:54.185708+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Pro High Protein Greek Yogurt, Plain, 13g protein",
-      "retailer": "Loblaws",
-      "retailer_sku": "21651917_EA",
-      "observed_at": "2026-12-08T23:33:54.185708+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Pro High Protein Yogurt, Strawberry, 13g protein",
-      "retailer": "Loblaws",
-      "retailer_sku": "21651943_EA",
-      "observed_at": "2026-12-08T23:33:54.185708+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Pro High Protein Yogurt, Vanilla, 13g Protein",
-      "retailer": "Loblaws",
-      "retailer_sku": "21652073_EA",
-      "observed_at": "2026-12-08T23:33:54.185708+00:00",
+      "retailer_sku": "21518484_EA",
+      "observed_at": "2026-12-11T05:54:36.092328+00:00",
       "check_status": "needs_review"
     },
     {
@@ -6024,6 +3784,55 @@
       "retailer": "Loblaws",
       "retailer_sku": "21520199_EA",
       "observed_at": "2026-12-08T23:33:54.185708+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Plain Greek Yogurt 2% M.F",
+      "retailer": "Loblaws",
+      "retailer_sku": "21518407_EA",
+      "observed_at": "2026-12-11T05:54:36.092328+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Plain Greek Yogurt Club Size 0% M.F.",
+      "retailer": "Loblaws",
+      "retailer_sku": "21518400_EA",
+      "observed_at": "2026-12-11T05:54:36.092328+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Vanilla Greek Yogurt 0%",
+      "retailer": "Loblaws",
+      "retailer_sku": "21518405_EA",
+      "observed_at": "2026-12-11T05:54:36.092328+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Banana Skyr Yogurt 2%",
+      "retailer": "Loblaws",
+      "retailer_sku": "21549531_EA",
+      "observed_at": "2026-12-11T05:54:36.092328+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Plain Skyr Yogurt 0%",
+      "retailer": "Loblaws",
+      "retailer_sku": "21353892_EA",
+      "observed_at": "2026-12-11T05:54:36.092328+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Plain Skyr Yogurt 3.6%",
+      "retailer": "Loblaws",
+      "retailer_sku": "21353865_EA",
+      "observed_at": "2026-12-11T05:54:36.092328+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Vanilla Skyr Yogurt 0%",
+      "retailer": "Loblaws",
+      "retailer_sku": "21353874_EA",
+      "observed_at": "2026-12-11T05:54:36.092328+00:00",
       "check_status": "needs_review"
     },
     {

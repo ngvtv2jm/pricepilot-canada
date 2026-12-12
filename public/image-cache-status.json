@@ -1,8 +1,8 @@
 {
-  "completed_at": "2026-12-11T05:56:22.429529+00:00",
-  "products": 8838,
-  "cached": 8731,
-  "missing": 107,
+  "completed_at": "2026-12-12T06:00:16.980706+00:00",
+  "products": 9088,
+  "cached": 8980,
+  "missing": 108,
   "missing_ids": [
     "discovered-4e9ff0e628847145c681b356",
     "discovered-c2a79e5387dd0b4940aa800c",
@@ -11,6 +11,7 @@
     "discovered-d2667e0a76a7a7eb13ae542e",
     "discovered-70347e89430d562a6cbbefc6",
     "discovered-a403444100788831041e8db3",
+    "discovered-f4da74c2be96f226780c832d",
     "0151673b-3453-4743-a37a-620282df113d",
     "060a94f3-38ad-4a81-9ea6-48a7fac48c9f",
     "069bafaa-1eb9-4bac-8f95-b8d3c7b197f3",
