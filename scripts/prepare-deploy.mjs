@@ -11,7 +11,7 @@ export function prepareDeployment(root){
  for(const dir of ['catalog-cache','catalog-images'])fs.rmSync(path.join(dist,dir),{recursive:true,force:true});
  // Bolt serves clean URLs from these HTML files. Preserve one canonical document
  // per route; only hubs with children need their directory entry duplicated.
- for(const hub of ['categories','brands']){const file=path.join(dist,hub+'.html');if(fs.existsSync(file)){fs.mkdirSync(path.join(dist,hub),{recursive:true});fs.copyFileSync(file,path.join(dist,hub,'index.html'));}}
+ for(const hub of ['categories','brands','guides']){const file=path.join(dist,hub+'.html');if(fs.existsSync(file)){fs.mkdirSync(path.join(dist,hub),{recursive:true});fs.copyFileSync(file,path.join(dist,hub,'index.html'));}}
  // Bolt treated the previous /:page.html pattern as a whole segment and sent
  // unknown requests to a literal /:page. Emit only exact known old URLs.
  const aliases=[];
@@ -19,7 +19,7 @@ export function prepareDeployment(root){
   for(const entry of fs.readdirSync(dir,{withFileTypes:true})){
    const file=path.join(dir,entry.name);
    if(entry.isDirectory()){
-    if(dir===dist&&['products','categories','brands'].includes(entry.name)) collectAliases(file);
+    if(dir===dist&&['products','categories','brands','guides'].includes(entry.name)) collectAliases(file);
     continue;
    }
    const route=path.relative(dist,file).split(path.sep).join('/');

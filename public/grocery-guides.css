@@ -1,0 +1,17 @@
+.guides-heading,.grocery-guide {max-width:69ch;margin-inline:auto}
+.guide-kicker {color:#216757;letter-spacing:.08em;font-size:.87rem;font-weight:700;margin-top:1.75rem}
+.guides-heading h1,.grocery-guide h1 {font-family:Georgia,serif;font-weight:600;font-size:clamp(2.3rem,5vw,3.9rem);line-height:1.06;letter-spacing:-.035em}
+.guide-deck,.guides-heading>p:last-child {font-size:1.2rem;line-height:1.52}
+.guide-credit {color:#47645c;font-size:.94rem;margin-bottom:2.1rem;padding-bottom:1rem;border-bottom:1px solid #bcd1c9}
+.grocery-guide h2 {font-family:Georgia,serif;font-size:1.62rem;line-height:1.23}
+.grocery-guide p,.grocery-guide li {font-size:1.06rem}
+.guide-index-list {list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 1.6rem}
+.guide-index-list li {border-top:1px solid #bcd1c9;padding:1rem 0}
+.guide-index-list a {font-weight:700;font-size:1.08rem}
+.guide-index-list p {margin:.4rem 0 0}
+.guide-further {border-top:2px solid #1a5e50;margin-top:2.4rem}
+.guide-table {overflow-x:auto;margin:1rem 0}
+.guide-table table {width:100%;border-collapse:collapse}
+.guide-table th,.guide-table td {text-align:left;border:1px solid #bdd0c8;padding:.55rem .72rem;vertical-align:top}
+.guide-table thead th {background:#eaf4ee}
+@media(max-width:620px){.guide-index-list{grid-template-columns:1fr}.grocery-guide h2{font-size:1.45rem}}
