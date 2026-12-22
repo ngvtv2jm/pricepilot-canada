@@ -1,12 +1,12 @@
 {
-  "started_at": "2026-12-21T21:03:45.748054+00:00",
-  "completed_at": "2026-12-21T21:07:51.782425+00:00",
-  "added": 139,
-  "duplicates_updated": 10532,
-  "conflicts_skipped": 192,
-  "products": 10177,
-  "observations": 13836,
-  "validated_observations": 11359,
+  "started_at": "2026-12-22T19:19:12.116652+00:00",
+  "completed_at": "2026-12-22T19:23:26.686720+00:00",
+  "added": 151,
+  "duplicates_updated": 10553,
+  "conflicts_skipped": 190,
+  "products": 10328,
+  "observations": 13996,
+  "validated_observations": 11292,
   "sources": [
     {
       "retailer": "Giant Tiger",
@@ -78,13 +78,13 @@
       "retailer": "Giant Tiger",
       "url": "https://www.gianttiger.com/collections/grocery/products.json?limit=250&page=7",
       "status": "ok",
-      "validated": 246
+      "validated": 247
     },
     {
       "retailer": "Giant Tiger",
       "url": "https://www.gianttiger.com/collections/grocery/products.json?limit=250&page=8",
       "status": "ok",
-      "validated": 248
+      "validated": 247
     },
     {
       "retailer": "Giant Tiger",
@@ -132,7 +132,7 @@
       "retailer": "Giant Tiger",
       "url": "https://www.gianttiger.com/collections/pantry/products.json?limit=250&page=7",
       "status": "ok",
-      "validated": 242
+      "validated": 241
     },
     {
       "retailer": "Giant Tiger",
@@ -198,13 +198,13 @@
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/cereal-breakfast/c/28183?page=2",
       "status": "ok",
-      "validated": 54
+      "validated": 53
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/cereal-breakfast/c/28183?page=3",
       "status": "ok",
-      "validated": 54
+      "validated": 53
     },
     {
       "retailer": "Loblaws",
@@ -228,7 +228,7 @@
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/bakery/c/28002",
       "status": "ok",
-      "validated": 95
+      "validated": 89
     },
     {
       "retailer": "Loblaws",
@@ -245,14 +245,14 @@
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/bakery/c/28002?page=4",
-      "status": "unavailable",
-      "detail": "TimeoutError: The read operation timed out"
+      "status": "ok",
+      "validated": 86
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/bakery/c/28002?page=5",
       "status": "ok",
-      "validated": 86
+      "validated": 85
     },
     {
       "retailer": "Loblaws",
@@ -264,31 +264,25 @@
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/dairy-eggs/c/28003",
       "status": "ok",
-      "validated": 141
+      "validated": 138
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/dairy-eggs/c/28003?page=2",
       "status": "ok",
-      "validated": 134
+      "validated": 135
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/dairy-eggs/c/28003?page=3",
       "status": "ok",
-      "validated": 135
-    },
-    {
-      "retailer": "Loblaws",
-      "url": "https://www.loblaws.ca/en/food/dairy-eggs/c/28003?page=5",
-      "status": "ok",
-      "validated": 129
+      "validated": 133
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/dairy-eggs/c/28003?page=6",
       "status": "ok",
-      "validated": 84
+      "validated": 86
     },
     {
       "retailer": "Loblaws",
@@ -300,7 +294,7 @@
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/dairy-eggs/cheese/c/28225?page=2",
       "status": "ok",
-      "validated": 49
+      "validated": 52
     },
     {
       "retailer": "Loblaws",
@@ -311,8 +305,8 @@
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/dairy-eggs/cheese/c/28225?page=4",
-      "status": "ok",
-      "validated": 50
+      "status": "unavailable",
+      "detail": "TimeoutError: The read operation timed out"
     },
     {
       "retailer": "Loblaws",
@@ -336,7 +330,7 @@
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/dairy-eggs/milk-cream/c/28224?page=2",
       "status": "ok",
-      "validated": 50
+      "validated": 48
     },
     {
       "retailer": "Loblaws",
@@ -359,32 +353,32 @@
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/dairy-eggs/milk-cream/c/28224?page=6",
-      "status": "ok",
-      "validated": 1
+      "status": "unavailable",
+      "detail": "TimeoutError: The read operation timed out"
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/dairy-eggs/yogurt/c/28227",
       "status": "ok",
-      "validated": 53
+      "validated": 56
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/dairy-eggs/yogurt/c/28227?page=2",
       "status": "ok",
-      "validated": 53
+      "validated": 55
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/dairy-eggs/yogurt/c/28227?page=3",
       "status": "ok",
-      "validated": 54
+      "validated": 55
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/dairy-eggs/yogurt/c/28227?page=4",
       "status": "ok",
-      "validated": 56
+      "validated": 55
     },
     {
       "retailer": "Loblaws",
@@ -395,54 +389,48 @@
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/dairy-eggs/yogurt/c/28227?page=6",
-      "status": "unavailable",
-      "detail": "TimeoutError: The read operation timed out"
+      "status": "ok",
+      "validated": 48
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/drinks/c/28004",
       "status": "ok",
-      "validated": 162
+      "validated": 157
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/drinks/c/28004?page=2",
       "status": "ok",
-      "validated": 136
+      "validated": 134
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/drinks/c/28004?page=3",
-      "status": "ok",
-      "validated": 134
+      "status": "unavailable",
+      "detail": "TimeoutError: The read operation timed out"
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/drinks/c/28004?page=4",
       "status": "ok",
-      "validated": 136
+      "validated": 135
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/drinks/c/28004?page=5",
       "status": "ok",
-      "validated": 129
+      "validated": 132
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/drinks/c/28004?page=6",
       "status": "ok",
-      "validated": 128
+      "validated": 127
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/frozen-food/c/28005",
-      "status": "ok",
-      "validated": 108
-    },
-    {
-      "retailer": "Loblaws",
-      "url": "https://www.loblaws.ca/en/food/frozen-food/c/28005?page=5",
       "status": "ok",
       "validated": 108
     },
@@ -455,8 +443,8 @@
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/pantry/baking-essentials/c/28186",
-      "status": "ok",
-      "validated": 53
+      "status": "unavailable",
+      "detail": "TimeoutError: The read operation timed out"
     },
     {
       "retailer": "Loblaws",
@@ -486,31 +474,25 @@
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/pantry/baking-essentials/c/28186?page=6",
       "status": "ok",
-      "validated": 47
+      "validated": 48
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/pantry/c/28006",
       "status": "ok",
-      "validated": 133
+      "validated": 128
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/pantry/c/28006?page=3",
       "status": "ok",
-      "validated": 133
-    },
-    {
-      "retailer": "Loblaws",
-      "url": "https://www.loblaws.ca/en/food/pantry/c/28006?page=5",
-      "status": "ok",
-      "validated": 133
+      "validated": 128
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/pantry/c/28006?page=6",
       "status": "ok",
-      "validated": 133
+      "validated": 128
     },
     {
       "retailer": "Loblaws",
@@ -521,14 +503,14 @@
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/pantry/condiments/c/28243?page=2",
-      "status": "ok",
-      "validated": 56
+      "status": "unavailable",
+      "detail": "ValueError: Structured product data unavailable"
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/pantry/condiments/c/28243?page=3",
       "status": "ok",
-      "validated": 56
+      "validated": 52
     },
     {
       "retailer": "Loblaws",
@@ -557,8 +539,8 @@
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/pantry/crackers-cookies/c/28242?page=2",
-      "status": "ok",
-      "validated": 55
+      "status": "unavailable",
+      "detail": "TimeoutError: The read operation timed out"
     },
     {
       "retailer": "Loblaws",
@@ -600,7 +582,7 @@
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/pantry/pasta-rice-beans/c/28246?page=3",
       "status": "ok",
-      "validated": 53
+      "validated": 48
     },
     {
       "retailer": "Loblaws",
@@ -628,12 +610,6 @@
     },
     {
       "retailer": "Loblaws",
-      "url": "https://www.loblaws.ca/en/food/snacks-chips-candy/c/57025?page=5",
-      "status": "ok",
-      "validated": 88
-    },
-    {
-      "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/snacks-chips-candy/c/57025?page=6",
       "status": "ok",
       "validated": 88
@@ -641,32 +617,32 @@
     {
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/bakery/c/28002",
-      "status": "unavailable",
-      "detail": "TimeoutError: The read operation timed out"
+      "status": "ok",
+      "validated": 121
     },
     {
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/bakery/c/28002?page=2",
       "status": "ok",
-      "validated": 82
+      "validated": 80
     },
     {
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/bakery/c/28002?page=3",
       "status": "ok",
-      "validated": 113
+      "validated": 110
     },
     {
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/bakery/c/28002?page=4",
       "status": "ok",
-      "validated": 70
+      "validated": 64
     },
     {
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/bakery/c/28002?page=5",
       "status": "ok",
-      "validated": 56
+      "validated": 55
     },
     {
       "retailer": "No Frills",
@@ -678,37 +654,31 @@
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/dairy-eggs/c/28003",
       "status": "ok",
-      "validated": 112
-    },
-    {
-      "retailer": "No Frills",
-      "url": "https://www.nofrills.ca/en/food/dairy-eggs/c/28003?page=5",
-      "status": "ok",
-      "validated": 96
+      "validated": 111
     },
     {
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/dairy-eggs/c/28003?page=6",
       "status": "ok",
-      "validated": 75
+      "validated": 77
     },
     {
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/dairy-eggs/cheese/c/28225",
       "status": "ok",
-      "validated": 56
+      "validated": 54
     },
     {
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/dairy-eggs/cheese/c/28225?page=2",
       "status": "ok",
-      "validated": 54
+      "validated": 55
     },
     {
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/dairy-eggs/cheese/c/28225?page=3",
       "status": "ok",
-      "validated": 51
+      "validated": 50
     },
     {
       "retailer": "No Frills",
@@ -724,6 +694,12 @@
     },
     {
       "retailer": "No Frills",
+      "url": "https://www.nofrills.ca/en/food/dairy-eggs/cheese/c/28225?page=6",
+      "status": "unavailable",
+      "detail": "ValueError: No validated priced packages on this source page"
+    },
+    {
+      "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/dairy-eggs/milk-cream/c/28224",
       "status": "ok",
       "validated": 56
@@ -732,7 +708,7 @@
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/dairy-eggs/milk-cream/c/28224?page=2",
       "status": "ok",
-      "validated": 49
+      "validated": 48
     },
     {
       "retailer": "No Frills",
@@ -748,7 +724,7 @@
     },
     {
       "retailer": "No Frills",
-      "url": "https://www.nofrills.ca/en/food/dairy-eggs/milk-cream/c/28224?page=5",
+      "url": "https://www.nofrills.ca/en/food/dairy-eggs/milk-cream/c/28224?page=6",
       "status": "unavailable",
       "detail": "ValueError: No validated priced packages on this source page"
     },
@@ -756,13 +732,13 @@
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/dairy-eggs/yogurt/c/28227",
       "status": "ok",
-      "validated": 52
+      "validated": 55
     },
     {
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/dairy-eggs/yogurt/c/28227?page=2",
       "status": "ok",
-      "validated": 53
+      "validated": 55
     },
     {
       "retailer": "No Frills",
@@ -774,7 +750,7 @@
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/dairy-eggs/yogurt/c/28227?page=4",
       "status": "ok",
-      "validated": 56
+      "validated": 55
     },
     {
       "retailer": "No Frills",
@@ -792,43 +768,43 @@
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/drinks/c/28004",
       "status": "ok",
-      "validated": 158
+      "validated": 155
     },
     {
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/drinks/c/28004?page=2",
       "status": "ok",
-      "validated": 140
+      "validated": 139
     },
     {
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/drinks/c/28004?page=3",
       "status": "ok",
-      "validated": 141
+      "validated": 138
     },
     {
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/drinks/c/28004?page=4",
       "status": "ok",
-      "validated": 139
+      "validated": 141
     },
     {
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/drinks/c/28004?page=5",
       "status": "ok",
-      "validated": 133
+      "validated": 134
     },
     {
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/drinks/c/28004?page=6",
       "status": "ok",
-      "validated": 111
+      "validated": 107
     },
     {
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/frozen-food/c/28005",
       "status": "ok",
-      "validated": 156
+      "validated": 153
     },
     {
       "retailer": "No Frills",
@@ -846,13 +822,13 @@
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/frozen-food/c/28005?page=4",
       "status": "ok",
-      "validated": 99
+      "validated": 98
     },
     {
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/frozen-food/c/28005?page=5",
       "status": "ok",
-      "validated": 136
+      "validated": 134
     },
     {
       "retailer": "No Frills",
@@ -864,7 +840,7 @@
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/pantry/baking-essentials/c/28186",
       "status": "ok",
-      "validated": 54
+      "validated": 53
     },
     {
       "retailer": "No Frills",
@@ -893,18 +869,12 @@
     {
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/pantry/baking-essentials/c/28186?page=6",
-      "status": "ok",
-      "validated": 48
+      "status": "unavailable",
+      "detail": "ValueError: Structured product data unavailable"
     },
     {
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/pantry/c/28006",
-      "status": "ok",
-      "validated": 81
-    },
-    {
-      "retailer": "No Frills",
-      "url": "https://www.nofrills.ca/en/food/pantry/c/28006?page=5",
       "status": "ok",
       "validated": 81
     },
@@ -923,8 +893,8 @@
     {
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/pantry/cereal-breakfast/c/28183?page=2",
-      "status": "unavailable",
-      "detail": "TimeoutError: The read operation timed out"
+      "status": "ok",
+      "validated": 53
     },
     {
       "retailer": "No Frills",
@@ -946,6 +916,12 @@
     },
     {
       "retailer": "No Frills",
+      "url": "https://www.nofrills.ca/en/food/pantry/cereal-breakfast/c/28183?page=6",
+      "status": "unavailable",
+      "detail": "ValueError: No validated priced packages on this source page"
+    },
+    {
+      "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/pantry/condiments/c/28243",
       "status": "ok",
       "validated": 56
@@ -954,19 +930,43 @@
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/pantry/condiments/c/28243?page=2",
       "status": "ok",
-      "validated": 56
+      "validated": 54
     },
     {
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/pantry/condiments/c/28243?page=3",
       "status": "ok",
-      "validated": 56
+      "validated": 51
     },
     {
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/pantry/condiments/c/28243?page=4",
       "status": "ok",
-      "validated": 56
+      "validated": 55
+    },
+    {
+      "retailer": "No Frills",
+      "url": "https://www.nofrills.ca/en/food/pantry/condiments/c/28243?page=5",
+      "status": "ok",
+      "validated": 48
+    },
+    {
+      "retailer": "No Frills",
+      "url": "https://www.nofrills.ca/en/food/pantry/condiments/c/28243?page=6",
+      "status": "unavailable",
+      "detail": "TimeoutError: The read operation timed out"
+    },
+    {
+      "retailer": "No Frills",
+      "url": "https://www.nofrills.ca/en/food/pantry/crackers-cookies/c/28242",
+      "status": "ok",
+      "validated": 54
+    },
+    {
+      "retailer": "No Frills",
+      "url": "https://www.nofrills.ca/en/food/pantry/crackers-cookies/c/28242?page=2",
+      "status": "unavailable",
+      "detail": "TimeoutError: The read operation timed out"
     }
   ]
 }
