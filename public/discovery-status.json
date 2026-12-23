@@ -1,12 +1,12 @@
 {
-  "started_at": "2026-12-22T19:19:12.116652+00:00",
-  "completed_at": "2026-12-22T19:23:26.686720+00:00",
-  "added": 151,
-  "duplicates_updated": 10553,
-  "conflicts_skipped": 190,
-  "products": 10328,
-  "observations": 13996,
-  "validated_observations": 11292,
+  "started_at": "2026-12-23T19:00:09.313608+00:00",
+  "completed_at": "2026-12-23T19:01:12.497081+00:00",
+  "added": 100,
+  "duplicates_updated": 4830,
+  "conflicts_skipped": 81,
+  "products": 10428,
+  "observations": 14096,
+  "validated_observations": 5322,
   "sources": [
     {
       "retailer": "Giant Tiger",
@@ -36,7 +36,7 @@
       "retailer": "Giant Tiger",
       "url": "https://www.gianttiger.com/collections/frozen/products.json?limit=250&page=5",
       "status": "ok",
-      "validated": 51
+      "validated": 50
     },
     {
       "retailer": "Giant Tiger",
@@ -84,13 +84,13 @@
       "retailer": "Giant Tiger",
       "url": "https://www.gianttiger.com/collections/grocery/products.json?limit=250&page=8",
       "status": "ok",
-      "validated": 247
+      "validated": 246
     },
     {
       "retailer": "Giant Tiger",
       "url": "https://www.gianttiger.com/collections/grocery/products.json?limit=250&page=9",
       "status": "ok",
-      "validated": 246
+      "validated": 247
     },
     {
       "retailer": "Giant Tiger",
@@ -132,7 +132,7 @@
       "retailer": "Giant Tiger",
       "url": "https://www.gianttiger.com/collections/pantry/products.json?limit=250&page=7",
       "status": "ok",
-      "validated": 241
+      "validated": 246
     },
     {
       "retailer": "Giant Tiger",
@@ -162,7 +162,7 @@
       "retailer": "Giant Tiger",
       "url": "https://www.gianttiger.com/collections/snacks-and-drinks/products.json?limit=250&page=5",
       "status": "ok",
-      "validated": 246
+      "validated": 247
     },
     {
       "retailer": "Giant Tiger",
@@ -174,7 +174,7 @@
       "retailer": "Giant Tiger",
       "url": "https://www.gianttiger.com/collections/snacks-and-drinks/products.json?limit=250&page=7",
       "status": "ok",
-      "validated": 247
+      "validated": 246
     },
     {
       "retailer": "Giant Tiger",
@@ -186,787 +186,787 @@
       "retailer": "Giant Tiger",
       "url": "https://www.gianttiger.com/collections/snacks-and-drinks/products.json?limit=250&page=9",
       "status": "ok",
-      "validated": 245
+      "validated": 247
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/cereal-breakfast/c/28183",
-      "status": "ok",
-      "validated": 53
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/cereal-breakfast/c/28183?page=2",
-      "status": "ok",
-      "validated": 53
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/cereal-breakfast/c/28183?page=3",
-      "status": "ok",
-      "validated": 53
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/cereal-breakfast/c/28183?page=4",
-      "status": "ok",
-      "validated": 56
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/cereal-breakfast/c/28183?page=5",
-      "status": "ok",
-      "validated": 48
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/cereal-breakfast/c/28183?page=6",
-      "status": "ok",
-      "validated": 33
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/bakery/c/28002",
-      "status": "ok",
-      "validated": 89
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/bakery/c/28002?page=2",
-      "status": "ok",
-      "validated": 87
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/bakery/c/28002?page=3",
-      "status": "ok",
-      "validated": 85
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/bakery/c/28002?page=4",
-      "status": "ok",
-      "validated": 86
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/bakery/c/28002?page=5",
-      "status": "ok",
-      "validated": 85
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/bakery/c/28002?page=6",
-      "status": "ok",
-      "validated": 60
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/dairy-eggs/c/28003",
-      "status": "ok",
-      "validated": 138
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/dairy-eggs/c/28003?page=2",
-      "status": "ok",
-      "validated": 135
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/dairy-eggs/c/28003?page=3",
-      "status": "ok",
-      "validated": 133
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/dairy-eggs/c/28003?page=6",
-      "status": "ok",
-      "validated": 86
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/dairy-eggs/cheese/c/28225",
-      "status": "ok",
-      "validated": 55
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/dairy-eggs/cheese/c/28225?page=2",
-      "status": "ok",
-      "validated": 52
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/dairy-eggs/cheese/c/28225?page=3",
-      "status": "ok",
-      "validated": 50
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/dairy-eggs/cheese/c/28225?page=4",
       "status": "unavailable",
-      "detail": "TimeoutError: The read operation timed out"
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/dairy-eggs/cheese/c/28225?page=5",
-      "status": "ok",
-      "validated": 48
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/dairy-eggs/cheese/c/28225?page=6",
-      "status": "ok",
-      "validated": 48
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/dairy-eggs/milk-cream/c/28224",
-      "status": "ok",
-      "validated": 56
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/dairy-eggs/milk-cream/c/28224?page=2",
-      "status": "ok",
-      "validated": 48
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/dairy-eggs/milk-cream/c/28224?page=3",
-      "status": "ok",
-      "validated": 48
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/dairy-eggs/milk-cream/c/28224?page=4",
-      "status": "ok",
-      "validated": 48
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/dairy-eggs/milk-cream/c/28224?page=5",
-      "status": "ok",
-      "validated": 48
-    },
-    {
-      "retailer": "Loblaws",
-      "url": "https://www.loblaws.ca/en/food/dairy-eggs/milk-cream/c/28224?page=6",
       "status": "unavailable",
-      "detail": "TimeoutError: The read operation timed out"
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/dairy-eggs/yogurt/c/28227",
-      "status": "ok",
-      "validated": 56
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/dairy-eggs/yogurt/c/28227?page=2",
-      "status": "ok",
-      "validated": 55
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/dairy-eggs/yogurt/c/28227?page=3",
-      "status": "ok",
-      "validated": 55
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/dairy-eggs/yogurt/c/28227?page=4",
-      "status": "ok",
-      "validated": 55
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/dairy-eggs/yogurt/c/28227?page=5",
-      "status": "ok",
-      "validated": 48
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/dairy-eggs/yogurt/c/28227?page=6",
-      "status": "ok",
-      "validated": 48
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/drinks/c/28004",
-      "status": "ok",
-      "validated": 157
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/drinks/c/28004?page=2",
-      "status": "ok",
-      "validated": 134
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/drinks/c/28004?page=3",
       "status": "unavailable",
-      "detail": "TimeoutError: The read operation timed out"
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/drinks/c/28004?page=4",
-      "status": "ok",
-      "validated": 135
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/drinks/c/28004?page=5",
-      "status": "ok",
-      "validated": 132
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/drinks/c/28004?page=6",
-      "status": "ok",
-      "validated": 127
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/frozen-food/c/28005",
-      "status": "ok",
-      "validated": 108
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "retailer": "Loblaws",
+      "url": "https://www.loblaws.ca/en/food/frozen-food/c/28005?page=2",
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/frozen-food/c/28005?page=6",
-      "status": "ok",
-      "validated": 108
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/pantry/baking-essentials/c/28186",
       "status": "unavailable",
-      "detail": "TimeoutError: The read operation timed out"
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/pantry/baking-essentials/c/28186?page=2",
-      "status": "ok",
-      "validated": 48
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/pantry/baking-essentials/c/28186?page=3",
-      "status": "ok",
-      "validated": 48
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/pantry/baking-essentials/c/28186?page=4",
-      "status": "ok",
-      "validated": 48
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/pantry/baking-essentials/c/28186?page=5",
-      "status": "ok",
-      "validated": 48
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/pantry/baking-essentials/c/28186?page=6",
-      "status": "ok",
-      "validated": 48
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/pantry/c/28006",
-      "status": "ok",
-      "validated": 128
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "retailer": "Loblaws",
+      "url": "https://www.loblaws.ca/en/food/pantry/c/28006?page=2",
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/pantry/c/28006?page=3",
-      "status": "ok",
-      "validated": 128
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/pantry/c/28006?page=6",
-      "status": "ok",
-      "validated": 128
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/pantry/condiments/c/28243",
-      "status": "ok",
-      "validated": 56
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/pantry/condiments/c/28243?page=2",
       "status": "unavailable",
-      "detail": "ValueError: Structured product data unavailable"
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/pantry/condiments/c/28243?page=3",
-      "status": "ok",
-      "validated": 52
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/pantry/condiments/c/28243?page=4",
-      "status": "ok",
-      "validated": 56
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/pantry/condiments/c/28243?page=5",
-      "status": "ok",
-      "validated": 48
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/pantry/condiments/c/28243?page=6",
-      "status": "ok",
-      "validated": 48
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/pantry/crackers-cookies/c/28242",
-      "status": "ok",
-      "validated": 54
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/pantry/crackers-cookies/c/28242?page=2",
       "status": "unavailable",
-      "detail": "TimeoutError: The read operation timed out"
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/pantry/crackers-cookies/c/28242?page=3",
-      "status": "ok",
-      "validated": 48
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/pantry/crackers-cookies/c/28242?page=4",
-      "status": "ok",
-      "validated": 48
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/pantry/crackers-cookies/c/28242?page=5",
-      "status": "ok",
-      "validated": 48
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/pantry/crackers-cookies/c/28242?page=6",
-      "status": "ok",
-      "validated": 48
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/pantry/pasta-rice-beans/c/28246",
-      "status": "ok",
-      "validated": 52
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/pantry/pasta-rice-beans/c/28246?page=2",
-      "status": "ok",
-      "validated": 52
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/pantry/pasta-rice-beans/c/28246?page=3",
-      "status": "ok",
-      "validated": 48
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/pantry/pasta-rice-beans/c/28246?page=4",
-      "status": "ok",
-      "validated": 48
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/pantry/pasta-rice-beans/c/28246?page=5",
-      "status": "ok",
-      "validated": 48
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/pantry/pasta-rice-beans/c/28246?page=6",
-      "status": "ok",
-      "validated": 48
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/snacks-chips-candy/c/57025",
-      "status": "ok",
-      "validated": 88
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "retailer": "Loblaws",
+      "url": "https://www.loblaws.ca/en/food/snacks-chips-candy/c/57025?page=2",
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/snacks-chips-candy/c/57025?page=6",
-      "status": "ok",
-      "validated": 88
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/bakery/c/28002",
-      "status": "ok",
-      "validated": 121
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/bakery/c/28002?page=2",
-      "status": "ok",
-      "validated": 80
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/bakery/c/28002?page=3",
-      "status": "ok",
-      "validated": 110
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/bakery/c/28002?page=4",
-      "status": "ok",
-      "validated": 64
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/bakery/c/28002?page=5",
-      "status": "ok",
-      "validated": 55
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/bakery/c/28002?page=6",
-      "status": "ok",
-      "validated": 79
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/dairy-eggs/c/28003",
-      "status": "ok",
-      "validated": 111
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "retailer": "No Frills",
+      "url": "https://www.nofrills.ca/en/food/dairy-eggs/c/28003?page=2",
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/dairy-eggs/c/28003?page=6",
-      "status": "ok",
-      "validated": 77
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/dairy-eggs/cheese/c/28225",
-      "status": "ok",
-      "validated": 54
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/dairy-eggs/cheese/c/28225?page=2",
-      "status": "ok",
-      "validated": 55
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/dairy-eggs/cheese/c/28225?page=3",
-      "status": "ok",
-      "validated": 50
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/dairy-eggs/cheese/c/28225?page=4",
-      "status": "ok",
-      "validated": 50
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/dairy-eggs/cheese/c/28225?page=5",
-      "status": "ok",
-      "validated": 25
-    },
-    {
-      "retailer": "No Frills",
-      "url": "https://www.nofrills.ca/en/food/dairy-eggs/cheese/c/28225?page=6",
       "status": "unavailable",
-      "detail": "ValueError: No validated priced packages on this source page"
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/dairy-eggs/milk-cream/c/28224",
-      "status": "ok",
-      "validated": 56
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/dairy-eggs/milk-cream/c/28224?page=2",
-      "status": "ok",
-      "validated": 48
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/dairy-eggs/milk-cream/c/28224?page=3",
-      "status": "ok",
-      "validated": 48
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/dairy-eggs/milk-cream/c/28224?page=4",
-      "status": "ok",
-      "validated": 46
-    },
-    {
-      "retailer": "No Frills",
-      "url": "https://www.nofrills.ca/en/food/dairy-eggs/milk-cream/c/28224?page=6",
       "status": "unavailable",
-      "detail": "ValueError: No validated priced packages on this source page"
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/dairy-eggs/yogurt/c/28227",
-      "status": "ok",
-      "validated": 55
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/dairy-eggs/yogurt/c/28227?page=2",
-      "status": "ok",
-      "validated": 55
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/dairy-eggs/yogurt/c/28227?page=3",
-      "status": "ok",
-      "validated": 54
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/dairy-eggs/yogurt/c/28227?page=4",
-      "status": "ok",
-      "validated": 55
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/dairy-eggs/yogurt/c/28227?page=5",
-      "status": "ok",
-      "validated": 48
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/dairy-eggs/yogurt/c/28227?page=6",
-      "status": "ok",
-      "validated": 28
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/drinks/c/28004",
-      "status": "ok",
-      "validated": 155
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/drinks/c/28004?page=2",
-      "status": "ok",
-      "validated": 139
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/drinks/c/28004?page=3",
-      "status": "ok",
-      "validated": 138
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/drinks/c/28004?page=4",
-      "status": "ok",
-      "validated": 141
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/drinks/c/28004?page=5",
-      "status": "ok",
-      "validated": 134
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/drinks/c/28004?page=6",
-      "status": "ok",
-      "validated": 107
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/frozen-food/c/28005",
-      "status": "ok",
-      "validated": 153
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/frozen-food/c/28005?page=2",
-      "status": "ok",
-      "validated": 138
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/frozen-food/c/28005?page=3",
-      "status": "ok",
-      "validated": 95
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/frozen-food/c/28005?page=4",
-      "status": "ok",
-      "validated": 98
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/frozen-food/c/28005?page=5",
-      "status": "ok",
-      "validated": 134
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/frozen-food/c/28005?page=6",
-      "status": "ok",
-      "validated": 137
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/pantry/baking-essentials/c/28186",
-      "status": "ok",
-      "validated": 53
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/pantry/baking-essentials/c/28186?page=2",
-      "status": "ok",
-      "validated": 48
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/pantry/baking-essentials/c/28186?page=3",
-      "status": "ok",
-      "validated": 48
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/pantry/baking-essentials/c/28186?page=4",
-      "status": "ok",
-      "validated": 48
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/pantry/baking-essentials/c/28186?page=5",
-      "status": "ok",
-      "validated": 48
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/pantry/baking-essentials/c/28186?page=6",
       "status": "unavailable",
-      "detail": "ValueError: Structured product data unavailable"
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/pantry/c/28006",
-      "status": "ok",
-      "validated": 81
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "retailer": "No Frills",
+      "url": "https://www.nofrills.ca/en/food/pantry/c/28006?page=2",
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/pantry/c/28006?page=6",
-      "status": "ok",
-      "validated": 81
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/pantry/cereal-breakfast/c/28183",
-      "status": "ok",
-      "validated": 53
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/pantry/cereal-breakfast/c/28183?page=2",
-      "status": "ok",
-      "validated": 53
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/pantry/cereal-breakfast/c/28183?page=3",
-      "status": "ok",
-      "validated": 53
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/pantry/cereal-breakfast/c/28183?page=4",
-      "status": "ok",
-      "validated": 56
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/pantry/cereal-breakfast/c/28183?page=5",
-      "status": "ok",
-      "validated": 42
-    },
-    {
-      "retailer": "No Frills",
-      "url": "https://www.nofrills.ca/en/food/pantry/cereal-breakfast/c/28183?page=6",
       "status": "unavailable",
-      "detail": "ValueError: No validated priced packages on this source page"
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/pantry/condiments/c/28243",
-      "status": "ok",
-      "validated": 56
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/pantry/condiments/c/28243?page=2",
-      "status": "ok",
-      "validated": 54
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/pantry/condiments/c/28243?page=3",
-      "status": "ok",
-      "validated": 51
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/pantry/condiments/c/28243?page=4",
-      "status": "ok",
-      "validated": 55
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/pantry/condiments/c/28243?page=5",
-      "status": "ok",
-      "validated": 48
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/pantry/condiments/c/28243?page=6",
       "status": "unavailable",
-      "detail": "TimeoutError: The read operation timed out"
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/pantry/crackers-cookies/c/28242",
-      "status": "ok",
-      "validated": 54
-    },
-    {
-      "retailer": "No Frills",
-      "url": "https://www.nofrills.ca/en/food/pantry/crackers-cookies/c/28242?page=2",
       "status": "unavailable",
-      "detail": "TimeoutError: The read operation timed out"
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
     }
   ]
 }
