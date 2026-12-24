@@ -1,12 +1,12 @@
 {
-  "started_at": "2026-12-23T19:00:09.313608+00:00",
-  "completed_at": "2026-12-23T19:01:12.497081+00:00",
+  "started_at": "2026-12-24T18:44:39.505511+00:00",
+  "completed_at": "2026-12-24T18:45:39.447550+00:00",
   "added": 100,
-  "duplicates_updated": 4830,
+  "duplicates_updated": 4923,
   "conflicts_skipped": 81,
-  "products": 10428,
-  "observations": 14096,
-  "validated_observations": 5322,
+  "products": 10528,
+  "observations": 14196,
+  "validated_observations": 5320,
   "sources": [
     {
       "retailer": "Giant Tiger",
@@ -36,7 +36,7 @@
       "retailer": "Giant Tiger",
       "url": "https://www.gianttiger.com/collections/frozen/products.json?limit=250&page=5",
       "status": "ok",
-      "validated": 50
+      "validated": 48
     },
     {
       "retailer": "Giant Tiger",
@@ -78,13 +78,13 @@
       "retailer": "Giant Tiger",
       "url": "https://www.gianttiger.com/collections/grocery/products.json?limit=250&page=7",
       "status": "ok",
-      "validated": 247
+      "validated": 248
     },
     {
       "retailer": "Giant Tiger",
       "url": "https://www.gianttiger.com/collections/grocery/products.json?limit=250&page=8",
       "status": "ok",
-      "validated": 246
+      "validated": 245
     },
     {
       "retailer": "Giant Tiger",
@@ -132,7 +132,7 @@
       "retailer": "Giant Tiger",
       "url": "https://www.gianttiger.com/collections/pantry/products.json?limit=250&page=7",
       "status": "ok",
-      "validated": 246
+      "validated": 245
     },
     {
       "retailer": "Giant Tiger",
@@ -430,7 +430,7 @@
     },
     {
       "retailer": "Loblaws",
-      "url": "https://www.loblaws.ca/en/food/frozen-food/c/28005?page=2",
+      "url": "https://www.loblaws.ca/en/food/frozen-food/c/28005?page=3",
       "status": "unavailable",
       "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
@@ -479,12 +479,6 @@
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/pantry/c/28006",
-      "status": "unavailable",
-      "detail": "HTTPError: HTTP Error 403: Forbidden"
-    },
-    {
-      "retailer": "Loblaws",
-      "url": "https://www.loblaws.ca/en/food/pantry/c/28006?page=2",
       "status": "unavailable",
       "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
@@ -616,7 +610,7 @@
     },
     {
       "retailer": "Loblaws",
-      "url": "https://www.loblaws.ca/en/food/snacks-chips-candy/c/57025?page=2",
+      "url": "https://www.loblaws.ca/en/food/snacks-chips-candy/c/57025?page=3",
       "status": "unavailable",
       "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
@@ -670,7 +664,7 @@
     },
     {
       "retailer": "No Frills",
-      "url": "https://www.nofrills.ca/en/food/dairy-eggs/c/28003?page=2",
+      "url": "https://www.nofrills.ca/en/food/dairy-eggs/c/28003?page=3",
       "status": "unavailable",
       "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
@@ -886,7 +880,7 @@
     },
     {
       "retailer": "No Frills",
-      "url": "https://www.nofrills.ca/en/food/pantry/c/28006?page=2",
+      "url": "https://www.nofrills.ca/en/food/pantry/c/28006?page=3",
       "status": "unavailable",
       "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
@@ -965,6 +959,12 @@
     {
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/pantry/crackers-cookies/c/28242",
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "retailer": "No Frills",
+      "url": "https://www.nofrills.ca/en/food/pantry/crackers-cookies/c/28242?page=2",
       "status": "unavailable",
       "detail": "HTTPError: HTTP Error 403: Forbidden"
     }
