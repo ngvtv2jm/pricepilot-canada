@@ -1,12 +1,12 @@
 {
-  "started_at": "2026-12-27T18:04:07.004317+00:00",
-  "completed_at": "2026-12-27T18:05:07.936438+00:00",
-  "added": 18,
-  "duplicates_updated": 5220,
+  "started_at": "2026-12-28T22:27:41.592359+00:00",
+  "completed_at": "2026-12-28T22:28:47.135718+00:00",
+  "added": 3,
+  "duplicates_updated": 5234,
   "conflicts_skipped": 81,
-  "products": 10915,
-  "observations": 14633,
-  "validated_observations": 5319,
+  "products": 10918,
+  "observations": 14636,
+  "validated_observations": 5318,
   "sources": [
     {
       "retailer": "Giant Tiger",
@@ -40,7 +40,7 @@
     },
     {
       "retailer": "Giant Tiger",
-      "url": "https://www.gianttiger.com/collections/frozen/products.json?limit=250&page=8",
+      "url": "https://www.gianttiger.com/collections/frozen/products.json?limit=250&page=9",
       "status": "unavailable",
       "detail": "ValueError: No validated priced packages on this source page"
     },
@@ -90,13 +90,13 @@
       "retailer": "Giant Tiger",
       "url": "https://www.gianttiger.com/collections/grocery/products.json?limit=250&page=8",
       "status": "ok",
-      "validated": 245
+      "validated": 246
     },
     {
       "retailer": "Giant Tiger",
       "url": "https://www.gianttiger.com/collections/grocery/products.json?limit=250&page=9",
       "status": "ok",
-      "validated": 247
+      "validated": 246
     },
     {
       "retailer": "Giant Tiger",
@@ -142,7 +142,7 @@
     },
     {
       "retailer": "Giant Tiger",
-      "url": "https://www.gianttiger.com/collections/pantry/products.json?limit=250&page=8",
+      "url": "https://www.gianttiger.com/collections/pantry/products.json?limit=250&page=9",
       "status": "unavailable",
       "detail": "ValueError: No validated priced packages on this source page"
     },
@@ -180,13 +180,13 @@
       "retailer": "Giant Tiger",
       "url": "https://www.gianttiger.com/collections/snacks-and-drinks/products.json?limit=250&page=6",
       "status": "ok",
-      "validated": 245
+      "validated": 244
     },
     {
       "retailer": "Giant Tiger",
       "url": "https://www.gianttiger.com/collections/snacks-and-drinks/products.json?limit=250&page=7",
       "status": "ok",
-      "validated": 246
+      "validated": 247
     },
     {
       "retailer": "Giant Tiger",
@@ -364,12 +364,6 @@
     },
     {
       "retailer": "Loblaws",
-      "url": "https://www.loblaws.ca/en/food/dairy-eggs/milk-cream/c/28224?page=6",
-      "status": "unavailable",
-      "detail": "HTTPError: HTTP Error 403: Forbidden"
-    },
-    {
-      "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/dairy-eggs/yogurt/c/28227",
       "status": "unavailable",
       "detail": "HTTPError: HTTP Error 403: Forbidden"
@@ -448,6 +442,12 @@
     },
     {
       "retailer": "Loblaws",
+      "url": "https://www.loblaws.ca/en/food/frozen-food/c/28005?page=2",
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/frozen-food/c/28005?page=6",
       "status": "unavailable",
       "detail": "HTTPError: HTTP Error 403: Forbidden"
@@ -491,6 +491,12 @@
     {
       "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/pantry/c/28006",
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "retailer": "Loblaws",
+      "url": "https://www.loblaws.ca/en/food/pantry/c/28006?page=2",
       "status": "unavailable",
       "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
@@ -622,6 +628,12 @@
     },
     {
       "retailer": "Loblaws",
+      "url": "https://www.loblaws.ca/en/food/snacks-chips-candy/c/57025?page=2",
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "retailer": "Loblaws",
       "url": "https://www.loblaws.ca/en/food/snacks-chips-candy/c/57025?page=6",
       "status": "unavailable",
       "detail": "HTTPError: HTTP Error 403: Forbidden"
@@ -670,6 +682,12 @@
     },
     {
       "retailer": "No Frills",
+      "url": "https://www.nofrills.ca/en/food/dairy-eggs/c/28003?page=2",
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/dairy-eggs/c/28003?page=6",
       "status": "unavailable",
       "detail": "HTTPError: HTTP Error 403: Forbidden"
@@ -706,12 +724,6 @@
     },
     {
       "retailer": "No Frills",
-      "url": "https://www.nofrills.ca/en/food/dairy-eggs/cheese/c/28225?page=6",
-      "status": "unavailable",
-      "detail": "HTTPError: HTTP Error 403: Forbidden"
-    },
-    {
-      "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/dairy-eggs/milk-cream/c/28224",
       "status": "unavailable",
       "detail": "HTTPError: HTTP Error 403: Forbidden"
@@ -731,12 +743,6 @@
     {
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/dairy-eggs/milk-cream/c/28224?page=4",
-      "status": "unavailable",
-      "detail": "HTTPError: HTTP Error 403: Forbidden"
-    },
-    {
-      "retailer": "No Frills",
-      "url": "https://www.nofrills.ca/en/food/dairy-eggs/milk-cream/c/28224?page=6",
       "status": "unavailable",
       "detail": "HTTPError: HTTP Error 403: Forbidden"
     },
@@ -892,6 +898,12 @@
     },
     {
       "retailer": "No Frills",
+      "url": "https://www.nofrills.ca/en/food/pantry/c/28006?page=2",
+      "status": "unavailable",
+      "detail": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/pantry/c/28006?page=6",
       "status": "unavailable",
       "detail": "HTTPError: HTTP Error 403: Forbidden"
@@ -928,12 +940,6 @@
     },
     {
       "retailer": "No Frills",
-      "url": "https://www.nofrills.ca/en/food/pantry/cereal-breakfast/c/28183?page=6",
-      "status": "unavailable",
-      "detail": "HTTPError: HTTP Error 403: Forbidden"
-    },
-    {
-      "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/pantry/condiments/c/28243",
       "status": "unavailable",
       "detail": "HTTPError: HTTP Error 403: Forbidden"
@@ -959,12 +965,6 @@
     {
       "retailer": "No Frills",
       "url": "https://www.nofrills.ca/en/food/pantry/condiments/c/28243?page=5",
-      "status": "unavailable",
-      "detail": "HTTPError: HTTP Error 403: Forbidden"
-    },
-    {
-      "retailer": "No Frills",
-      "url": "https://www.nofrills.ca/en/food/pantry/condiments/c/28243?page=6",
       "status": "unavailable",
       "detail": "HTTPError: HTTP Error 403: Forbidden"
     }
