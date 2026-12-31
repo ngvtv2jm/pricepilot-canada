@@ -1,10 +1,10 @@
 {
-  "started_at": "2026-12-30T23:31:57.770605+00:00",
-  "completed_at": "2026-12-30T23:34:46.042109+00:00",
+  "started_at": "2026-12-31T19:50:25.038468+00:00",
+  "completed_at": "2026-12-31T19:53:09.785729+00:00",
   "total": 1800,
-  "verified": 1387,
-  "changed": 164,
-  "unverified": 413,
+  "verified": 1360,
+  "changed": 243,
+  "unverified": 440,
   "unverified_products": [
     {
       "name": "Instant Oatmeal 3-Flavour Variety Family Size, 18 packets",
@@ -1148,10 +1148,45 @@
       "check_status": "needs_review"
     },
     {
-      "name": "Santosh Naan Plain, 5-Pack",
+      "name": "Ciabatta Sourdough Baguette",
       "retailer": "No Frills",
-      "retailer_sku": "21671462_EA",
-      "observed_at": "2026-12-28T22:27:54.909583+00:00",
+      "retailer_sku": "21752789_EA",
+      "observed_at": "2026-12-30T23:32:21.352766+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Ciabatta Sourdough Pull-Aparts",
+      "retailer": "No Frills",
+      "retailer_sku": "21753026_EA",
+      "observed_at": "2026-12-30T23:32:21.352766+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Garlic Parmesan Sourdough Pull-Aparts",
+      "retailer": "No Frills",
+      "retailer_sku": "21753071_EA",
+      "observed_at": "2026-12-30T23:32:21.352766+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Green Olive Sourdough Focaccia",
+      "retailer": "No Frills",
+      "retailer_sku": "21753048_EA",
+      "observed_at": "2026-12-30T23:32:21.352766+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Parmesan and Caramelized Onion Sourdough Focaccia",
+      "retailer": "No Frills",
+      "retailer_sku": "21753067_EA",
+      "observed_at": "2026-12-30T23:32:21.352766+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Rosemary Sea Salt Sourdough Focaccia",
+      "retailer": "No Frills",
+      "retailer_sku": "21752897_EA",
+      "observed_at": "2026-12-30T23:32:21.352766+00:00",
       "check_status": "needs_review"
     },
     {
@@ -1253,48 +1288,6 @@
       "check_status": "needs_review"
     },
     {
-      "name": "Artificial Vanilla Extract",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "20188513_EA",
-      "observed_at": "2026-12-26T17:40:52.371302+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "French Vanilla Ext Imitatn",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "20811296001_EA",
-      "observed_at": "2026-12-26T17:40:52.371302+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Artificial Vanilla Extract",
-      "retailer": "No Frills",
-      "retailer_sku": "20188513_EA",
-      "observed_at": "2026-12-26T17:40:57.011408+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "French Vanilla Ext Imitatn",
-      "retailer": "No Frills",
-      "retailer_sku": "20811296001_EA",
-      "observed_at": "2026-12-26T17:40:57.011408+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Artificial Vanilla Extract",
-      "retailer": "Loblaws",
-      "retailer_sku": "20188513_EA",
-      "observed_at": "2026-12-26T17:41:00.326290+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "French Vanilla Ext Imitatn",
-      "retailer": "Loblaws",
-      "retailer_sku": "20811296001_EA",
-      "observed_at": "2026-12-26T17:41:00.326290+00:00",
-      "check_status": "needs_review"
-    },
-    {
       "name": "Brown Gravy Mix Less Salt",
       "retailer": "Real Canadian Superstore",
       "retailer_sku": "20302816005_EA",
@@ -1309,10 +1302,31 @@
       "check_status": "needs_review"
     },
     {
+      "name": "Condiment Pack",
+      "retailer": "Real Canadian Superstore",
+      "retailer_sku": "20552158_EA",
+      "observed_at": "2026-12-30T23:32:41.497312+00:00",
+      "check_status": "needs_review"
+    },
+    {
       "name": "Real Mayonnaise",
       "retailer": "Real Canadian Superstore",
       "retailer_sku": "20618579001_EA",
       "observed_at": "2026-11-06T19:24:52.784003+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Balsamic Salad Dressing",
+      "retailer": "Real Canadian Superstore",
+      "retailer_sku": "21584146_EA",
+      "observed_at": "2026-12-30T23:32:41.497312+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Creamy Cucumber Salad Dressing",
+      "retailer": "Real Canadian Superstore",
+      "retailer_sku": "21584558_EA",
+      "observed_at": "2026-12-30T23:32:41.497312+00:00",
       "check_status": "needs_review"
     },
     {
@@ -1334,6 +1348,13 @@
       "retailer": "No Frills",
       "retailer_sku": "20695762002_EA",
       "observed_at": "2026-11-13T19:41:38.960088+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Condiment Pack",
+      "retailer": "No Frills",
+      "retailer_sku": "20552158_EA",
+      "observed_at": "2026-12-30T23:32:42.380248+00:00",
       "check_status": "needs_review"
     },
     {
@@ -1362,6 +1383,13 @@
       "retailer": "Loblaws",
       "retailer_sku": "20695762002_EA",
       "observed_at": "2026-11-13T19:41:48.022356+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Condiment Pack",
+      "retailer": "Loblaws",
+      "retailer_sku": "20552158_EA",
+      "observed_at": "2026-12-30T23:32:42.432264+00:00",
       "check_status": "needs_review"
     },
     {
@@ -1596,13 +1624,6 @@
       "check_status": "needs_review"
     },
     {
-      "name": "Cola",
-      "retailer": "No Frills",
-      "retailer_sku": "20296926002_EA",
-      "observed_at": "2026-12-28T22:29:04.469811+00:00",
-      "check_status": "needs_review"
-    },
-    {
       "name": "Cola Zero Sugar Bottle",
       "retailer": "Loblaws",
       "retailer_sku": "20827604_EA",
@@ -1677,6 +1698,139 @@
       "retailer": "Loblaws",
       "retailer_sku": "21529907_EA",
       "observed_at": "2026-12-16T05:57:50.859334+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Thin Crust Cheese Pizza",
+      "retailer": "Real Canadian Superstore",
+      "retailer_sku": "21541429_EA",
+      "observed_at": "2026-12-30T23:33:24.821623+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Thin Crust Pepperoni Pizza",
+      "retailer": "Real Canadian Superstore",
+      "retailer_sku": "21541441_EA",
+      "observed_at": "2026-12-30T23:33:24.821623+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Hand-Tossed Made-in-Italy Margherita Pizza",
+      "retailer": "Real Canadian Superstore",
+      "retailer_sku": "21531415_EA",
+      "observed_at": "2026-12-30T23:33:24.821623+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Bacon and Onion Focaccia ",
+      "retailer": "Real Canadian Superstore",
+      "retailer_sku": "21471809_EA",
+      "observed_at": "2026-12-30T23:33:24.821623+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Basil and Spinach Pesto Focaccia",
+      "retailer": "Real Canadian Superstore",
+      "retailer_sku": "21471855_EA",
+      "observed_at": "2026-12-30T23:33:24.821623+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Cherry Tomato and Arugula Flatbread",
+      "retailer": "Real Canadian Superstore",
+      "retailer_sku": "21013450_EA",
+      "observed_at": "2026-12-30T23:33:24.821623+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Chicken, Bacon, and Caramelized Onion Flatbread",
+      "retailer": "Real Canadian Superstore",
+      "retailer_sku": "21013452_EA",
+      "observed_at": "2026-12-30T23:33:24.821623+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Sweet with Heat Pepperoni Flatbread",
+      "retailer": "Real Canadian Superstore",
+      "retailer_sku": "21305188_EA",
+      "observed_at": "2026-12-30T23:33:24.821623+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Wood Fired Pepperoni Pizza ",
+      "retailer": "Real Canadian Superstore",
+      "retailer_sku": "21540352_EA",
+      "observed_at": "2026-12-30T23:33:24.821623+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Scoop Shop Santa's Milk and Cookies Ice Cream",
+      "retailer": "No Frills",
+      "retailer_sku": "21688217_EA",
+      "observed_at": "2026-12-30T23:33:27.467820+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Thin Crust Cheese Pizza",
+      "retailer": "Loblaws",
+      "retailer_sku": "21541429_EA",
+      "observed_at": "2026-12-30T23:33:29.075246+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Thin Crust Pepperoni Pizza",
+      "retailer": "Loblaws",
+      "retailer_sku": "21541441_EA",
+      "observed_at": "2026-12-30T23:33:29.075246+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Hand-Tossed Made-in-Italy Margherita Pizza",
+      "retailer": "Loblaws",
+      "retailer_sku": "21531415_EA",
+      "observed_at": "2026-12-30T23:33:29.075246+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Bacon and Onion Focaccia ",
+      "retailer": "Loblaws",
+      "retailer_sku": "21471809_EA",
+      "observed_at": "2026-12-30T23:33:29.075246+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Basil and Spinach Pesto Focaccia",
+      "retailer": "Loblaws",
+      "retailer_sku": "21471855_EA",
+      "observed_at": "2026-12-30T23:33:29.075246+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Cherry Tomato and Arugula Flatbread",
+      "retailer": "Loblaws",
+      "retailer_sku": "21013450_EA",
+      "observed_at": "2026-12-30T23:33:29.075246+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Chicken, Bacon, and Caramelized Onion Flatbread",
+      "retailer": "Loblaws",
+      "retailer_sku": "21013452_EA",
+      "observed_at": "2026-12-30T23:33:29.075246+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Sweet with Heat Pepperoni Flatbread",
+      "retailer": "Loblaws",
+      "retailer_sku": "21305188_EA",
+      "observed_at": "2026-12-30T23:33:29.075246+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Wood Fired Pepperoni Pizza ",
+      "retailer": "Loblaws",
+      "retailer_sku": "21540352_EA",
+      "observed_at": "2026-12-30T23:33:29.075246+00:00",
       "check_status": "needs_review"
     },
     {
@@ -2758,6 +2912,34 @@
       "check_status": "needs_review"
     },
     {
+      "name": "Whole Wheat Lebanese-Style Pita Bread",
+      "retailer": "Real Canadian Superstore",
+      "retailer_sku": "21509333_EA",
+      "observed_at": "2026-12-30T23:33:58.395110+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "100% Pure Maple Syrup (Amber)",
+      "retailer": "Real Canadian Superstore",
+      "retailer_sku": "20049221_EA",
+      "observed_at": "2026-12-30T23:33:58.395110+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Whole Wheat Lebanese-Style Pita Bread",
+      "retailer": "Loblaws",
+      "retailer_sku": "21509333_EA",
+      "observed_at": "2026-12-30T23:33:59.151250+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "100% Pure Maple Syrup (Amber)",
+      "retailer": "Loblaws",
+      "retailer_sku": "20049221_EA",
+      "observed_at": "2026-12-30T23:33:59.151250+00:00",
+      "check_status": "needs_review"
+    },
+    {
       "name": "Original Balkan Style Plain Yogurt 2%",
       "retailer": "Real Canadian Superstore",
       "retailer_sku": "20170533001_EA",
@@ -2881,6 +3063,13 @@
       "retailer": "Loblaws",
       "retailer_sku": "21353874_EA",
       "observed_at": "2026-12-11T05:54:36.092328+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Milk Chocolate Covered Almonds",
+      "retailer": "No Frills",
+      "retailer_sku": "21735107_EA",
+      "observed_at": "2026-12-30T23:34:26.874962+00:00",
       "check_status": "needs_review"
     },
     {
