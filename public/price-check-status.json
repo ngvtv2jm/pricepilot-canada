@@ -1,10 +1,10 @@
 {
-  "started_at": "2026-12-31T19:50:25.038468+00:00",
-  "completed_at": "2026-12-31T19:53:09.785729+00:00",
+  "started_at": "2027-01-01T19:51:52.267978+00:00",
+  "completed_at": "2027-01-01T19:54:34.739032+00:00",
   "total": 1800,
-  "verified": 1360,
-  "changed": 243,
-  "unverified": 440,
+  "verified": 1271,
+  "changed": 147,
+  "unverified": 529,
   "unverified_products": [
     {
       "name": "Instant Oatmeal 3-Flavour Variety Family Size, 18 packets",
@@ -305,6 +305,20 @@
       "retailer": "Real Canadian Superstore",
       "retailer_sku": "20316543002_EA",
       "observed_at": "2026-11-17T20:54:53.834158+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Margarine with Olive Oil",
+      "retailer": "Real Canadian Superstore",
+      "retailer_sku": "20604430_EA",
+      "observed_at": "2026-12-31T19:50:37.727071+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Original Margarine",
+      "retailer": "Real Canadian Superstore",
+      "retailer_sku": "20604565_EA",
+      "observed_at": "2026-12-31T19:50:37.727071+00:00",
       "check_status": "needs_review"
     },
     {
@@ -994,6 +1008,20 @@
       "check_status": "needs_review"
     },
     {
+      "name": "Margarine with Olive Oil",
+      "retailer": "Loblaws",
+      "retailer_sku": "20604430_EA",
+      "observed_at": "2026-12-31T19:50:40.727946+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Original Margarine",
+      "retailer": "Loblaws",
+      "retailer_sku": "20604565_EA",
+      "observed_at": "2026-12-31T19:50:40.727946+00:00",
+      "check_status": "needs_review"
+    },
+    {
       "name": "Chocolatey Chip Cookie Dough, Ready to Bake",
       "retailer": "Loblaws",
       "retailer_sku": "20318034001_EA",
@@ -1064,6 +1092,62 @@
       "check_status": "needs_review"
     },
     {
+      "name": "All-Butter Chocolate Chip Brioche Loaf",
+      "retailer": "Real Canadian Superstore",
+      "retailer_sku": "21607172_EA",
+      "observed_at": "2026-12-31T19:50:43.904178+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "All-Butter Chocolate-Filled Croissants",
+      "retailer": "Real Canadian Superstore",
+      "retailer_sku": "21545086_EA",
+      "observed_at": "2026-12-31T19:50:43.904178+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "All-Butter Croissants",
+      "retailer": "Real Canadian Superstore",
+      "retailer_sku": "21545111_EA",
+      "observed_at": "2026-12-31T19:50:43.904178+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "All-Butter Raspberry-Filled Croissants",
+      "retailer": "Real Canadian Superstore",
+      "retailer_sku": "21545122_EA",
+      "observed_at": "2026-12-31T19:50:43.904178+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Banana Chocolate Chip Protein Muffins",
+      "retailer": "Real Canadian Superstore",
+      "retailer_sku": "21739396_EA",
+      "observed_at": "2026-12-31T19:50:43.904178+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Basque Northern Spanish-Style Cheesecake",
+      "retailer": "Real Canadian Superstore",
+      "retailer_sku": "21609491_EA",
+      "observed_at": "2026-12-31T19:50:43.904178+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Blueberry Protein Muffins",
+      "retailer": "Real Canadian Superstore",
+      "retailer_sku": "21739320_EA",
+      "observed_at": "2026-12-31T19:50:43.904178+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Brioche Mini Rolls",
+      "retailer": "Real Canadian Superstore",
+      "retailer_sku": "21410779_EA",
+      "observed_at": "2026-12-31T19:50:43.904178+00:00",
+      "check_status": "needs_review"
+    },
+    {
       "name": "Brioche Sesame Buns",
       "retailer": "Real Canadian Superstore",
       "retailer_sku": "21576538_EA",
@@ -1071,10 +1155,59 @@
       "check_status": "needs_review"
     },
     {
-      "name": "Burrito Tortillas",
+      "name": "Cherry-Topped New York-Style Cheesecake",
       "retailer": "Real Canadian Superstore",
-      "retailer_sku": "21687355_EA",
-      "observed_at": "2026-11-19T20:36:30.646364+00:00",
+      "retailer_sku": "20147627_EA",
+      "observed_at": "2026-12-31T19:50:43.904178+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Chocolate Northern Spanish-Style Basque Cheesecake",
+      "retailer": "Real Canadian Superstore",
+      "retailer_sku": "21687935_EA",
+      "observed_at": "2026-12-31T19:50:43.904178+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Ciabatta Sourdough Pull-Aparts",
+      "retailer": "Real Canadian Superstore",
+      "retailer_sku": "21753026_EA",
+      "observed_at": "2026-12-31T19:50:43.904178+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Double Decker New York-Style Cheesecake",
+      "retailer": "Real Canadian Superstore",
+      "retailer_sku": "20287738_EA",
+      "observed_at": "2026-12-31T19:50:43.904178+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Garlic Parmesan Sourdough Pull-Aparts",
+      "retailer": "Real Canadian Superstore",
+      "retailer_sku": "21753071_EA",
+      "observed_at": "2026-12-31T19:50:43.904178+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Green Olive Sourdough Focaccia",
+      "retailer": "Real Canadian Superstore",
+      "retailer_sku": "21753048_EA",
+      "observed_at": "2026-12-31T19:50:43.904178+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Meringue Nests",
+      "retailer": "Real Canadian Superstore",
+      "retailer_sku": "21572454_EA",
+      "observed_at": "2026-12-31T19:50:43.904178+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Original New York-Style Cheesecake",
+      "retailer": "Real Canadian Superstore",
+      "retailer_sku": "20318102_EA",
+      "observed_at": "2026-12-31T19:50:43.904178+00:00",
       "check_status": "needs_review"
     },
     {
@@ -1085,17 +1218,31 @@
       "check_status": "needs_review"
     },
     {
-      "name": "Protein Tortillas",
+      "name": "Our Ultimate Butter-Tart Pie with Canadian Cranberries",
       "retailer": "Real Canadian Superstore",
-      "retailer_sku": "21447518_EA",
-      "observed_at": "2026-11-07T17:45:49.130884+00:00",
+      "retailer_sku": "21747382_EA",
+      "observed_at": "2026-12-31T19:50:43.904178+00:00",
       "check_status": "needs_review"
     },
     {
-      "name": "Spinach Tortillas",
+      "name": "Parmesan and Caramelized Onion Sourdough Focaccia",
       "retailer": "Real Canadian Superstore",
-      "retailer_sku": "21686978_EA",
-      "observed_at": "2026-11-19T20:36:30.646364+00:00",
+      "retailer_sku": "21753067_EA",
+      "observed_at": "2026-12-31T19:50:43.904178+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Portuguese Custard Tarts",
+      "retailer": "Real Canadian Superstore",
+      "retailer_sku": "21686419_EA",
+      "observed_at": "2026-12-31T19:50:43.904178+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Rosemary Sea Salt Sourdough Focaccia",
+      "retailer": "Real Canadian Superstore",
+      "retailer_sku": "21752897_EA",
+      "observed_at": "2026-12-31T19:50:43.904178+00:00",
       "check_status": "needs_review"
     },
     {
@@ -1134,17 +1281,66 @@
       "check_status": "needs_review"
     },
     {
-      "name": "Naan Garlic",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "21671463_EA",
-      "observed_at": "2026-11-07T17:45:49.130884+00:00",
+      "name": "All-Butter Chocolate Chip Brioche Loaf",
+      "retailer": "No Frills",
+      "retailer_sku": "21607172_EA",
+      "observed_at": "2026-12-31T19:50:45.950987+00:00",
       "check_status": "needs_review"
     },
     {
-      "name": "Santosh Naan Plain, 5-Pack",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "21671462_EA",
-      "observed_at": "2026-11-07T17:45:49.130884+00:00",
+      "name": "All-Butter Chocolate-Filled Croissants",
+      "retailer": "No Frills",
+      "retailer_sku": "21545086_EA",
+      "observed_at": "2026-12-31T19:50:45.950987+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "All-Butter Croissants",
+      "retailer": "No Frills",
+      "retailer_sku": "21545111_EA",
+      "observed_at": "2026-12-31T19:50:45.950987+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "All-Butter Raspberry-Filled Croissants",
+      "retailer": "No Frills",
+      "retailer_sku": "21545122_EA",
+      "observed_at": "2026-12-31T19:50:45.950987+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Banana Chocolate Chip Protein Muffins",
+      "retailer": "No Frills",
+      "retailer_sku": "21739396_EA",
+      "observed_at": "2026-12-31T19:50:45.950987+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Basque Northern Spanish-Style Cheesecake",
+      "retailer": "No Frills",
+      "retailer_sku": "21609491_EA",
+      "observed_at": "2026-12-31T19:50:45.950987+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Blueberry Protein Muffins",
+      "retailer": "No Frills",
+      "retailer_sku": "21739320_EA",
+      "observed_at": "2026-12-31T19:50:45.950987+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Cherry-Topped New York-Style Cheesecake",
+      "retailer": "No Frills",
+      "retailer_sku": "20147627_EA",
+      "observed_at": "2026-12-31T19:50:45.950987+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Chocolate Northern Spanish-Style Basque Cheesecake",
+      "retailer": "No Frills",
+      "retailer_sku": "21687935_EA",
+      "observed_at": "2026-12-31T19:50:45.950987+00:00",
       "check_status": "needs_review"
     },
     {
@@ -1162,6 +1358,13 @@
       "check_status": "needs_review"
     },
     {
+      "name": "Double Decker New York-Style Cheesecake",
+      "retailer": "No Frills",
+      "retailer_sku": "20287738_EA",
+      "observed_at": "2026-12-31T19:50:45.950987+00:00",
+      "check_status": "needs_review"
+    },
+    {
       "name": "Garlic Parmesan Sourdough Pull-Aparts",
       "retailer": "No Frills",
       "retailer_sku": "21753071_EA",
@@ -1176,6 +1379,27 @@
       "check_status": "needs_review"
     },
     {
+      "name": "Meringue Nests",
+      "retailer": "No Frills",
+      "retailer_sku": "21572454_EA",
+      "observed_at": "2026-12-31T19:50:45.950987+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Original New York-Style Cheesecake",
+      "retailer": "No Frills",
+      "retailer_sku": "20318102_EA",
+      "observed_at": "2026-12-31T19:50:45.950987+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Our Ultimate Butter-Tart Pie with Canadian Cranberries",
+      "retailer": "No Frills",
+      "retailer_sku": "21747382_EA",
+      "observed_at": "2026-12-31T19:50:45.950987+00:00",
+      "check_status": "needs_review"
+    },
+    {
       "name": "Parmesan and Caramelized Onion Sourdough Focaccia",
       "retailer": "No Frills",
       "retailer_sku": "21753067_EA",
@@ -1183,10 +1407,45 @@
       "check_status": "needs_review"
     },
     {
+      "name": "Portuguese Custard Tarts",
+      "retailer": "No Frills",
+      "retailer_sku": "21686419_EA",
+      "observed_at": "2026-12-31T19:50:45.950987+00:00",
+      "check_status": "needs_review"
+    },
+    {
       "name": "Rosemary Sea Salt Sourdough Focaccia",
       "retailer": "No Frills",
       "retailer_sku": "21752897_EA",
       "observed_at": "2026-12-30T23:32:21.352766+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Sticky Toffee Pudding",
+      "retailer": "No Frills",
+      "retailer_sku": "21714939_EA",
+      "observed_at": "2026-12-31T19:50:45.950987+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "The Decadent® Chocolate Chip Muffins",
+      "retailer": "No Frills",
+      "retailer_sku": "21717326_EA",
+      "observed_at": "2026-12-31T19:50:45.950987+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "The Decadent® Double Chocolate Muffins",
+      "retailer": "No Frills",
+      "retailer_sku": "21717562_EA",
+      "observed_at": "2026-12-31T19:50:45.950987+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Wild Blueberry-Topped New York-Style Cheesecake",
+      "retailer": "No Frills",
+      "retailer_sku": "20305400_EA",
+      "observed_at": "2026-12-31T19:50:45.950987+00:00",
       "check_status": "needs_review"
     },
     {
@@ -1204,6 +1463,62 @@
       "check_status": "needs_review"
     },
     {
+      "name": "All-Butter Chocolate Chip Brioche Loaf",
+      "retailer": "Loblaws",
+      "retailer_sku": "21607172_EA",
+      "observed_at": "2026-12-31T19:50:47.400251+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "All-Butter Chocolate-Filled Croissants",
+      "retailer": "Loblaws",
+      "retailer_sku": "21545086_EA",
+      "observed_at": "2026-12-31T19:50:47.400251+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "All-Butter Croissants",
+      "retailer": "Loblaws",
+      "retailer_sku": "21545111_EA",
+      "observed_at": "2026-12-31T19:50:47.400251+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "All-Butter Raspberry-Filled Croissants",
+      "retailer": "Loblaws",
+      "retailer_sku": "21545122_EA",
+      "observed_at": "2026-12-31T19:50:47.400251+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Banana Chocolate Chip Protein Muffins",
+      "retailer": "Loblaws",
+      "retailer_sku": "21739396_EA",
+      "observed_at": "2026-12-31T19:50:47.400251+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Basque Northern Spanish-Style Cheesecake",
+      "retailer": "Loblaws",
+      "retailer_sku": "21609491_EA",
+      "observed_at": "2026-12-31T19:50:47.400251+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Blueberry Protein Muffins",
+      "retailer": "Loblaws",
+      "retailer_sku": "21739320_EA",
+      "observed_at": "2026-12-31T19:50:47.400251+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Brioche Mini Rolls",
+      "retailer": "Loblaws",
+      "retailer_sku": "21410779_EA",
+      "observed_at": "2026-12-31T19:50:47.400251+00:00",
+      "check_status": "needs_review"
+    },
+    {
       "name": "Brioche Sesame Buns",
       "retailer": "Loblaws",
       "retailer_sku": "21576538_EA",
@@ -1211,10 +1526,59 @@
       "check_status": "needs_review"
     },
     {
-      "name": "Burrito Tortillas",
+      "name": "Cherry-Topped New York-Style Cheesecake",
       "retailer": "Loblaws",
-      "retailer_sku": "21687355_EA",
-      "observed_at": "2026-11-19T20:36:33.682849+00:00",
+      "retailer_sku": "20147627_EA",
+      "observed_at": "2026-12-31T19:50:47.400251+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Chocolate Northern Spanish-Style Basque Cheesecake",
+      "retailer": "Loblaws",
+      "retailer_sku": "21687935_EA",
+      "observed_at": "2026-12-31T19:50:47.400251+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Ciabatta Sourdough Pull-Aparts",
+      "retailer": "Loblaws",
+      "retailer_sku": "21753026_EA",
+      "observed_at": "2026-12-31T19:50:47.400251+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Double Decker New York-Style Cheesecake",
+      "retailer": "Loblaws",
+      "retailer_sku": "20287738_EA",
+      "observed_at": "2026-12-31T19:50:47.400251+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Garlic Parmesan Sourdough Pull-Aparts",
+      "retailer": "Loblaws",
+      "retailer_sku": "21753071_EA",
+      "observed_at": "2026-12-31T19:50:47.400251+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Green Olive Sourdough Focaccia",
+      "retailer": "Loblaws",
+      "retailer_sku": "21753048_EA",
+      "observed_at": "2026-12-31T19:50:47.400251+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Meringue Nests",
+      "retailer": "Loblaws",
+      "retailer_sku": "21572454_EA",
+      "observed_at": "2026-12-31T19:50:47.400251+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Original New York-Style Cheesecake",
+      "retailer": "Loblaws",
+      "retailer_sku": "20318102_EA",
+      "observed_at": "2026-12-31T19:50:47.400251+00:00",
       "check_status": "needs_review"
     },
     {
@@ -1225,17 +1589,31 @@
       "check_status": "needs_review"
     },
     {
-      "name": "Protein Tortillas",
+      "name": "Our Ultimate Butter-Tart Pie with Canadian Cranberries",
       "retailer": "Loblaws",
-      "retailer_sku": "21447518_EA",
-      "observed_at": "2026-11-07T17:45:53.898445+00:00",
+      "retailer_sku": "21747382_EA",
+      "observed_at": "2026-12-31T19:50:47.400251+00:00",
       "check_status": "needs_review"
     },
     {
-      "name": "Spinach Tortillas",
+      "name": "Parmesan and Caramelized Onion Sourdough Focaccia",
       "retailer": "Loblaws",
-      "retailer_sku": "21686978_EA",
-      "observed_at": "2026-11-19T20:36:33.682849+00:00",
+      "retailer_sku": "21753067_EA",
+      "observed_at": "2026-12-31T19:50:47.400251+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Portuguese Custard Tarts",
+      "retailer": "Loblaws",
+      "retailer_sku": "21686419_EA",
+      "observed_at": "2026-12-31T19:50:47.400251+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Rosemary Sea Salt Sourdough Focaccia",
+      "retailer": "Loblaws",
+      "retailer_sku": "21752897_EA",
+      "observed_at": "2026-12-31T19:50:47.400251+00:00",
       "check_status": "needs_review"
     },
     {
@@ -1274,20 +1652,6 @@
       "check_status": "needs_review"
     },
     {
-      "name": "Naan Garlic",
-      "retailer": "Loblaws",
-      "retailer_sku": "21671463_EA",
-      "observed_at": "2026-11-07T17:45:53.898445+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Santosh Naan Plain, 5-Pack",
-      "retailer": "Loblaws",
-      "retailer_sku": "21671462_EA",
-      "observed_at": "2026-11-07T17:45:53.898445+00:00",
-      "check_status": "needs_review"
-    },
-    {
       "name": "Brown Gravy Mix Less Salt",
       "retailer": "Real Canadian Superstore",
       "retailer_sku": "20302816005_EA",
@@ -1313,20 +1677,6 @@
       "retailer": "Real Canadian Superstore",
       "retailer_sku": "20618579001_EA",
       "observed_at": "2026-11-06T19:24:52.784003+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Balsamic Salad Dressing",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "21584146_EA",
-      "observed_at": "2026-12-30T23:32:41.497312+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Creamy Cucumber Salad Dressing",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "21584558_EA",
-      "observed_at": "2026-12-30T23:32:41.497312+00:00",
       "check_status": "needs_review"
     },
     {
@@ -1407,17 +1757,17 @@
       "check_status": "needs_review"
     },
     {
+      "name": "SNAP’d Double Cheese Flavour Crackers",
+      "retailer": "Real Canadian Superstore",
+      "retailer_sku": "21451181_EA",
+      "observed_at": "2026-12-31T19:51:26.585709+00:00",
+      "check_status": "needs_review"
+    },
+    {
       "name": "RITZ Original Crackers, Rich and buttery tasting, flaky",
       "retailer": "Real Canadian Superstore",
       "retailer_sku": "21547034_EA",
       "observed_at": "2026-11-24T22:26:14.598003+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "BISCUITS, Golden Cookies Filled with Rich Hazelnut Spread, Pack of 20 Cookies",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "21571552_EA",
-      "observed_at": "2026-12-24T18:45:24.754335+00:00",
       "check_status": "needs_review"
     },
     {
@@ -1428,17 +1778,17 @@
       "check_status": "needs_review"
     },
     {
+      "name": "SNAP’d Double Cheese Flavour Crackers",
+      "retailer": "No Frills",
+      "retailer_sku": "21451181_EA",
+      "observed_at": "2026-12-31T19:51:27.861321+00:00",
+      "check_status": "needs_review"
+    },
+    {
       "name": "RITZ Original Crackers, Rich and buttery tasting, flaky",
       "retailer": "No Frills",
       "retailer_sku": "21547034_EA",
       "observed_at": "2026-11-24T22:26:16.028896+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "BISCUITS, Golden Cookies Filled with Rich Hazelnut Spread, Pack of 20 Cookies",
-      "retailer": "No Frills",
-      "retailer_sku": "21571552_EA",
-      "observed_at": "2026-12-24T18:45:29.353231+00:00",
       "check_status": "needs_review"
     },
     {
@@ -1449,6 +1799,13 @@
       "check_status": "needs_review"
     },
     {
+      "name": "SNAP’d Double Cheese Flavour Crackers",
+      "retailer": "Loblaws",
+      "retailer_sku": "21451181_EA",
+      "observed_at": "2026-12-31T19:51:38.049528+00:00",
+      "check_status": "needs_review"
+    },
+    {
       "name": "RITZ Original Crackers, Rich and buttery tasting, flaky",
       "retailer": "Loblaws",
       "retailer_sku": "21547034_EA",
@@ -1456,17 +1813,31 @@
       "check_status": "needs_review"
     },
     {
-      "name": "BISCUITS, Golden Cookies Filled with Rich Hazelnut Spread, Pack of 20 Cookies",
-      "retailer": "Loblaws",
-      "retailer_sku": "21571552_EA",
-      "observed_at": "2026-12-24T18:45:37.426013+00:00",
-      "check_status": "needs_review"
-    },
-    {
       "name": "Cheddar Crackers",
       "retailer": "Loblaws",
       "retailer_sku": "20300320_EA",
       "observed_at": "2026-11-07T17:46:23.279418+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "100% Natural Raspberry Iced Tea",
+      "retailer": "Real Canadian Superstore",
+      "retailer_sku": "21220750_EA",
+      "observed_at": "2026-12-31T19:51:50.754373+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Low-Calorie Green Tea with Ginseng and Honey",
+      "retailer": "Real Canadian Superstore",
+      "retailer_sku": "21220749_EA",
+      "observed_at": "2026-12-31T19:51:50.754373+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Lemon Iced Tea",
+      "retailer": "Real Canadian Superstore",
+      "retailer_sku": "20326699001_EA",
+      "observed_at": "2026-12-31T19:51:50.754373+00:00",
       "check_status": "needs_review"
     },
     {
@@ -1547,6 +1918,27 @@
       "check_status": "needs_review"
     },
     {
+      "name": "100% Natural Raspberry Iced Tea",
+      "retailer": "No Frills",
+      "retailer_sku": "21220750_EA",
+      "observed_at": "2026-12-31T19:51:54.339975+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Low-Calorie Green Tea with Ginseng and Honey",
+      "retailer": "No Frills",
+      "retailer_sku": "21220749_EA",
+      "observed_at": "2026-12-31T19:51:54.339975+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Lemon Iced Tea",
+      "retailer": "No Frills",
+      "retailer_sku": "20326699001_EA",
+      "observed_at": "2026-12-31T19:51:54.339975+00:00",
+      "check_status": "needs_review"
+    },
+    {
       "name": "Cola Zero Sugar Bottle",
       "retailer": "No Frills",
       "retailer_sku": "20827604_EA",
@@ -1621,6 +2013,27 @@
       "retailer": "No Frills",
       "retailer_sku": "21529907_EA",
       "observed_at": "2026-12-16T05:57:48.981888+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "100% Natural Raspberry Iced Tea",
+      "retailer": "Loblaws",
+      "retailer_sku": "21220750_EA",
+      "observed_at": "2026-12-31T19:51:58.117083+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Low-Calorie Green Tea with Ginseng and Honey",
+      "retailer": "Loblaws",
+      "retailer_sku": "21220749_EA",
+      "observed_at": "2026-12-31T19:51:58.117083+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Lemon Iced Tea",
+      "retailer": "Loblaws",
+      "retailer_sku": "20326699001_EA",
+      "observed_at": "2026-12-31T19:51:58.117083+00:00",
       "check_status": "needs_review"
     },
     {
@@ -1701,66 +2114,192 @@
       "check_status": "needs_review"
     },
     {
-      "name": "Thin Crust Cheese Pizza",
+      "name": "Eggnog Ice Cream",
       "retailer": "Real Canadian Superstore",
-      "retailer_sku": "21541429_EA",
-      "observed_at": "2026-12-30T23:33:24.821623+00:00",
+      "retailer_sku": "21734458_EA",
+      "observed_at": "2026-12-31T19:51:59.461082+00:00",
       "check_status": "needs_review"
     },
     {
-      "name": "Thin Crust Pepperoni Pizza",
+      "name": "Hand-Tossed Made-in-Italy Pepperoni Pizza",
       "retailer": "Real Canadian Superstore",
-      "retailer_sku": "21541441_EA",
-      "observed_at": "2026-12-30T23:33:24.821623+00:00",
+      "retailer_sku": "21615467_EA",
+      "observed_at": "2026-12-31T19:51:59.461082+00:00",
       "check_status": "needs_review"
     },
     {
-      "name": "Hand-Tossed Made-in-Italy Margherita Pizza",
+      "name": "Pepperoni Pinsa",
       "retailer": "Real Canadian Superstore",
-      "retailer_sku": "21531415_EA",
-      "observed_at": "2026-12-30T23:33:24.821623+00:00",
+      "retailer_sku": "21741726_EA",
+      "observed_at": "2026-12-31T19:51:59.461082+00:00",
       "check_status": "needs_review"
     },
     {
-      "name": "Bacon and Onion Focaccia ",
+      "name": "Stracciatella E Speck Pinsa",
       "retailer": "Real Canadian Superstore",
-      "retailer_sku": "21471809_EA",
-      "observed_at": "2026-12-30T23:33:24.821623+00:00",
+      "retailer_sku": "21741683_EA",
+      "observed_at": "2026-12-31T19:51:59.461082+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Meat Lasagna",
+      "retailer": "Real Canadian Superstore",
+      "retailer_sku": "20530286_EA",
+      "observed_at": "2026-12-31T19:51:59.461082+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Broccoli Florets",
+      "retailer": "Real Canadian Superstore",
+      "retailer_sku": "20318915_EA",
+      "observed_at": "2026-12-31T19:51:59.461082+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Butter Chicken",
+      "retailer": "Real Canadian Superstore",
+      "retailer_sku": "21359210_EA",
+      "observed_at": "2026-12-31T19:51:59.461082+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Butter Puff Pastry",
+      "retailer": "Real Canadian Superstore",
+      "retailer_sku": "21288850_EA",
+      "observed_at": "2026-12-31T19:51:59.461082+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Chicken Broccoli Cheddar Bake",
+      "retailer": "Real Canadian Superstore",
+      "retailer_sku": "21364308_EA",
+      "observed_at": "2026-12-31T19:51:59.461082+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Loaded Pierogi Bake",
+      "retailer": "Real Canadian Superstore",
+      "retailer_sku": "21686110_EA",
+      "observed_at": "2026-12-31T19:51:59.461082+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Orange Chicken",
+      "retailer": "Real Canadian Superstore",
+      "retailer_sku": "21735868_EA",
+      "observed_at": "2026-12-31T19:51:59.461082+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Scoop Shop Santa's Milk and Cookies Ice Cream",
+      "retailer": "Real Canadian Superstore",
+      "retailer_sku": "21688217_EA",
+      "observed_at": "2026-12-31T19:51:59.461082+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Sous-Chef Sides Butter and Thyme Baby Potatoes",
+      "retailer": "Real Canadian Superstore",
+      "retailer_sku": "21753671_EA",
+      "observed_at": "2026-12-31T19:51:59.461082+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Sous-Chef Sides Crispy Wedges",
+      "retailer": "Real Canadian Superstore",
+      "retailer_sku": "21753478_EA",
+      "observed_at": "2026-12-31T19:51:59.461082+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Sous-Chef Sides Miso Glazed Carrots",
+      "retailer": "Real Canadian Superstore",
+      "retailer_sku": "21753589_EA",
+      "observed_at": "2026-12-31T19:51:59.461082+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Sous-Chef Sides Rustic Garden Greens with Garlic Basil Sauce",
+      "retailer": "Real Canadian Superstore",
+      "retailer_sku": "21753672_EA",
+      "observed_at": "2026-12-31T19:51:59.461082+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Eggnog Ice Cream",
+      "retailer": "No Frills",
+      "retailer_sku": "21734458_EA",
+      "observed_at": "2026-12-31T19:52:01.677679+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Pepperoni Pinsa",
+      "retailer": "No Frills",
+      "retailer_sku": "21741726_EA",
+      "observed_at": "2026-12-31T19:52:01.677679+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Stracciatella E Speck Pinsa",
+      "retailer": "No Frills",
+      "retailer_sku": "21741683_EA",
+      "observed_at": "2026-12-31T19:52:01.677679+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Meat Lasagna",
+      "retailer": "No Frills",
+      "retailer_sku": "20530286_EA",
+      "observed_at": "2026-12-31T19:52:01.677679+00:00",
       "check_status": "needs_review"
     },
     {
       "name": "Basil and Spinach Pesto Focaccia",
-      "retailer": "Real Canadian Superstore",
+      "retailer": "No Frills",
       "retailer_sku": "21471855_EA",
-      "observed_at": "2026-12-30T23:33:24.821623+00:00",
+      "observed_at": "2026-12-31T19:52:01.677679+00:00",
       "check_status": "needs_review"
     },
     {
-      "name": "Cherry Tomato and Arugula Flatbread",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "21013450_EA",
-      "observed_at": "2026-12-30T23:33:24.821623+00:00",
+      "name": "Broccoli Florets",
+      "retailer": "No Frills",
+      "retailer_sku": "20318915_EA",
+      "observed_at": "2026-12-31T19:52:01.677679+00:00",
       "check_status": "needs_review"
     },
     {
-      "name": "Chicken, Bacon, and Caramelized Onion Flatbread",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "21013452_EA",
-      "observed_at": "2026-12-30T23:33:24.821623+00:00",
+      "name": "Butter Chicken",
+      "retailer": "No Frills",
+      "retailer_sku": "21359210_EA",
+      "observed_at": "2026-12-31T19:52:01.677679+00:00",
       "check_status": "needs_review"
     },
     {
-      "name": "Sweet with Heat Pepperoni Flatbread",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "21305188_EA",
-      "observed_at": "2026-12-30T23:33:24.821623+00:00",
+      "name": "Butter Puff Pastry",
+      "retailer": "No Frills",
+      "retailer_sku": "21288850_EA",
+      "observed_at": "2026-12-31T19:52:01.677679+00:00",
       "check_status": "needs_review"
     },
     {
-      "name": "Wood Fired Pepperoni Pizza ",
-      "retailer": "Real Canadian Superstore",
-      "retailer_sku": "21540352_EA",
-      "observed_at": "2026-12-30T23:33:24.821623+00:00",
+      "name": "Chicken Broccoli Cheddar Bake",
+      "retailer": "No Frills",
+      "retailer_sku": "21364308_EA",
+      "observed_at": "2026-12-31T19:52:01.677679+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Loaded Pierogi Bake",
+      "retailer": "No Frills",
+      "retailer_sku": "21686110_EA",
+      "observed_at": "2026-12-31T19:52:01.677679+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Orange Chicken",
+      "retailer": "No Frills",
+      "retailer_sku": "21735868_EA",
+      "observed_at": "2026-12-31T19:52:01.677679+00:00",
       "check_status": "needs_review"
     },
     {
@@ -1771,66 +2310,143 @@
       "check_status": "needs_review"
     },
     {
-      "name": "Thin Crust Cheese Pizza",
-      "retailer": "Loblaws",
-      "retailer_sku": "21541429_EA",
-      "observed_at": "2026-12-30T23:33:29.075246+00:00",
+      "name": "Sous-Chef Sides Butter and Thyme Baby Potatoes",
+      "retailer": "No Frills",
+      "retailer_sku": "21753671_EA",
+      "observed_at": "2026-12-31T19:52:01.677679+00:00",
       "check_status": "needs_review"
     },
     {
-      "name": "Thin Crust Pepperoni Pizza",
-      "retailer": "Loblaws",
-      "retailer_sku": "21541441_EA",
-      "observed_at": "2026-12-30T23:33:29.075246+00:00",
+      "name": "Sous-Chef Sides Crispy Wedges",
+      "retailer": "No Frills",
+      "retailer_sku": "21753478_EA",
+      "observed_at": "2026-12-31T19:52:01.677679+00:00",
       "check_status": "needs_review"
     },
     {
-      "name": "Hand-Tossed Made-in-Italy Margherita Pizza",
-      "retailer": "Loblaws",
-      "retailer_sku": "21531415_EA",
-      "observed_at": "2026-12-30T23:33:29.075246+00:00",
+      "name": "Sous-Chef Sides Miso Glazed Carrots",
+      "retailer": "No Frills",
+      "retailer_sku": "21753589_EA",
+      "observed_at": "2026-12-31T19:52:01.677679+00:00",
       "check_status": "needs_review"
     },
     {
-      "name": "Bacon and Onion Focaccia ",
-      "retailer": "Loblaws",
-      "retailer_sku": "21471809_EA",
-      "observed_at": "2026-12-30T23:33:29.075246+00:00",
+      "name": "Sous-Chef Sides Rustic Garden Greens with Garlic Basil Sauce",
+      "retailer": "No Frills",
+      "retailer_sku": "21753672_EA",
+      "observed_at": "2026-12-31T19:52:01.677679+00:00",
       "check_status": "needs_review"
     },
     {
-      "name": "Basil and Spinach Pesto Focaccia",
+      "name": "Eggnog Ice Cream",
       "retailer": "Loblaws",
-      "retailer_sku": "21471855_EA",
-      "observed_at": "2026-12-30T23:33:29.075246+00:00",
+      "retailer_sku": "21734458_EA",
+      "observed_at": "2026-12-31T19:52:02.547983+00:00",
       "check_status": "needs_review"
     },
     {
-      "name": "Cherry Tomato and Arugula Flatbread",
+      "name": "Hand-Tossed Made-in-Italy Pepperoni Pizza",
       "retailer": "Loblaws",
-      "retailer_sku": "21013450_EA",
-      "observed_at": "2026-12-30T23:33:29.075246+00:00",
+      "retailer_sku": "21615467_EA",
+      "observed_at": "2026-12-31T19:52:02.547983+00:00",
       "check_status": "needs_review"
     },
     {
-      "name": "Chicken, Bacon, and Caramelized Onion Flatbread",
+      "name": "Pepperoni Pinsa",
       "retailer": "Loblaws",
-      "retailer_sku": "21013452_EA",
-      "observed_at": "2026-12-30T23:33:29.075246+00:00",
+      "retailer_sku": "21741726_EA",
+      "observed_at": "2026-12-31T19:52:02.547983+00:00",
       "check_status": "needs_review"
     },
     {
-      "name": "Sweet with Heat Pepperoni Flatbread",
+      "name": "Stracciatella E Speck Pinsa",
       "retailer": "Loblaws",
-      "retailer_sku": "21305188_EA",
-      "observed_at": "2026-12-30T23:33:29.075246+00:00",
+      "retailer_sku": "21741683_EA",
+      "observed_at": "2026-12-31T19:52:02.547983+00:00",
       "check_status": "needs_review"
     },
     {
-      "name": "Wood Fired Pepperoni Pizza ",
+      "name": "Meat Lasagna",
       "retailer": "Loblaws",
-      "retailer_sku": "21540352_EA",
-      "observed_at": "2026-12-30T23:33:29.075246+00:00",
+      "retailer_sku": "20530286_EA",
+      "observed_at": "2026-12-31T19:52:02.547983+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Broccoli Florets",
+      "retailer": "Loblaws",
+      "retailer_sku": "20318915_EA",
+      "observed_at": "2026-12-31T19:52:02.547983+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Butter Chicken",
+      "retailer": "Loblaws",
+      "retailer_sku": "21359210_EA",
+      "observed_at": "2026-12-31T19:52:02.547983+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Butter Puff Pastry",
+      "retailer": "Loblaws",
+      "retailer_sku": "21288850_EA",
+      "observed_at": "2026-12-31T19:52:02.547983+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Chicken Broccoli Cheddar Bake",
+      "retailer": "Loblaws",
+      "retailer_sku": "21364308_EA",
+      "observed_at": "2026-12-31T19:52:02.547983+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Loaded Pierogi Bake",
+      "retailer": "Loblaws",
+      "retailer_sku": "21686110_EA",
+      "observed_at": "2026-12-31T19:52:02.547983+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Orange Chicken",
+      "retailer": "Loblaws",
+      "retailer_sku": "21735868_EA",
+      "observed_at": "2026-12-31T19:52:02.547983+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Scoop Shop Santa's Milk and Cookies Ice Cream",
+      "retailer": "Loblaws",
+      "retailer_sku": "21688217_EA",
+      "observed_at": "2026-12-31T19:52:02.547983+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Sous-Chef Sides Butter and Thyme Baby Potatoes",
+      "retailer": "Loblaws",
+      "retailer_sku": "21753671_EA",
+      "observed_at": "2026-12-31T19:52:02.547983+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Sous-Chef Sides Crispy Wedges",
+      "retailer": "Loblaws",
+      "retailer_sku": "21753478_EA",
+      "observed_at": "2026-12-31T19:52:02.547983+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Sous-Chef Sides Miso Glazed Carrots",
+      "retailer": "Loblaws",
+      "retailer_sku": "21753589_EA",
+      "observed_at": "2026-12-31T19:52:02.547983+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Sous-Chef Sides Rustic Garden Greens with Garlic Basil Sauce",
+      "retailer": "Loblaws",
+      "retailer_sku": "21753672_EA",
+      "observed_at": "2026-12-31T19:52:02.547983+00:00",
       "check_status": "needs_review"
     },
     {
@@ -2226,143 +2842,24 @@
       "check_status": "needs_review"
     },
     {
-      "name": "Organic Soup, Fire Roasted Southwestern Vegetable",
+      "name": "100% Pure Maple Syrup (Amber)",
       "retailer": "No Frills",
-      "retailer_sku": "20600219_EA",
-      "observed_at": "2026-11-29T20:31:36.786205+00:00",
+      "retailer_sku": "20049221_EA",
+      "observed_at": "2026-12-31T19:52:14.325794+00:00",
       "check_status": "needs_review"
     },
     {
-      "name": "Organic Soup, Lentil",
+      "name": "Almond Butter and Vanilla Protein Granola Boost Cereal",
       "retailer": "No Frills",
-      "retailer_sku": "20305535002_EA",
-      "observed_at": "2026-11-29T20:31:36.786205+00:00",
+      "retailer_sku": "21739116_EA",
+      "observed_at": "2026-12-31T19:52:14.325794+00:00",
       "check_status": "needs_review"
     },
     {
-      "name": "Organic Soup, Split Pea",
+      "name": "Maple Cinnamon Protein Granola Boost Cereal",
       "retailer": "No Frills",
-      "retailer_sku": "20305535004_EA",
-      "observed_at": "2026-11-29T20:31:36.786205+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Bunny Pasta With Yummy Cheese Macaroni & cheese",
-      "retailer": "No Frills",
-      "retailer_sku": "20316187002_EA",
-      "observed_at": "2026-11-29T20:31:36.786205+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Homegrown Macaroni & Cheese, Rice Pasta & Cheddar, Gluten Free",
-      "retailer": "No Frills",
-      "retailer_sku": "20420057_EA",
-      "observed_at": "2026-11-29T20:31:36.786205+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Macaroni & Cheese Classic Cheddar",
-      "retailer": "No Frills",
-      "retailer_sku": "20971517_EA",
-      "observed_at": "2026-11-29T20:31:36.786205+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Macaroni & Cheese, Shells & White Cheddar",
-      "retailer": "No Frills",
-      "retailer_sku": "20316187001_EA",
-      "observed_at": "2026-11-29T20:31:36.786205+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Shells & Real Aged Chedder Macaroni & Cheese",
-      "retailer": "No Frills",
-      "retailer_sku": "20811201_EA",
-      "observed_at": "2026-11-29T20:31:36.786205+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "All-Purpose Baking Flour Gluten Free",
-      "retailer": "No Frills",
-      "retailer_sku": "21127324_EA",
-      "observed_at": "2026-11-29T20:31:36.786205+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Almond Flour Super Fine",
-      "retailer": "No Frills",
-      "retailer_sku": "21102198_EA",
-      "observed_at": "2026-11-29T20:31:36.786205+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Baking Flour, Gluten Free",
-      "retailer": "No Frills",
-      "retailer_sku": "21127335_EA",
-      "observed_at": "2026-11-29T20:31:36.786205+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Organic Apple Cider Vinegar",
-      "retailer": "No Frills",
-      "retailer_sku": "20098992_EA",
-      "observed_at": "2026-11-29T20:31:36.786205+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Organic Apple Cider Vinegar",
-      "retailer": "No Frills",
-      "retailer_sku": "20983004_EA",
-      "observed_at": "2026-11-29T20:31:36.786205+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Avocado Oil",
-      "retailer": "No Frills",
-      "retailer_sku": "20967759_EA",
-      "observed_at": "2026-11-29T20:31:36.786205+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Avocado Oil Spray",
-      "retailer": "No Frills",
-      "retailer_sku": "20967915_EA",
-      "observed_at": "2026-11-29T20:31:36.786205+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Organic Coconut Aminos - Original",
-      "retailer": "No Frills",
-      "retailer_sku": "20984039_EA",
-      "observed_at": "2026-11-29T20:31:36.786205+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "100% Virgin Coconut Oil, Organic",
-      "retailer": "No Frills",
-      "retailer_sku": "20893349_EA",
-      "observed_at": "2026-11-29T20:31:36.786205+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "All-Purpose Flour, Organic",
-      "retailer": "No Frills",
-      "retailer_sku": "20069335_EA",
-      "observed_at": "2026-11-29T20:31:36.786205+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Brown Rice Fusilli Organic",
-      "retailer": "No Frills",
-      "retailer_sku": "20318379001_EA",
-      "observed_at": "2026-11-29T20:31:36.786205+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Coconut Milk",
-      "retailer": "No Frills",
-      "retailer_sku": "21418171_EA",
-      "observed_at": "2026-11-29T20:31:36.786205+00:00",
+      "retailer_sku": "21738426_EA",
+      "observed_at": "2026-12-31T19:52:14.325794+00:00",
       "check_status": "needs_review"
     },
     {
@@ -2373,114 +2870,9 @@
       "check_status": "needs_review"
     },
     {
-      "name": "Milled Flaxseed, Organic",
-      "retailer": "No Frills",
-      "retailer_sku": "20332328_EA",
-      "observed_at": "2026-11-29T20:31:36.786205+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Organic Bean Medley",
-      "retailer": "No Frills",
-      "retailer_sku": "21411100_EA",
-      "observed_at": "2026-11-29T20:31:36.786205+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Organic Black Beans",
-      "retailer": "No Frills",
-      "retailer_sku": "21403943_EA",
-      "observed_at": "2026-11-29T20:31:36.786205+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Organic Brown and Wild Rice",
-      "retailer": "No Frills",
-      "retailer_sku": "21166921_EA",
-      "observed_at": "2026-11-29T20:31:36.786205+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Organic Chicken Broth",
-      "retailer": "No Frills",
-      "retailer_sku": "21190798_EA",
-      "observed_at": "2026-11-29T20:31:36.786205+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Organic Chicken Broth Less Sodium",
-      "retailer": "No Frills",
-      "retailer_sku": "21192309_EA",
-      "observed_at": "2026-11-29T20:31:36.786205+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Organic Chickpeas",
-      "retailer": "No Frills",
-      "retailer_sku": "21403992_EA",
-      "observed_at": "2026-11-29T20:31:36.786205+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Organic Cocoa Powder",
-      "retailer": "No Frills",
-      "retailer_sku": "21062022_EA",
-      "observed_at": "2026-11-29T20:31:36.786205+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Organic Halves and Pieces Raw Walnuts",
-      "retailer": "No Frills",
-      "retailer_sku": "21517183_EA",
-      "observed_at": "2026-11-29T20:31:36.786205+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Organic Long Grain Brown Rice",
-      "retailer": "No Frills",
-      "retailer_sku": "21166890_EA",
-      "observed_at": "2026-11-29T20:31:36.786205+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Organic Long Grain White Rice",
-      "retailer": "No Frills",
-      "retailer_sku": "21166857_EA",
-      "observed_at": "2026-11-29T20:31:36.786205+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Organic Mushrooms, Pieces & Stems",
-      "retailer": "No Frills",
-      "retailer_sku": "20162143_EA",
-      "observed_at": "2026-11-29T20:31:36.786205+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Organic Pasta Sauce, Roasted Garlic & Herb",
-      "retailer": "No Frills",
-      "retailer_sku": "20318521002_EA",
-      "observed_at": "2026-11-29T20:31:36.786205+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Organic Red Kidney Beans",
-      "retailer": "No Frills",
-      "retailer_sku": "21403994_EA",
-      "observed_at": "2026-11-29T20:31:36.786205+00:00",
-      "check_status": "needs_review"
-    },
-    {
       "name": "Organic Rotini",
       "retailer": "No Frills",
       "retailer_sku": "20669803002_EA",
-      "observed_at": "2026-11-29T20:31:36.786205+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Organic Salted Dry-Roasted Pumpkin Seeds",
-      "retailer": "No Frills",
-      "retailer_sku": "21517410_EA",
       "observed_at": "2026-11-29T20:31:36.786205+00:00",
       "check_status": "needs_review"
     },
@@ -2489,55 +2881,6 @@
       "retailer": "No Frills",
       "retailer_sku": "21123891_EA",
       "observed_at": "2026-11-19T20:37:30.013117+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Organic Tomato & Basil Pasta Sauce",
-      "retailer": "No Frills",
-      "retailer_sku": "20085773001_EA",
-      "observed_at": "2026-11-29T20:31:36.786205+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Organic Vegetable Broth",
-      "retailer": "No Frills",
-      "retailer_sku": "21195472_EA",
-      "observed_at": "2026-11-29T20:31:36.786205+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Organic Whole Raw Cashews",
-      "retailer": "No Frills",
-      "retailer_sku": "21517182_EA",
-      "observed_at": "2026-11-29T20:31:36.786205+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Organics Pancake Mix ",
-      "retailer": "No Frills",
-      "retailer_sku": "20898499_EA",
-      "observed_at": "2026-11-29T20:31:36.786205+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Organics Tomato Ketchup",
-      "retailer": "No Frills",
-      "retailer_sku": "20021787_EA",
-      "observed_at": "2026-11-29T20:31:36.786205+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Organics Whole Wheat Flour",
-      "retailer": "No Frills",
-      "retailer_sku": "20303111_EA",
-      "observed_at": "2026-11-29T20:31:36.786205+00:00",
-      "check_status": "needs_review"
-    },
-    {
-      "name": "Whole Flaxseed, Organic",
-      "retailer": "No Frills",
-      "retailer_sku": "20330885_EA",
-      "observed_at": "2026-11-29T20:31:36.786205+00:00",
       "check_status": "needs_review"
     },
     {
@@ -2912,31 +3255,157 @@
       "check_status": "needs_review"
     },
     {
-      "name": "Whole Wheat Lebanese-Style Pita Bread",
+      "name": "Dark Chocolate Bar",
       "retailer": "Real Canadian Superstore",
-      "retailer_sku": "21509333_EA",
-      "observed_at": "2026-12-30T23:33:58.395110+00:00",
+      "retailer_sku": "21689840_EA",
+      "observed_at": "2026-12-31T19:52:27.934025+00:00",
       "check_status": "needs_review"
     },
     {
-      "name": "100% Pure Maple Syrup (Amber)",
+      "name": "Dark Chocolate Covered Almonds",
       "retailer": "Real Canadian Superstore",
-      "retailer_sku": "20049221_EA",
-      "observed_at": "2026-12-30T23:33:58.395110+00:00",
+      "retailer_sku": "20311287_EA",
+      "observed_at": "2026-12-31T19:52:27.934025+00:00",
       "check_status": "needs_review"
     },
     {
-      "name": "Whole Wheat Lebanese-Style Pita Bread",
-      "retailer": "Loblaws",
-      "retailer_sku": "21509333_EA",
-      "observed_at": "2026-12-30T23:33:59.151250+00:00",
+      "name": "Dark Chocolate Cranberries",
+      "retailer": "Real Canadian Superstore",
+      "retailer_sku": "21126662_EA",
+      "observed_at": "2026-12-31T19:52:27.934025+00:00",
       "check_status": "needs_review"
     },
     {
-      "name": "100% Pure Maple Syrup (Amber)",
+      "name": "Dark Chocolate with Almonds Chocolate Bar",
+      "retailer": "Real Canadian Superstore",
+      "retailer_sku": "21689943_EA",
+      "observed_at": "2026-12-31T19:52:27.934025+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Milk Chocolate Bar",
+      "retailer": "Real Canadian Superstore",
+      "retailer_sku": "21689854_EA",
+      "observed_at": "2026-12-31T19:52:27.934025+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Milk Chocolate Covered Almonds",
+      "retailer": "Real Canadian Superstore",
+      "retailer_sku": "20000356_EA",
+      "observed_at": "2026-12-31T19:52:27.934025+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Milk Chocolate Covered Almonds",
+      "retailer": "Real Canadian Superstore",
+      "retailer_sku": "21735107_EA",
+      "observed_at": "2026-12-31T19:52:27.934025+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Milk Chocolate Covered Raisins",
+      "retailer": "Real Canadian Superstore",
+      "retailer_sku": "20325728_EA",
+      "observed_at": "2026-12-31T19:52:27.934025+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Milk Chocolate Fruit and Nut Bar",
+      "retailer": "Real Canadian Superstore",
+      "retailer_sku": "21679968_EA",
+      "observed_at": "2026-12-31T19:52:27.934025+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Milk Chocolate with Hazelnuts Bar",
+      "retailer": "Real Canadian Superstore",
+      "retailer_sku": "21689897_EA",
+      "observed_at": "2026-12-31T19:52:27.934025+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Suisse Milk Chocolate Bar With Honey Almond Nougat",
+      "retailer": "Real Canadian Superstore",
+      "retailer_sku": "20097883_EA",
+      "observed_at": "2026-12-31T19:52:27.934025+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Dark Chocolate Bar",
       "retailer": "Loblaws",
-      "retailer_sku": "20049221_EA",
-      "observed_at": "2026-12-30T23:33:59.151250+00:00",
+      "retailer_sku": "21689840_EA",
+      "observed_at": "2026-12-31T19:52:28.152637+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Dark Chocolate Covered Almonds",
+      "retailer": "Loblaws",
+      "retailer_sku": "20311287_EA",
+      "observed_at": "2026-12-31T19:52:28.152637+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Dark Chocolate Cranberries",
+      "retailer": "Loblaws",
+      "retailer_sku": "21126662_EA",
+      "observed_at": "2026-12-31T19:52:28.152637+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Dark Chocolate with Almonds Chocolate Bar",
+      "retailer": "Loblaws",
+      "retailer_sku": "21689943_EA",
+      "observed_at": "2026-12-31T19:52:28.152637+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Milk Chocolate Bar",
+      "retailer": "Loblaws",
+      "retailer_sku": "21689854_EA",
+      "observed_at": "2026-12-31T19:52:28.152637+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Milk Chocolate Covered Almonds",
+      "retailer": "Loblaws",
+      "retailer_sku": "20000356_EA",
+      "observed_at": "2026-12-31T19:52:28.152637+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Milk Chocolate Covered Almonds",
+      "retailer": "Loblaws",
+      "retailer_sku": "21735107_EA",
+      "observed_at": "2026-12-31T19:52:28.152637+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Milk Chocolate Covered Raisins",
+      "retailer": "Loblaws",
+      "retailer_sku": "20325728_EA",
+      "observed_at": "2026-12-31T19:52:28.152637+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Milk Chocolate Fruit and Nut Bar",
+      "retailer": "Loblaws",
+      "retailer_sku": "21679968_EA",
+      "observed_at": "2026-12-31T19:52:28.152637+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Milk Chocolate with Hazelnuts Bar",
+      "retailer": "Loblaws",
+      "retailer_sku": "21689897_EA",
+      "observed_at": "2026-12-31T19:52:28.152637+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Suisse Milk Chocolate Bar With Honey Almond Nougat",
+      "retailer": "Loblaws",
+      "retailer_sku": "20097883_EA",
+      "observed_at": "2026-12-31T19:52:28.152637+00:00",
       "check_status": "needs_review"
     },
     {
@@ -3063,6 +3532,90 @@
       "retailer": "Loblaws",
       "retailer_sku": "21353874_EA",
       "observed_at": "2026-12-11T05:54:36.092328+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Barbecue Flavour Kettle Cooked Potato Chips",
+      "retailer": "No Frills",
+      "retailer_sku": "21425138_EA",
+      "observed_at": "2026-12-31T19:52:58.422598+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Caramelized Onion and Balsamic Vinegar Flavour Kettle Cooked Chips",
+      "retailer": "No Frills",
+      "retailer_sku": "21425136_EA",
+      "observed_at": "2026-12-31T19:52:58.422598+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Dark Chocolate Covered Almonds",
+      "retailer": "No Frills",
+      "retailer_sku": "20311287_EA",
+      "observed_at": "2026-12-31T19:52:58.422598+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Dark Chocolate Cranberries",
+      "retailer": "No Frills",
+      "retailer_sku": "21126662_EA",
+      "observed_at": "2026-12-31T19:52:58.422598+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Dark Chocolate with Almonds Chocolate Bar",
+      "retailer": "No Frills",
+      "retailer_sku": "21689943_EA",
+      "observed_at": "2026-12-31T19:52:58.422598+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Honey Dijon Flavour Kettle Cooked Potato Chips",
+      "retailer": "No Frills",
+      "retailer_sku": "21430725_EA",
+      "observed_at": "2026-12-31T19:52:58.422598+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Jalapeno Flavour Kettle Cooked Potato Chips",
+      "retailer": "No Frills",
+      "retailer_sku": "21425141_EA",
+      "observed_at": "2026-12-31T19:52:58.422598+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Kettle Cooked Sea Salt and Malt Vinegar Flavour Chips Club Size",
+      "retailer": "No Frills",
+      "retailer_sku": "21549793_EA",
+      "observed_at": "2026-12-31T19:52:58.422598+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Loads Of All Dressed Rippled Potato Chips",
+      "retailer": "No Frills",
+      "retailer_sku": "20840911004_EA",
+      "observed_at": "2026-12-31T19:52:58.422598+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Loads Of Barbecue Rippled Potato Chips",
+      "retailer": "No Frills",
+      "retailer_sku": "20840911006_EA",
+      "observed_at": "2026-12-31T19:52:58.422598+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Loads Of Ketchup Flavour Rippled Potato Chips",
+      "retailer": "No Frills",
+      "retailer_sku": "20840911001_EA",
+      "observed_at": "2026-12-31T19:52:58.422598+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Loads of Sour Cream & Onion Rippled Potato Chips",
+      "retailer": "No Frills",
+      "retailer_sku": "20840911002_EA",
+      "observed_at": "2026-12-31T19:52:58.422598+00:00",
       "check_status": "needs_review"
     },
     {
@@ -3073,6 +3626,41 @@
       "check_status": "needs_review"
     },
     {
+      "name": "Milk Chocolate Covered Raisins",
+      "retailer": "No Frills",
+      "retailer_sku": "20325728_EA",
+      "observed_at": "2026-12-31T19:52:58.422598+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Milk Chocolate Fruit and Nut Bar",
+      "retailer": "No Frills",
+      "retailer_sku": "21679968_EA",
+      "observed_at": "2026-12-31T19:52:58.422598+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Milk Chocolate with Hazelnuts Bar",
+      "retailer": "No Frills",
+      "retailer_sku": "21689897_EA",
+      "observed_at": "2026-12-31T19:52:58.422598+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Original Kettle Cooked Chips Club Size",
+      "retailer": "No Frills",
+      "retailer_sku": "21426018_EA",
+      "observed_at": "2026-12-31T19:52:58.422598+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Rippled Kettle Cooked Sour Cream & Chive Flavour Potato Chips",
+      "retailer": "No Frills",
+      "retailer_sku": "21687125_EA",
+      "observed_at": "2026-12-31T19:52:58.422598+00:00",
+      "check_status": "needs_review"
+    },
+    {
       "name": "Sea Salt and Cracked Pepper Flavour Kettle Cooked Potato Chips",
       "retailer": "No Frills",
       "retailer_sku": "21422910_EA",
@@ -3080,10 +3668,45 @@
       "check_status": "needs_review"
     },
     {
+      "name": "Spicy Dill Pickle Flavour Kettle Cooked Potato Chips",
+      "retailer": "No Frills",
+      "retailer_sku": "21576249_EA",
+      "observed_at": "2026-12-31T19:52:58.422598+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Spicy Ketchup Flavour Kettle Cooked Potato Chips",
+      "retailer": "No Frills",
+      "retailer_sku": "21576175_EA",
+      "observed_at": "2026-12-31T19:52:58.422598+00:00",
+      "check_status": "needs_review"
+    },
+    {
       "name": "Suisse Milk Chocolate Bar With Honey Almond Nougat",
       "retailer": "No Frills",
       "retailer_sku": "20097883_EA",
       "observed_at": "2026-12-25T18:45:24.812046+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "Truffle Flavour Kettle Cooked Potato Chips",
+      "retailer": "No Frills",
+      "retailer_sku": "21576276_EA",
+      "observed_at": "2026-12-31T19:52:58.422598+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "World of Flavours Beef Taco Flavour Rippled Potato Chips",
+      "retailer": "No Frills",
+      "retailer_sku": "21387574_EA",
+      "observed_at": "2026-12-31T19:52:58.422598+00:00",
+      "check_status": "needs_review"
+    },
+    {
+      "name": "World of Flavours Korma Flavour Rippled Potato Chips",
+      "retailer": "No Frills",
+      "retailer_sku": "21649831_EA",
+      "observed_at": "2026-12-31T19:52:58.422598+00:00",
       "check_status": "needs_review"
     }
   ]
